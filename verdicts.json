@@ -34171,6 +34171,131 @@
       "extent": "2 min read",
       "lock": "paywall",
       "run": "run_2026-11-28-1441"
+    },
+    "3a65528aca18c46c": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The headline and summary establish Oregon State soccer hosting an NCAA round-of-16 game but never say men's or women's, so the department key stands in for the program.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-11-29-0240"
+    },
+    "4659524342d93409": {
+      "subjects": {
+        "washington-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A live, play-by-play scoring account of the Washington State versus San Diego State football game.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-29-0240"
+    },
+    "66ec9f7822959c44": {
+      "subjects": {
+        "boise-state/football": "about",
+        "colorado-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A gamethread for today's Boise State at Colorado State football game, even though the text itself is just logistics and a donation pitch.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "MichaelFKWG"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-11-29-0240"
+    },
+    "752957784fb5f5c3": {
+      "subjects": {
+        "washington-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Washington State's starting quarterback leaving the season finale against San Diego State with a knee injury.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-29-0240"
+    },
+    "914511d3458d5e64": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The whole piece reports a fan poll on whether Boise State should still be ranked in the CFP after its loss.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-11-29-0240"
+    },
+    "9692020da2a8162f": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A five-point analysis of Gonzaga men's basketball's three games at the Players Era tournament, built on player and coach quotes.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "12 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-29-0240"
+    },
+    "a128de765edac96c": {
+      "subjects": {
+        "oregon-state/football": "about",
+        "fresno-state/football": "involves"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A pregame live-update post for tonight's Oregon State at Fresno State football game, giving records and the betting line.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea | The Oregonian/OregonLive"
+      ],
+      "extent": "1 min read",
+      "lock": "free",
+      "run": "run_2026-11-29-0240"
+    },
+    "e1f8cad4dc9d1952": {
+      "subjects": {
+        "boise-state/football": "about",
+        "colorado-state/football": "involves"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A full pregame preview of the Boise State at Colorado State football game, with an injury report, players to watch, and a score prediction.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "HunterFKWG"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-11-29-0240"
     }
   },
   "runs": {
@@ -39615,6 +39740,30 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 19.54162560007535,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-11-29-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-11-29T02:38:42.711825+00:00",
+      "items": 8,
+      "verdict_counts": {
+        "publish": 8
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 17.32075390010141,
       "tokens": null,
       "tokens_source": null
     }
