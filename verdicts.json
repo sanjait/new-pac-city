@@ -34296,6 +34296,271 @@
       ],
       "extent": "3 min read",
       "run": "run_2026-11-29-0240"
+    },
+    "186379754aa2ebfd": {
+      "subjects": {
+        "fresno-state/football": "about",
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full play-by-play recap of the Oregon State-Fresno State regular-season finale.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "12 min read",
+      "run": "run_2026-11-29-1440"
+    },
+    "23d44941a267e007": {
+      "subjects": {
+        "oregon-state/football": "about",
+        "fresno-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Summary establishes Oregon State seniors' bowl-season message after clinching eligibility by beating Fresno State.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-11-29-1440"
+    },
+    "2a25d07c9fea15f7": {
+      "subjects": {
+        "oregon-state/football": "about",
+        "fresno-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Summary establishes Oregon State's dominant 38-10 win over Fresno State and the coach's first winning season.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-11-29-1440"
+    },
+    "3319b0a66edcb79a": {
+      "subjects": {
+        "washington-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Bylined analysis arguing WSU's run game is the key to its offensive identity going into next season.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jacob Thorpe"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-29-1440"
+    },
+    "3673e687fb39f5db": {
+      "subjects": {
+        "boise-state/football": "involves",
+        "colorado-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "washington-state/football": "involves",
+        "texas-state/football": "involves",
+        "utah-state/football": "involves",
+        "oregon-state/football": "involves",
+        "fresno-state/football": "involves",
+        "conference": "involves"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Lists the week's Pac-12 football matchups with kickoff times, TV coverage and odds for most of the nine schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-11-29-1440"
+    },
+    "377ed084a710759b": {
+      "subjects": {
+        "boise-state/football": "about",
+        "colorado-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Detailed recap of Boise State's 49-28 comeback win over Colorado State with player stats and quotes.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Emilia Rose Nowinski"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-11-29-1440"
+    },
+    "43b27f18779397bf": {
+      "subjects": {
+        "boise-state/football": "about",
+        "colorado-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Boise State's comeback win over Colorado State play by play.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "MichaelFKWG"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-11-29-1440"
+    },
+    "494dc159f20f7d55": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The piece is entirely about San Jose State's season and coach, a university outside the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-11-29-1440"
+    },
+    "664863af7a50c04f": {
+      "subjects": {
+        "washington-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Straight recap of WSU's 20-14 win over San Diego State with scoring summary.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "The Associated Press"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-11-29-1440"
+    },
+    "6ce2458d7d8f0348": {
+      "subjects": {
+        "washington-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Grades WSU coach Kirby Moore's performance in the season finale against San Diego State.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-11-29-1440"
+    },
+    "801d4dcb60b84483": {
+      "subjects": {
+        "texas-state/football": "about",
+        "utah-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of the Texas State-Utah State flex-week rematch with stats and coach quotes.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Kaden Cuyler"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-11-29-1440"
+    },
+    "8ca971e87759ec31": {
+      "subjects": {
+        "washington-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Player-by-player 'difference makers' notebook on WSU's win over San Diego State.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Colton Clark"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-29-1440"
+    },
+    "ab4ccb4979c1ddd3": {
+      "subjects": {
+        "oregon-state/football": "about",
+        "fresno-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish coach JaMarcus Shephard's postgame comments after Oregon State beat Fresno State.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-11-29-1440"
+    },
+    "c974f0a742faeee4": {
+      "subjects": {
+        "oregon-state/football": "about",
+        "fresno-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Summary establishes Oregon State's rematch win over Fresno State to improve to 7-5.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-11-29-1440"
+    },
+    "f48fda6e15d183b0": {
+      "subjects": {
+        "washington-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Covers WSU players Jaylen Thomas and Julian Dugger discussing their performance and transfer-portal futures after the SDSU win.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-29-1440"
+    },
+    "f8b72fc70cfb280a": {
+      "subjects": {
+        "washington-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Labeled Analysis, it argues that WSU's coaching staff deserves credit for their in-game adjustment against San Diego State.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "6 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-29-1440"
     }
   },
   "runs": {
@@ -39764,6 +40029,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 17.32075390010141,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-11-29-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-11-29T14:39:05.795538+00:00",
+      "items": 16,
+      "verdict_counts": {
+        "publish": 15,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 4
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "494dc159f20f7d55",
+          "source": "Mountain West Connection",
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 35.81672759982757,
       "tokens": null,
       "tokens_source": null
     }
