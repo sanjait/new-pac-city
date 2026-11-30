@@ -34561,6 +34561,107 @@
       "extent": "6 min read",
       "lock": "paywall",
       "run": "run_2026-11-29-1440"
+    },
+    "3069b40ff877dd3b": {
+      "subjects": {
+        "gonzaga/womens-basketball": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Eastern Washington",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of Gonzaga women's basketball's 80-68 win over Eastern Washington, with Gonzaga stats and coach quotes throughout.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Lee"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-30-0239"
+    },
+    "5a8118b3e528f15a": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Title and summary establish Oregon State's top basketball scorer is injured and expected back soon, but neither states men's or women's, so only the department can be named.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "Player name alone hints at men's basketball but the text never states the gender, so I kept it at department level rather than infer.",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-11-30-0239"
+    },
+    "8cea63b02f6c743c": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Summary recaps Josiah Lake II's 22-point overtime performance for Oregon State men's basketball against Milwaukee, using 'his' to confirm the men's program.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-11-30-0239"
+    },
+    "90fc7887bfc19d36": {
+      "subjects": {
+        "fresno-state": "about",
+        "oregon-state": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Title names Fresno State's coach reacting to a loss to Oregon State, establishing both schools' athletics though the sport itself is not stated here.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-11-30-0239"
+    },
+    "b1166c35a3321d12": {
+      "subjects": {
+        "fresno-state/football": "about",
+        "oregon-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full game recap of Fresno State's 38-10 home loss to Oregon State, with stats and quotes for both teams' football programs.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Juan Cebreiros Jr."
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-11-30-0239"
+    },
+    "babd4e99c44912f3": {
+      "subjects": {
+        "texas-state/mens-basketball": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Nicholls",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of Texas State men's basketball's 82-61 win over Nicholls, confirmed as men's by the 'his season high' reference, extending its undefeated start to 10-0.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Kaden Cuyler"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-11-30-0239"
     }
   },
   "runs": {
@@ -40063,6 +40164,43 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 35.81672759982757,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-11-30-0239": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-11-30T02:38:52.544139+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "publish": 6
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 3
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "3069b40ff877dd3b",
+          "source": "The Spokesman-Review",
+          "phrase": "Eastern Washington",
+          "kind": "not-ours"
+        },
+        {
+          "id": "babd4e99c44912f3",
+          "source": "The University Star",
+          "phrase": "Nicholls",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 15.580385599983856,
       "tokens": null,
       "tokens_source": null
     }
