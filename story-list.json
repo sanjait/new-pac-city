@@ -1,7 +1,91 @@
 {
-  "generated_at": "2026-11-30T02:03:19.163446+00:00",
+  "generated_at": "2026-11-30T14:03:15.681564+00:00",
   "teams": {
     "conference": [
+      {
+        "title": "Colorado State has an NCAA Tournament Date with UCLA in Tempe",
+        "link": "http://pac-12.com/news/2026/11/30/womens-volleyball-colorado-state-has-an-ncaa-tournament-date-with-ucla-in-tempe.aspx",
+        "link_kind": "item",
+        "date": "2026-11-29T21:21:46+00:00",
+        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/Kekua_Richards_Colorado_State_VB.png\" /><br /><br />Colorado State, who finished the Pac-12 women's volleyball season undefeated, and captured the conference's automatic bid with a Championship win this past Wednesday, found out its NCAA Tournament path on Sunday. The Rams will travel to Tempe, Arizona, to take on sixth-seeded UCLA on Thursday at 3 p.m. PT.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Pac-12 Conference",
+        "id": "2751e2f64dc899ee",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Mountain West and PAC-12 in the Rankings",
+        "link": "https://www.mwcconnection.com/college-football-rankings/96456/mountain-west-and-pac-12-in-the-rankings",
+        "link_kind": "item",
+        "date": "2026-11-29T20:37:38+00:00",
+        "summary": "Last week Boise State took a major tumble down the rankings after their loss to San Diego State? Were they able to gain any ground this week? New Mexico was narrowly on the outside looking in. Were they able to get back into the rankings this week? Let’s take a look. Despite having more votes [&#8230;]",
+        "author": "Zach Ballard",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "3bcf0e9f60cb8503",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "PAC-12 FLEX WEEK GAMES. FIVE TEAMS BECOME BOWL ELIGIBLE",
+        "link": "https://www.mwcconnection.com/pac-12-football/96640/boise-state-controls-their-destiny-heading-into-the-conference-championship-game-as-heavy-favorites-against-san-diego-state",
+        "link_kind": "item",
+        "date": "2026-11-29T18:00:00+00:00",
+        "summary": "Boise State holds off a stubborn Colorado State team 49-28, takes on San Diego State in the Conference Championship Boise State (10-2, 6-1, Pac-12) started off slow against cellar dweller Colorado State (3-9, 1-6 Pac-12), spotting the Rams a quick 14 points in front of 22,915 delighted fans at Canvas Stadium. This hope was short [&#8230;]",
+        "author": "Jeffrey Carter",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "4f9ca97e6b6ae236",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "2026 Mountain West Football Week 13 Recap",
+        "link": "https://www.mwcconnection.com/hawaii-warriors-football/96617/2026-mountain-west-football-week-13-recap",
+        "link_kind": "item",
+        "date": "2026-11-29T17:00:00+00:00",
+        "summary": "Week 13 of the 2026 season is in the books, and it was a rather tame week in terms of action in the Mountain West. Every spread favorite ended up with the win, one of which saw the nation’s only winless team finally break their streak. Four of the six games were decided by one [&#8230;]",
+        "author": "Chase Dulude",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "f3203ca6edf6aab6",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "2026 Pac-12 Week 13: Game Time, TV Schedule, Odds, Predictions",
+        "link": "https://www.mwcconnection.com/pac-12-discussion/96386/pac-12-football-games-week-13-fanduel-odds-games-predictions",
+        "link_kind": "item",
+        "date": "2026-11-28T16:00:00+00:00",
+        "summary": "The college football season is up and running. We are now entering conference play for the Pac-12. Check out the Week 11 action with all the info you need for the games this weekend. Share your thoughts in the comments and enjoy the games! Saturday, November 28th Boise State vs Colorado State (3:00 PM PT) [&#8230;]",
+        "author": "Mike Wittmann",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "3673e687fb39f5db",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "We’re not far off, but we’re off",
+        "link": "https://www.mwcconnection.com/san-jose-state-spartans-football/96566/close-enough-to-hurt-far-enough-to-cost",
+        "link_kind": "item",
+        "date": "2026-11-28T15:00:00+00:00",
+        "summary": "Close enough to hurt. Far enough to cost. Ken Niumatalolo said it quietly Friday night, after North Dakota State beat San Jose State 38-31 to close a 5-8 season. He said it the way a man reads a diagnosis he already long suspected. Then he said the part everyone heard. &#8220;I&#8217;m looking at everything,&#8221; said [&#8230;]",
+        "author": "Vic Aquino",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "494dc159f20f7d55",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "MWCConnection Reacts Results: Broncos should still be ranked.",
         "link": "https://www.mwcconnection.com/boise-state-broncos-football/96568/college-football-boise-state-broncos-nebraska-iowa",
@@ -112,76 +196,6 @@
         "source": "Mountain West Connection",
         "id": "7e8209864fcbec9a",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Lose big, lose close, win close, win big",
-        "link": "https://www.mwcconnection.com/utep-football/96365/lose-big-lose-close-win-close-win-big",
-        "link_kind": "item",
-        "date": "2026-11-27T14:00:00+00:00",
-        "summary": "Before this season, Scotty Walden explained his UTEP plan with an old Bobby Bowden line. First you lose big. Then you lose close. Then you win close. Then you win big. The Miners went the other way. They were 3-9 in Walden&#8217;s first year, 2-10 in his second and 1-9 when UTEP fired him Nov. [&#8230;]",
-        "author": "Vic Aquino",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "6ec74f9b097350c2",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Mountaintop View 11-27-26: Colorado State MBB, Utah State/Texas State, Boen Phelps",
-        "link": "https://www.mwcconnection.com/mountain-west-news/96458/mountaintop-view-11-27-26-colorado-state-mbb-utah-state-texas-state-boen-phelps",
-        "link_kind": "item",
-        "date": "2026-11-27T14:00:00+00:00",
-        "summary": "Colorado State MBB pulls off a dramatic win over Clemson in Maui Availability reports for Utah State-Texas State Boen Phelps is having a big season for Boise State PAC-12 “Flex” Week has been getting mixed reviews This article is critical of the “flex” week model. It argues that it fails to stack up to the [&#8230;]",
-        "author": "Zach Ballard",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "ffecab0799937181",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Air Force Football: Still in the Hunt",
-        "link": "https://www.mwcconnection.com/air-force-falcons-football/96527/air-force-football-thriving-again",
-        "link_kind": "item",
-        "date": "2026-11-27T13:00:00+00:00",
-        "summary": "At the United States Air Force Academy, they love a team that controls the clock, punches you squarely in the mouth from the first whistle, and leans on a defense that makes you earn every single blade of grass. Eleven years ago, Troy Calhoun rode that very formula all the way to a Mountain West [&#8230;]",
-        "author": "Sean OToole",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "647eefe73a84e85c",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "(No) Hate Week: Why Doesn’t The Mountain West Lean Into Rivalry Week Scheduling?",
-        "link": "https://www.mwcconnection.com/mountain-west-football/96514/no-hate-week-why-doesnt-the-mountain-west-lean-into-rivalry-week-scheduling",
-        "link_kind": "item",
-        "date": "2026-11-27T03:48:21+00:00",
-        "summary": "Rivalry week? Not quite. UNLV-Nevada will be the lone rivalry matchup this week in the Mountain West, as the feeling of true hatred between programs seems to be fleeting in the conference. Why doesn’t the Mountain West lean into rivalry scheduling like the rest of the country? In reality, the real question is: does the [&#8230;]",
-        "author": "Dan Allison",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "eecf6aef98ebfc7e",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "SJSU’s Sinatra finding his way, the long way",
-        "link": "https://www.mwcconnection.com/san-jose-state-spartans-football/96406/the-long-way-home-for-sjsu-kicker-trajan-sinatra",
-        "link_kind": "item",
-        "date": "2026-11-26T17:00:00+00:00",
-        "summary": "Practice at Foothill College, 16 miles north of SJSU, lets out around 6 p.m., right when Bay Area traffic is at its worst. On a bad day, the drive home to San Jose took Trajan Sinatra over an hour and a half. Some nights, he didn&#8217;t try. &#8220;I&#8217;d be so tired after practice,&#8221; said Sinatra. [&#8230;]",
-        "author": "Vic Aquino",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "8eb1a3501dc404dd",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -308,20 +322,6 @@
         "source": "Pac-12 Conference",
         "id": "2bd4e850de16da05",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Oregon State Surges Past Third-Seed Louisville to NCAA's Sweet 16",
-        "link": "http://pac-12.com/news/2026/11/23/mens-soccer-oregon-state-surges-past-third-seed-louisville-to-ncaas-sweet-16.aspx",
-        "link_kind": "item",
-        "date": "2026-11-22T22:32:52+00:00",
-        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/OSU_Goal_Celebration.png\" /><br /><br />Freshman defender Gavin Wolff's second half penalty lifted Oregon State past third-seeded Louisville on the road on Sunday to push the Beavers into the NCAA Sweet 16. OSU posted its second straight shutout in the NCAA Tournament, winning 1-0 over the Cardinals, and now have a date set with NC State, who upset second-seeded Maryland 2-1, in Corvallis on either Saturday or Sunday (Nov. 28-29). Details on the game date and time are expected to be announced on Monday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Pac-12 Conference",
-        "id": "e0ae885c15ce15b6",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -1878,6 +1878,62 @@
     ],
     "Fresno State": [
       {
+        "title": "\"It's a regression\": Jackson Moore on 'Dogs disappointing close to 2026 regular season",
+        "link": "https://www.yourcentralvalley.com/sports/local-sports/its-a-regression-jackson-moore-on-dogs-disappointing-close-to-2026-regular-season/",
+        "link_kind": "item",
+        "date": "2026-11-30T06:51:37+00:00",
+        "summary": "FRESNO, Calif. (KSEE/KGPE) - For a second time in three years, Fresno State Football finishes their regular season schedule with a 6-6 record. Barkboard.com publisher Jackson Moore dives into his reaction to an abysmal 2026 campaign for the Bulldogs.",
+        "author": "Dylan Morgan",
+        "duration": null,
+        "channel_url": "",
+        "source": "YourCentralValley",
+        "id": "9bde12eb29d08a6d",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Great Moment in Bulldog history: Rouse breaks all-time rushing record",
+        "link": "https://www.yourcentralvalley.com/bulldog-sports/great-moment-in-bulldog-history-rouse-breaks-all-time-rushing-record/",
+        "link_kind": "item",
+        "date": "2026-11-30T05:45:27+00:00",
+        "summary": "FRESNO, Calif. (KSEE/KGPE) – In this week's Great Moment in Bulldog History, Angelique Martinez looks back at a historic day at Bulldog Stadium in 2012. On September 15th, 2012 running back Robbie Rouse became the all-time leading rusher in Fresno State football history. Rouse had 144 rushing yards and four total touchdowns in the Bulldogs’ [...]",
+        "author": "Angelique Martinez",
+        "duration": null,
+        "channel_url": "",
+        "source": "YourCentralValley",
+        "id": "ff19ad2054384344",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Ultimate Insider: Worrell on 2026 season 'Disappointing'",
+        "link": "https://www.yourcentralvalley.com/bulldog-sports/ultimate-insider-worrell-on-2026-season-disappointing/",
+        "link_kind": "item",
+        "date": "2026-11-30T04:08:08+00:00",
+        "summary": "FRESNO, Calif. (KSEE/KGPE)- Former Fresno State safety Cameron Worrell joined Scott Bemis and Angelique Martinez in this week's Ultimate Insider. The trio discusses Fresno State's 38-10 loss to Oregon State. The Bulldogs wrap the regular season (6-6, 3-4 Pac-12). Fresno State awaits a potential invite to a Bowl game. Ultimate Insider is sponsored by Fresno Lexus.",
+        "author": "Angelique Martinez",
+        "duration": null,
+        "channel_url": "",
+        "source": "YourCentralValley",
+        "id": "de6f398d94dfcb9f",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Bulldogs hold off Jackrabbits to sweep New Orleans trip",
+        "link": "https://gobulldogs.com/news/2026/11/29/mens-basketball-bulldogs-hold-off-jackrabbits-to-sweep-new-orleans-trip",
+        "link_kind": "item",
+        "date": "2026-11-30T02:56:00+00:00",
+        "summary": "<img alt=\"Roger Fabrega Urpina\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/IMG_1548.JPG\" /><br /><br />NEW ORLEANS – Fresno State capped off an undefeated weekend in New Orleans with a thrilling 81-79 victory over South Dakota State on Sunday evening, extending its winning streak to three games.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "51eeb18daa6edab5",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
         "title": "Bulldogs close regular season at .500 following blowout home loss to Oregon State.",
         "link": "https://fscollegian.com/2026/11/bulldogs-close-regular-season-at-500-following-blowout-home-loss-to-oregon-state/",
         "link_kind": "item",
@@ -2418,20 +2474,6 @@
         "medium": "text"
       },
       {
-        "title": "Bulldogs ride explosive first half to 89-80 victory",
-        "link": "https://gobulldogs.com/news/2026/11/14/mens-basketball-bulldogs-ride-explosive-first-half-to-89-80-victory",
-        "link_kind": "item",
-        "date": "2026-11-15T04:49:00+00:00",
-        "summary": "<img alt=\"Bradey Henige\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/14/_DSC1107.jpeg\" /><br /><br />FRESNO, Calif. – Fresno State built a commanding 22-point halftime lead and held off a second-half surge from UC Riverside to secure an 89-80 victory on Saturday afternoon at the Save Mart Center.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "2aa23228b459bdde",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Bulldogs outpace Lumberjacks in 85-71 victory on Saturday",
         "link": "https://gobulldogs.com/news/2026/11/14/womens-basketball-bulldogs-outpace-lumberjacks-in-85-71-victory-on-saturday",
         "link_kind": "item",
@@ -2721,7 +2763,7 @@
         "link": "http://www.spokesman.com/stories/2026/nov/29/gonzaga-women-start-fourth-quarter-strong-to-beat-/",
         "link_kind": "item",
         "date": "2026-11-29T00:00:00+00:00",
-        "summary": "<p>In the Gonzaga women’s basketball team’s one-step-forward-one-step-back start, the Bulldogs took an expected step forward Sunday afternoon.</p><p>The Zags need to string a few steps forward considering what looms in their nonconference schedule. Just around the corner in an otherwise challenging start are matchups against two Power 4 teams.</p><p>Eastern Washington is no Power 4 team, but the Eagles gave Gonzaga all it could handle before timely made shots - particularly from the perimeter - lifted the Bulldogs to an 80-68 win before 988 at Reese Court, snapping EWU’s three-game winning streak.</p><p>Gonzaga (5-4) used a 9-0 start to the fourth quarter to build its biggest lead at 62-49. Then back-to-back 3-pointers from Lauren Whittaker and Allie Turner squashed the Eagles’ comeback hopes.</p><p>“You’ve heard me say five or six or seven times that we’ve had so far that we’ve got to stay together,” Gonzaga coach Lisa Fortier said. “Well they’ve (her players) have heard me say it about 20 times more than that. And I thought today we did a nice job of sticking together and covering for each other - even when we were in our zone. They just talked through it and that was the best thing I thought defensively that we did.”</p><p>Leave the Eagles open and they’ll fire away. Guard the Eagles tight and they’ll try to drive by players.</p><p>EWU (4-3) came into the game leading the nation with the fewest turnovers per game (nine). That’ll change after Sunday. The Eagles committed 18 and the majority of those were forced by Gonzaga.</p><p>A couple of missed layups followed by three straight turnovers proved detrimental to EWU in the opening moments of the final period. Kourtney Grossman, back after missing four games with an injury, hit a 3-pointer with 7:17 to go to momentarily stop the Zags’ momentum.</p><p>EWU pulled within 66-60 by the final media timeout. But the 3-pointers by Whittaker and Turner pushed Gonzaga’s lead back to double digits, and the Eagles couldn’t recover.</p><p>“It was just miscommunication in our defense,” EWU coach Joddie Gleason said. “We changed up how we wanted to defend … and it wasn’t something we had executed very much. They hit big shots and good players do that.”</p><p>Gonzaga played from behind early before going into halftime ahead 30-27. What would prove to be EWU’s last lead at 27-26 came on a basket from Elyn Bowers.</p><p>But the Eagles went scoreless the final 3 minutes, 44 seconds of the first half.</p><p>Turner hit a jumper followed by a basket inside by Whittaker and back-to-back 3-pointers from Whittaker as Gonzaga opened a 40-31 to open the third quarter.</p><p>Both teams got into foul trouble. Whittaker sat the final 4:20 of the first half with two fouls. Then she picked up her third and fourth fouls in the third quarter, and she sat on the bench the final 3:04. She came back with 6:04 to play in the fourth.</p><p>Fortier was impressed with the Eagles.</p><p>“They have a lot of firepower and they can all shoot it,” Fortier said. “They’re very well coached.”</p><p>Whittaker had a game-high 20 points in a season-low 20 minutes. Turner, who had an off night shooting from the field (3 of 11), made up for it by making 10 of 10 from the free-throw line for 17 and Teryn Gardner and Zeryhia Aokuso had 12 each.</p><p>Bowers led EWU with 20 points and Grossman had 14. Jaecy Eggers had a game-high 10 rebounds.</p><p>“We just didn’t finish,” Gleason said of her team’s fourth-quarter struggles. “We had good looks at the rim. We had open 3s. They went to the zone and it stagnated us a little bit. For whatever reason we weren’t hitting the shots. We had good looks.”</p><p>Gonzaga is off until Friday when it returns home to face Yale.</p><p>In a quirk in the schedule, EWU opens Big Sky Conference play at home Thursday against Portland State and Northern Colorado on Saturday before five more nonconference games.</p>",
+        "summary": "<p>In the Gonzaga women’s basketball team’s one-step-forward-one-step-back start, the Bulldogs took an expected step forward Sunday afternoon.</p><p>The Zags need to string a few steps forward considering what looms in their nonconference schedule. Just around the corner  are matchups against two Power Four teams.</p><p>Eastern Washington is no Power Four team, but the Eagles gave Gonzaga all it could handle before timely made shots – particularly from the perimeter – lifted the Bulldogs to an 80-68 win before 988 at Reese Court, snapping EWU’s three-game winning streak.</p><p>Gonzaga (5-4) used a 9-0 start to the fourth quarter to build its biggest lead at 62-49. Then back-to-back 3-pointers from Lauren Whittaker and Allie Turner squashed the Eagles’ comeback hopes.</p><p>“You’ve heard me say five or six or seven times that  &#8230; we’ve got to stay together,” Gonzaga coach Lisa Fortier said. “Well they’ve (her players)  heard me say it about 20 times more than that. And I thought today we did a nice job of sticking together and covering for each other – even when we were in our zone. They just talked through it and that was the best thing I thought defensively that we did.”</p><p>Leave the Eagles open and they’ll fire away. Guard the Eagles tight and they’ll try to drive by players.</p><p>EWU (4-3) came into the game leading the nation with the fewest turnovers per game (nine). That’ll change after Sunday. The Eagles committed 18 and the majority of those were forced by Gonzaga.</p><p>A couple of missed layups followed by three straight turnovers proved detrimental to EWU in the opening moments of the final period. Kourtney Grossman, back after missing four games with an injury, hit a 3-pointer with 7:17 to go to momentarily stop the Zags’ momentum.</p><p>EWU pulled within 66-60 by the final media timeout. But the 3-pointers by Whittaker and Turner pushed Gonzaga’s lead back to double digits, and the Eagles couldn’t recover.</p><p>“It was just miscommunication in our defense,” EWU coach Joddie Gleason said. “We changed up how we wanted to defend … and it wasn’t something we had executed very much. They hit big shots and good players do that.”</p><p>Gonzaga played from behind early before going into halftime ahead 30-27. What would prove to be EWU’s last lead at 27-26 came on a basket from Elyn Bowers.</p><p>But the Eagles went scoreless the final 3 minutes, 44 seconds of the first half.</p><p>Turner hit a jumper followed by a basket inside by Whittaker and back-to-back 3-pointers from Whittaker as Gonzaga opened a 40-31 lead to open the third quarter.</p><p>Both teams got into foul trouble. Whittaker sat the final 4:20 of the first half with two fouls. Then she picked up her third and fourth fouls in the third quarter, and she sat on the bench the final 3:04. She came back with 6:04 to play in the fourth.</p><p>Fortier was impressed with the Eagles.</p><p>“They have a lot of firepower and they can all shoot it,” Fortier said. “They’re very well coached.”</p><p>Whittaker had a game-high 20 points in a season-low 20 minutes. Turner, who had an off night shooting from the field (3 of 11), made up for it by making 10 of 10 from the free-throw line for 17 and Teryn Gardner and Zeryhia Aokuso had 12 each.</p><p>Bowers led EWU with 20 points and Grossman had 14. Jaecy Eggers had a game-high 10 rebounds.</p><p>“We just didn’t finish,” Gleason said of her team’s fourth-quarter struggles. “We had good looks at the rim. We had open 3s. They went to the zone and it stagnated us a little bit. For whatever reason we weren’t hitting the shots. We had good looks.”</p><p>Gonzaga is off until Friday when it returns home to face Yale.</p><p>In a quirk in the schedule, EWU opens Big Sky Conference play at home Thursday against Portland State and Northern Colorado on Saturday before five more nonconference games.</p>",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -4652,6 +4694,20 @@
     ],
     "San Diego State": [
       {
+        "title": "Aztecs Lose to Columbia 61-51",
+        "link": "https://goaztecs.com/news/2026/11/29/aztecs-lose-to-columbia-61-51",
+        "link_kind": "item",
+        "date": "2026-11-30T01:35:52+00:00",
+        "summary": "Maria Konstantinidou scored 14 points, her most as an Aztec, on 5-for-7 shooting. Natalia Martinez also scored 14 and was 4-for-5 from three. Bailey Barnhard, who was named to the All-Tournament Team, also scored in double-digits with 10 points.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "2c81dd048e717f36",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
         "title": "Aztecs Fall at Washington State, 20-14, in Regular Season Finale",
         "link": "https://goaztecs.com/news/2026/11/28/aztecs-fall-at-washington-state-14-20-in-regular-season-finale",
         "link_kind": "item",
@@ -4663,6 +4719,20 @@
         "source": "San Diego State Athletics",
         "id": "c8a5ef0763041b5b",
         "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Aztecs Fall Short vs. Stanford",
+        "link": "https://goaztecs.com/news/2026/11/28/aztecs-fall-short-vs-stanford",
+        "link_kind": "item",
+        "date": "2026-11-29T03:01:59+00:00",
+        "summary": "Eva DeChent paced the Aztecs with 14 points while bringing in a season-high seven rebounds. Nayli Padilla, who came off the bench for the first time since the season opener, scored 10 points, her most as an Aztec.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "cad448310acfae9b",
+        "sport": "wbb",
         "medium": "text"
       },
       {
@@ -6426,24 +6496,23 @@
         "id": "4ffd9dc660560e3e",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "#359: Fresno State vs SDSU Preview–It's a Make or Break Rivalry Game",
-        "link": "https://sonsofmontezuma.libsyn.com/359-fresno-state-vs-sdsu-previewits-a-make-or-break-rivalry-game",
-        "link_kind": "item",
-        "date": "2026-10-16T06:25:00+00:00",
-        "summary": "<p>We take a look at the Aztecs vs Bulldogs rivalry game with the Old Oil Can at stake. The Bulldogs are coming off a tough home loss to Boise State and the Aztecs may have some guys healthy again. Joining us is Ted McGovern writer for sonsofmontezuma.com and our Coach-C to go over the game tape.</p>",
-        "author": "",
-        "duration": 4196,
-        "channel_url": "",
-        "source": "Sons of Montezuma",
-        "id": "464b419cfb85b401",
-        "extent": "1h 10m",
-        "sport": "all",
-        "medium": "audio"
       }
     ],
     "Texas State": [
+      {
+        "title": "Bobcats Power Past Colonels in Tenth Consecutive Victory",
+        "link": "https://txst.com/news/2026/11/29/mens-basketball-bobcats-power-past-colonels-in-tenth-consecutive-victory.aspx",
+        "link_kind": "item",
+        "date": "2026-11-30T01:56:00+00:00",
+        "summary": "<img alt=\"Quel'Ron House\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/261129_MBB_NICHOLLS_AL_GAME-16.jpg\" /><br /><br />SAN MARCOS, Texas – Texas State is 10-0 for the first time since 1951-52 after an 82-61 win over Nicholls (2-5) on Sunday afternoon at Strahan Arena. The victory was also the Bobcats' 15th straight at home, matching the seventh-longest home win streak in program history.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "170d0af89e6a40c2",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Bobcats finish November undefeated with win over Nicholls",
         "link": "https://universitystar.com/37304/sports/bobcats-finish-november-undefeated-with-win-over-nicholls/",
@@ -6890,20 +6959,6 @@
         "source": "Texas State Athletics",
         "id": "f56667d426cb0fca",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Texas State to Host UIW on Wednesday Night",
-        "link": "https://txst.com/news/2026/11/17/mens-basketball-texas-state-to-host-uiw-on-wednesday-night.aspx",
-        "link_kind": "item",
-        "date": "2026-11-17T23:48:00+00:00",
-        "summary": "<img alt=\"Dimp Pernell\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/261113_MBB_VS_USM_INGAME_AC-81.jpg\" /><br /><br />SAN MARCOS, Texas – Texas State (5-0) looks to tie its best start since 1980-81 hosting in-state foe UIW (0-4) on Wednesday night. Tipoff from Strahan Arena is scheduled for 7 p.m. CT on the Pac-12 YouTube Channel.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "dd2d0ee13037f6a3",
-        "sport": "mbb",
         "medium": "text"
       },
       {
@@ -7601,6 +7656,48 @@
     ],
     "Washington State": [
       {
+        "title": "Cougar Postgame Notes - San Diego State",
+        "link": "https://wsucougars.com/news/2026/11/29/cougar-postgame-notes-san-diego-state",
+        "link_kind": "item",
+        "date": "2026-11-29T19:59:00+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "7af80bbcb88d9ed4",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "WSU Football: Longtime SID/Cougar Legend Bill Stevens raises the Cougar Flag! | 11/28/26",
+        "link": "https://wsucougars.com/news/2026/11/29/wsu-football-longtime-sidcougar-legend-bill-stevens-raises-the-cougar-flag-112826",
+        "link_kind": "item",
+        "date": "2026-11-29T19:32:40+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "635b576c35852aad",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "WSU Football: \"Untouched!\" Chris King | San Diego State Call of the Game | 11/28/26",
+        "link": "https://wsucougars.com/news/2026/11/29/wsu-football-untouched-chris-king-san-diego-state-call-of-the-game-112826",
+        "link_kind": "item",
+        "date": "2026-11-29T19:26:44+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "f568d33ffa4ffedd",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
         "title": "Coug Talk (WSU vs. San Diego State) 11-28-26",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/73a3cf2f-512c-49b5-8f0a-ef31a270b58d.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
         "link_kind": "enclosure",
@@ -7653,6 +7750,20 @@
         "medium": "audio"
       },
       {
+        "title": "WSU Football: 2026 Senior Ceremony | 11/28/26",
+        "link": "https://wsucougars.com/news/2026/11/29/wsu-football-2026-senior-ceremony-112826",
+        "link_kind": "item",
+        "date": "2026-11-29T09:38:09+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "3b398d90828f7376",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
         "title": "After down year, WSU football’s Kirby Moore finishes 1st season on high note",
         "link": "https://www.seattletimes.com/sports/wsu-cougar-football/after-down-year-wsu-footballs-kirby-moore-finishes-1st-season-on-high-note/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
         "link_kind": "item",
@@ -7691,6 +7802,20 @@
         "channel_url": "",
         "source": "Washington State Athletics",
         "id": "c6cac597ea41ad14",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Final thoughts from WSU's season-ending win over San Diego State | Rewind",
+        "link": "http://www.spokesman.com/stories/2026/nov/29/3-thoughts-from-wsus-season-ending-20-14-win-over-/",
+        "link_kind": "item",
+        "date": "2026-11-29T00:00:00+00:00",
+        "summary": "<p>PULLMAN – After a long stretch of nearly three months, the finish line has arrived for Washington State, which wrapped up its season on Saturday night.</p><p>Things ended mostly well for the Cougars, who concluded coach Kirby Moore’s debut season with a 20-14 win over visiting San Diego State, good for a 3-9 final record. WSU lost starting quarterback Owen Eshelman to an apparent knee injury after just three plays from scrimmage, and the severity of the injury remains unclear.</p><p>What does that mean for the future of the Cougs’ program? We will explore that in the coming days. For now, a series of three thoughts from WSU’s final game of the season.</p><p><strong>1. A sweet ending for tight end Hudson Cedarland</strong></p><p>If you aren’t familiar with the story of tight end Hudson Cedarland, you should be. A quick refresher: A native of Gig Harbor in the class of 2022 (which means he was recruited by none other than Nick Rolovich), Cedarland came to the Cougars’ program as a linebacker. He redshirted his freshman season, played sparingly as a sophomore then sustained an injury in 2024, costing him the majority of that year.</p><p>Toward the end of the calendar year, he was just about to walk away from the program because of his nagging injury history. H<a href=\"https://www.spokesman.com/stories/2025/apr/05/why-wsus-hudson-cedarland-moments-away-from-walkin\" target=\"_blank\">e opted to switch positions to tight end</a>, a move that former coach Jimmy Rogers and staff supported, keeping him in the fold for the 2025 season. But midway through that year, he sustained a leg injury, which kept him out for the most of the rest of the year.</p><p> During fall camp of this year, Cedarland went down again with a serious injury, which threatened to sideline him for the entirety of his final season. He was told by team medical staff that there was a possibility he wouldn’t play again this fall.</p><p>“So I just said, well, let’s freaking buckle up,” Cedarland said, “and do the best that we can and try and put the pads on one more time.”</p><p>Cedarland accomplished that goal, grinding through rehab in time to suit up for Saturday’s game, playing a total of seven snaps. That included the final few of the game, when the Cougs kneeled out the clock. Afterward, it was clear how much it meant to the fifth-year senior.</p><p>“When they told me on Friday in the team meeting that I was gonna be able to put the C on my jersey and be a captain for the game,” Cedarland said, “I mean, almost in tears, just like what this place means to me. Being able to wear this, I don’t take that lightly at all. Representing the Cougs out there as a captain, not very many people can say that, and being able to have that happen is just an absolute blessing.”</p><p><strong>2. Kirby Vorhees stars, but in a different way</strong></p><p>At the beginning of the game, when Eshelman went down with his injury, coaches were quick to pivot to Julian Dugger at quarterback. That meant shaking up their game plan in a way they didn’t see coming, and <a href=\"https://www.spokesman.com/stories/2026/nov/28/in-win-over-san-diego-state-to-end-year-wsu-coache\" target=\"_blank\">they deserve credit for doing so successfully</a>. A key tenet of that plan: slotting running back Kirby Vorhees in a different role.</p><p>Vorhees played the part of lead blocker for much of the night, helping clear space for the run-first Dugger, who piled up 29 carries for 185 yards and one touchdown. That helped WSU total 338 rushing yards, the team’s second-most of the season, behind the 535 they posted in a historic win over a historically bad Colorado State defense earlier this month.</p><p>Vorhees didn’t play as much in the second half, a curious development, but he totaled 40 snaps. He earned a Pro Football Focus run-blocking grade of 66.5, second on the team behind only receiver Branden Ganashamoorthy, who should also get a round of applause for his efforts. He posted a run-blocking grade of 67.4.</p><p>On the year, Vorhees has not graded out well as a run-blocker, checking in at No. 25 on the team with a grade of 53.8. That’s not a great grade, but it does highlight the fact that for one night, he stepped up in a key way and did something he isn’t always asked to.</p><p>“Kirby’s super unselfish, being a great teammate tonight,” Moore said. “Obviously, there’s been games where he’s had big games. There’s been games where he’s been disappointed in terms of the number of rush yards. And for him to just do his job, obviously, if he’s getting the ball or if he’s blocking for his teammates. On offense, we gotta get our best guys on the field. So there’s been a number of games where we’ve had multiple running back sets, to get Leo (Pulalasi), get Max (Woods), get Kirby, all those guys out there.”</p><p><strong>3. A fitting end to the season for WSU’s defense</strong></p><p>The Cougars’ defense was hardly perfect this season – they finish the year with just 11 sacks, second-to-last in the country, and with only 10 turnovers forced, which is No. 122 of 138 FBS teams – but for much of the season, that group kept WSU afloat.</p><p>So in poetic fashion, it was up to defensive coordinator Trent Bray’s group to secure one final stop to win the game. The Cougars obliged, getting a key deep pass breakup from safety Jaylen Thomas, who also ends the year with five interceptions. That’s tied for second nationally and first in the Pac-12.</p><p>For much of the season, the Cougars’ defense was sharp, but that group flew under the radar because of how badly their offense was struggling. But on Saturday, WSU defenders played some of their best ball. Linebacker Keith Brown piled up 12 tackles, clearing the 100-tackle mark on the season, and the Cougs registered four tackles for loss.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "1fa47221b1fa8056",
         "sport": "football",
         "medium": "text"
       },
@@ -8951,20 +9076,6 @@
         "extent": "1h 37m",
         "sport": "all",
         "medium": "audio"
-      },
-      {
-        "title": "How did WSU finally break out on the ground against Colorado State? Check out the missed tackles forced",
-        "link": "http://www.spokesman.com/stories/2026/nov/18/how-did-wsu-finally-break-out-on-the-ground-agains/",
-        "link_kind": "item",
-        "date": "2026-11-18T00:00:00+00:00",
-        "summary": "<p>PULLMAN – In all the chatter that orbited Washington State’s slow start on the ground, in all the ways of analyzing the reasons behind why the Cougars couldn’t get anything going from their running backs for the first nine games of the season, perhaps one reality flew under the radar.</p><p>Missed tackles.</p><p>As much as WSU’s offensive line couldn’t clear space for tailbacks Kirby Vorhees, Maxwell Woods and Leo Pulalasi, it was also true that those three weren’t exactly being elusive. Heading into the Cougars’ 73-7 win over Colorado State last weekend, those three had combined to force just three total missed tackles in Pac-12 play, according to Pro Football Focus.</p><p>The trio forced zero missed tackles against Fresno State, zero against Utah State – Pulalasi was largely untouched on his 54-yard touchdown rush – three against Oregon State, zero against Boise State and zero against San Diego State. They didn’t have tons of opportunities, but even so, they weren’t taking advantage of them.</p><p>How about this total number of missed tackles: 15. That’s how many the Cougs forced in their historic win over the Rams, setting a program record for points against an FBS opponent and most rushing yards in a game with 535. Vorhees forced five whiffs and Woods forced three, and when the game was out of reach, even freshman tailback Tre Hill Jr. got involved to the tune of three missed tackles forced. The Cougs also got two misses from receiver Tank Hawkins and one apiece from wideout Daniel Blood and quarterback Owen Eshelman.</p><p>“Just seeing how it was rolling early, just constant, I felt like we were flowing,” said Woods, who tallied his first WSU touchdown in the victory, a 2-yard surge in the fourth quarter. “Most of credit definitely goes to the O-line for sure. They did an amazing job on Saturday. Did their thing, gave me, Kirby and everyone else that ran the ball an opportunity to go do what they do best.”</p><!--[embed id=12517]--><p>“It was a great display of what happens when everyone’s in sync and  everything’s going the way that we planned it,” said Vorhees, who now has 489 yards and two touchdowns on the season, an average rush of 6.3 yards. “Maybe a little better than we planned it. But yeah, I think it was great out there. I think everyone played a humongous role in my success tonight.”</p><p>It certainly helped that Colorado State is now permitting nearly 48 points per game, which is on track to be the second-worst mark of all time, behind only a 2019 UMass team that yielded 52.7 points per game.</p><p>And a quick note on Pulalasi, who exited Saturday’s game after just seven snaps played: He is day-to-day with a hip injury, coach Kirby Moore said earlier this week, and his status for this Saturday’s game at Texas State is unclear.</p><p>In the few days since that CSU game, Vorhees has earned many of the headlines, and deservedly so. With a 98-yard touchdown rush, he registered a trio of superlatives: the longest rush in college football this year, the longest in WSU program history, plus the longest rush in Pac-12 history.</p><p>But not to be overshadowed was Woods, who picked up 108 yards on 15 carries and one touchdown, the first of his nearly two-year Cougar career. Even last winter, when he broke out with a huge outing in the Idaho Potato Bowl, he didn’t find the end zone. That trend changed on Saturday night, when he sneaked in from a pair of yards out.</p><p>“It felt good getting like the lid off the basket, almost. That’s probably the best way I describe it,” Woods said. “I was aware that that was my first touchdown, and it’s definitely been a little bit since I’ve gotten in the end zone. It almost kinda felt like a burden that’s just been relieved off my shoulders a little bit. It felt very good to get in the end zone.”</p><p>It’s been something of an up-and-down season for Woods, who used last year’s bowl game to springboard into this season, looking like a candidate for a huge year. That hasn’t yet come to fruition for Woods, who has totaled 61 carries for 311 yards and the one touchdown. But that’s been more obvious in his snap counts from game to game.</p><p>In three of the Cougars’ first four games of the season, Woods played 20-plus snaps every time, including a season-high 30 against FCS Duquesne. But when Pac-12 play arrived, his playing time diminished, dropping to as few as 11 snaps against Boise State. He also played just 12 snaps against Fresno State, then 14 against San Diego State.</p><p>But against Colorado State, Woods was on the field for 26 snaps, the most since he also played 26 against Utah State in early October. He made the most of it – but perhaps more interestingly, he felt he was already at a place where his up-and-down snap counts weren’t bothering him anyway.</p><!--[embed id=12518]--><p>“I just think that regardless of what the snaps look like, what the carries look like, whatever it is, always just gotta be ready for the moment, you know?” Woods said. “Obviously, I can feel happy, be mad, whatever it is. But at the end of the day, I wanna do what’s best for this team and whatever the coaches think is best for who’s out there or what situation we’re getting put into, I’m for it.</p><p>“I wanna do whatever it takes to win. I think the biggest thing that a lot of people around the building will say – and my mentality too – is you just gotta take advantage of every opportunity you get. If you get one play or if you get 60 plays, you gotta go out there and make the most of it every single time you get a chance.”</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "7333ca8f09e252cf",
-        "sport": "football",
-        "medium": "text"
       },
       {
         "title": "WSU earns first Division-I win of season with 79-63 victory over Hawaii in Everett",
