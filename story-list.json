@@ -1,35 +1,7 @@
 {
-  "generated_at": "2026-11-29T14:03:04.570327+00:00",
+  "generated_at": "2026-11-30T02:03:19.163446+00:00",
   "teams": {
     "conference": [
-      {
-        "title": "2026 Pac-12 Week 13: Game Time, TV Schedule, Odds, Predictions",
-        "link": "https://www.mwcconnection.com/pac-12-discussion/96386/pac-12-football-games-week-13-fanduel-odds-games-predictions",
-        "link_kind": "item",
-        "date": "2026-11-28T16:00:00+00:00",
-        "summary": "The college football season is up and running. We are now entering conference play for the Pac-12. Check out the Week 11 action with all the info you need for the games this weekend. Share your thoughts in the comments and enjoy the games! Saturday, November 28th Boise State vs Colorado State (3:00 PM PT) [&#8230;]",
-        "author": "Mike Wittmann",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "3673e687fb39f5db",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "We’re not far off, but we’re off",
-        "link": "https://www.mwcconnection.com/san-jose-state-spartans-football/96566/close-enough-to-hurt-far-enough-to-cost",
-        "link_kind": "item",
-        "date": "2026-11-28T15:00:00+00:00",
-        "summary": "Close enough to hurt. Far enough to cost. Ken Niumatalolo said it quietly Friday night, after North Dakota State beat San Jose State 38-31 to close a 5-8 season. He said it the way a man reads a diagnosis he already long suspected. Then he said the part everyone heard. &#8220;I&#8217;m looking at everything,&#8221; said [&#8230;]",
-        "author": "Vic Aquino",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "494dc159f20f7d55",
-        "sport": "all",
-        "medium": "text"
-      },
       {
         "title": "MWCConnection Reacts Results: Broncos should still be ranked.",
         "link": "https://www.mwcconnection.com/boise-state-broncos-football/96568/college-football-boise-state-broncos-nebraska-iowa",
@@ -182,6 +154,34 @@
         "source": "Mountain West Connection",
         "id": "647eefe73a84e85c",
         "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "(No) Hate Week: Why Doesn’t The Mountain West Lean Into Rivalry Week Scheduling?",
+        "link": "https://www.mwcconnection.com/mountain-west-football/96514/no-hate-week-why-doesnt-the-mountain-west-lean-into-rivalry-week-scheduling",
+        "link_kind": "item",
+        "date": "2026-11-27T03:48:21+00:00",
+        "summary": "Rivalry week? Not quite. UNLV-Nevada will be the lone rivalry matchup this week in the Mountain West, as the feeling of true hatred between programs seems to be fleeting in the conference. Why doesn’t the Mountain West lean into rivalry scheduling like the rest of the country? In reality, the real question is: does the [&#8230;]",
+        "author": "Dan Allison",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "eecf6aef98ebfc7e",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "SJSU’s Sinatra finding his way, the long way",
+        "link": "https://www.mwcconnection.com/san-jose-state-spartans-football/96406/the-long-way-home-for-sjsu-kicker-trajan-sinatra",
+        "link_kind": "item",
+        "date": "2026-11-26T17:00:00+00:00",
+        "summary": "Practice at Foothill College, 16 miles north of SJSU, lets out around 6 p.m., right when Bay Area traffic is at its worst. On a bad day, the drive home to San Jose took Trajan Sinatra over an hour and a half. Some nights, he didn&#8217;t try. &#8220;I&#8217;d be so tired after practice,&#8221; said Sinatra. [&#8230;]",
+        "author": "Vic Aquino",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "8eb1a3501dc404dd",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -453,6 +453,48 @@
     ],
     "Boise State": [
       {
+        "title": "Broncos Go Undefeated in Snake River Invitational",
+        "link": "https://broncosports.com/news/2026/11/29/mens-basketball-broncos-go-undefeated-in-snake-river-invitational",
+        "link_kind": "item",
+        "date": "2026-11-30T00:39:00+00:00",
+        "summary": "<img alt=\"Rayzhon Bergersen vs. North Dakota State\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/Bergersen__Rayzhon__6_.jpg\" /><br /><br />Leading wire-to-wire, Boise State defeated North Dakota State, 97-73, on Sunday afternoon in its final game of the Snake River Invitational.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "3facad28fa24bbdf",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Broncos Slide to No. 23 in Both National Polls",
+        "link": "https://broncosports.com/news/2026/11/29/football-broncos-national-rankings",
+        "link_kind": "item",
+        "date": "2026-11-29T19:05:00+00:00",
+        "summary": "<img alt=\"Dylan Riley Action\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/KH_FBvsCSU_075.JPG\" /><br /><br />The Broncos (10-2, 6-1 Pac-12) have been represented in the AP for 10 consecutive weeks and the Coaches Poll in eight straight weeks.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "5ed1a658823e1ae3",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Boise State to Play North Dakota State in Snake River Invitational Finale",
+        "link": "https://broncosports.com/news/2026/11/29/mens-basketball-boise-state-to-play-north-dakota-state-in-snake-river-invitational-finale",
+        "link_kind": "item",
+        "date": "2026-11-29T14:58:00+00:00",
+        "summary": "<img alt=\"Spencer Ahrens vs. North Texas\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/Spencer.jpg\" /><br /><br />Wrapping the Snake River Invitational, Boise State will play North Dakota State on Sunday afternoon.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "cd8421063a2d9daf",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
         "title": "Rams Tears Refill: Boise State at CSU Recap",
         "link": "https://firstkickwasgood.com/2026/11/28/rams-tears-repeat-boise-state-at-csu-recap/",
         "link_kind": "item",
@@ -569,7 +611,7 @@
         "link": "https://broncosports.com/news/2026/11/28/mens-basketball-broncos-set-to-face-north-texas-in-snake-river-invitational",
         "link_kind": "item",
         "date": "2026-11-28T15:11:00+00:00",
-        "summary": "<img alt=\"Pearson Carmichael vs. Drake\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/Carmichael__Pearson__12_.jpg\" /><br /><br />",
+        "summary": "<img alt=\"Pearson Carmichael vs. Drake\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/Carmichael__Pearson__12_.jpg\" /><br /><br />In game three of the Snake River Invitational, Boise State is slated to play North Texas on Saturday.",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -847,20 +889,6 @@
         "medium": "text"
       },
       {
-        "title": "Broncos Remain Ranked in AP, Coaches Poll",
-        "link": "https://broncosports.com/news/2026/11/22/football-broncos-remain-ranked-in-ap-coaches-poll",
-        "link_kind": "item",
-        "date": "2026-11-22T19:05:00+00:00",
-        "summary": "<img alt=\"Dylan Riley Action\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/22/DSC03874.jpg\" /><br /><br />The Broncos (9-2, 6-1 Pac-12) have been represented in the AP for nine consecutive weeks and the Coaches Poll in seven straight weeks.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "419a96d58babaae3",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "(Video) Post SDSU Press Conference With WR Akeem Wright, DE Virgin-Morgan, and Coach Danielson",
         "link": "https://firstkickwasgood.com/2026/11/22/video-post-sdsu-press-conference-with-wr-akeem-wright-de-virgin-morgan-and-coach-danielson/",
         "link_kind": "item",
@@ -1058,20 +1086,6 @@
         "medium": "text"
       },
       {
-        "title": "Broncos Suffer First Loss of the Season",
-        "link": "https://broncosports.com/news/2026/11/15/mens-basketball-broncos-suffer-first-loss-of-the-season",
-        "link_kind": "item",
-        "date": "2026-11-15T20:53:00+00:00",
-        "summary": "<img alt=\"Julian Bowie vs. Nebraska\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/15/DSC02157.jpg\" /><br /><br />Boise State suffered its first loss of the season, losing 102-75 to No. 25 Nebraska on Sunday afternoon at Sanford Pentagon.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "b86cf84f7717f8e6",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "(Video) Post Oregon State Press Conference With S Anderson, WR Jones, and Coach Danielson",
         "link": "https://firstkickwasgood.com/2026/11/14/video-post-oregon-state-press-conference-with-s-anderson-wr-jones-and-coach-danielson/",
         "link_kind": "item",
@@ -1139,20 +1153,6 @@
         "source": "Boise State Athletics",
         "id": "a8b8282d21d9d5a1",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Boise State Set to Play No. 25 Nebraska in Sioux Falls",
-        "link": "https://broncosports.com/news/2026/11/13/mens-basketball-boise-state-set-to-play-no-25-nebraska-in-sioux-falls",
-        "link_kind": "item",
-        "date": "2026-11-13T21:00:00+00:00",
-        "summary": "<img alt=\"Rayzhon Bergersen vs. Oakland\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/13/DSC07332.jpg\" /><br /><br />Aiming for its first 4-0 start since the 2017-18 campaign, Boise State heads east to Sioux Falls, South Dakota to play No. 25 Nebraska on Sunday at Sanford Pentagon.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "8e7d54e3a68777ce",
-        "sport": "mbb",
         "medium": "text"
       },
       {
@@ -1878,6 +1878,20 @@
     ],
     "Fresno State": [
       {
+        "title": "Bulldogs close regular season at .500 following blowout home loss to Oregon State.",
+        "link": "https://fscollegian.com/2026/11/bulldogs-close-regular-season-at-500-following-blowout-home-loss-to-oregon-state/",
+        "link_kind": "item",
+        "date": "2026-11-29T23:01:16+00:00",
+        "summary": "Fresno State’s senior night was spoiled Saturday night as Oregon State exacted revenge, defeating the Bulldogs 38-10 to close out the regular season.  In this team’s first meeting back on Halloween night, Fresno State was able to hold the high-flying Beavers&#8217; offense to 22 points. However, in the rematch, Oregon State’s offense flourished while the...",
+        "author": "Juan Cebreiros Jr. , Print Managing Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "b1166c35a3321d12",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Bulldogs fall to Oregon State in regular-season finale",
         "link": "https://gobulldogs.com/news/2026/11/28/football-bulldogs-fall-to-oregon-state-in-regular-season-finale",
         "link_kind": "item",
@@ -2038,20 +2052,6 @@
         "medium": "text"
       },
       {
-        "title": "McCarthy’s Mayhem continues on the road for Thanksgiving week",
-        "link": "https://fscollegian.com/2026/11/mccarthys-mayhem-continues-on-the-road-for-thanksgiving-week/",
-        "link_kind": "item",
-        "date": "2026-11-24T03:39:42+00:00",
-        "summary": "The Fresno State women’s basketball team will look to carry its early-season momentum onto the road as the Bulldogs begin a four-game road trip Tuesday, Nov. 24 against Florida Gulf Coast University.  Fresno State (3-1) enters the matchup riding a two-game winning streak after defeating New Mexico and Northern Arizona at the Save Mart Center. ...",
-        "author": "Paloma Schuller , Enterprise Sports Editor",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "0aa06da215ab2e63",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Bulldog Insider: Jackson Moore recaps win over CSU",
         "link": "https://www.yourcentralvalley.com/bulldog-sports/bulldog-insider-jackson-moore-recaps-win-over-csu/",
         "link_kind": "item",
@@ -2090,20 +2090,6 @@
         "channel_url": "",
         "source": "YourCentralValley",
         "id": "0ff0635150f397a5",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Fresno State baseball adds seven recruits to 2027-28 Diamond ‘Dogs roster",
-        "link": "https://fscollegian.com/2026/11/fresno-state-baseball-adds-seven-recruits-to-2027-28-diamond-dogs-roster/",
-        "link_kind": "item",
-        "date": "2026-11-24T00:09:11+00:00",
-        "summary": "The Fresno State Diamond ‘Dogs are welcoming seven new recruits following National Signing Day on Nov. 11. Of the seven signees, six are high school recruits and one is a junior college transfer. One signee is from Washington meanwhile Fresno State continues to build its recruiting presence in California, with the other six of the...",
-        "author": "Sam Quintero, Sports Reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "e122c2cb17035865",
         "sport": "all",
         "medium": "text"
       },
@@ -2716,6 +2702,34 @@
       }
     ],
     "Gonzaga": [
+      {
+        "title": "WBB Pulls Away from Eastern Washington to Win 80-68",
+        "link": "https://gozags.com/news/2026/11/29/womens-basketball-wbb-pulls-away-from-eastern-washington-80-68",
+        "link_kind": "item",
+        "date": "2026-11-30T00:41:00+00:00",
+        "summary": "<img alt=\"teryn garnder \" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/DSC00349.jpg\" /><br /><br />CHENEY, Wash. – Gonzaga women's basketball closed out November with an 80-68 win over Eastern Washington Sunday afternoon at Reese Court, using a strong second half to pull away from the Eagles.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Gonzaga Athletics",
+        "id": "5c3c044a807ca2c0",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Gonzaga women 'stick together' on defense, control fourth quarter to beat EWU in Cheney",
+        "link": "http://www.spokesman.com/stories/2026/nov/29/gonzaga-women-start-fourth-quarter-strong-to-beat-/",
+        "link_kind": "item",
+        "date": "2026-11-29T00:00:00+00:00",
+        "summary": "<p>In the Gonzaga women’s basketball team’s one-step-forward-one-step-back start, the Bulldogs took an expected step forward Sunday afternoon.</p><p>The Zags need to string a few steps forward considering what looms in their nonconference schedule. Just around the corner in an otherwise challenging start are matchups against two Power 4 teams.</p><p>Eastern Washington is no Power 4 team, but the Eagles gave Gonzaga all it could handle before timely made shots - particularly from the perimeter - lifted the Bulldogs to an 80-68 win before 988 at Reese Court, snapping EWU’s three-game winning streak.</p><p>Gonzaga (5-4) used a 9-0 start to the fourth quarter to build its biggest lead at 62-49. Then back-to-back 3-pointers from Lauren Whittaker and Allie Turner squashed the Eagles’ comeback hopes.</p><p>“You’ve heard me say five or six or seven times that we’ve had so far that we’ve got to stay together,” Gonzaga coach Lisa Fortier said. “Well they’ve (her players) have heard me say it about 20 times more than that. And I thought today we did a nice job of sticking together and covering for each other - even when we were in our zone. They just talked through it and that was the best thing I thought defensively that we did.”</p><p>Leave the Eagles open and they’ll fire away. Guard the Eagles tight and they’ll try to drive by players.</p><p>EWU (4-3) came into the game leading the nation with the fewest turnovers per game (nine). That’ll change after Sunday. The Eagles committed 18 and the majority of those were forced by Gonzaga.</p><p>A couple of missed layups followed by three straight turnovers proved detrimental to EWU in the opening moments of the final period. Kourtney Grossman, back after missing four games with an injury, hit a 3-pointer with 7:17 to go to momentarily stop the Zags’ momentum.</p><p>EWU pulled within 66-60 by the final media timeout. But the 3-pointers by Whittaker and Turner pushed Gonzaga’s lead back to double digits, and the Eagles couldn’t recover.</p><p>“It was just miscommunication in our defense,” EWU coach Joddie Gleason said. “We changed up how we wanted to defend … and it wasn’t something we had executed very much. They hit big shots and good players do that.”</p><p>Gonzaga played from behind early before going into halftime ahead 30-27. What would prove to be EWU’s last lead at 27-26 came on a basket from Elyn Bowers.</p><p>But the Eagles went scoreless the final 3 minutes, 44 seconds of the first half.</p><p>Turner hit a jumper followed by a basket inside by Whittaker and back-to-back 3-pointers from Whittaker as Gonzaga opened a 40-31 to open the third quarter.</p><p>Both teams got into foul trouble. Whittaker sat the final 4:20 of the first half with two fouls. Then she picked up her third and fourth fouls in the third quarter, and she sat on the bench the final 3:04. She came back with 6:04 to play in the fourth.</p><p>Fortier was impressed with the Eagles.</p><p>“They have a lot of firepower and they can all shoot it,” Fortier said. “They’re very well coached.”</p><p>Whittaker had a game-high 20 points in a season-low 20 minutes. Turner, who had an off night shooting from the field (3 of 11), made up for it by making 10 of 10 from the free-throw line for 17 and Teryn Gardner and Zeryhia Aokuso had 12 each.</p><p>Bowers led EWU with 20 points and Grossman had 14. Jaecy Eggers had a game-high 10 rebounds.</p><p>“We just didn’t finish,” Gleason said of her team’s fourth-quarter struggles. “We had good looks at the rim. We had open 3s. They went to the zone and it stagnated us a little bit. For whatever reason we weren’t hitting the shots. We had good looks.”</p><p>Gonzaga is off until Friday when it returns home to face Yale.</p><p>In a quirk in the schedule, EWU opens Big Sky Conference play at home Thursday against Portland State and Northern Colorado on Saturday before five more nonconference games.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "3069b40ff877dd3b",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "No. 22 Gonzaga Falls in Overtime to Creighton",
         "link": "https://gozags.com/news/2026/11/27/mens-basketball-no-22-gonzaga-falls-in-overtime-to-creighton",
@@ -3367,20 +3381,6 @@
         "medium": "text"
       },
       {
-        "title": "WBB Falls Just Short at Stanford, 67-65",
-        "link": "https://gozags.com/news/2026/11/15/womens-basketball-wbb-falls-just-short-at-stanford-67-65",
-        "link_kind": "item",
-        "date": "2026-11-16T00:13:00+00:00",
-        "summary": "<img alt=\"whittaker\" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/15/DSC08650.jpg\" /><br /><br />",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Gonzaga Athletics",
-        "id": "39f1dd148353c424",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "LSU Uses Last Second Shot to Beat Gonzaga, 81-80",
         "link": "https://gozags.com/news/2026/11/14/mens-basketball-lsu-uses-last-second-shot-to-beat-gonzaga-81-80",
         "link_kind": "item",
@@ -3648,6 +3648,62 @@
       }
     ],
     "Oregon State": [
+      {
+        "title": "Oregon State's top scorer Freitag out but expected back 'soon'",
+        "link": "https://www.oregonlive.com/beavers/2026/11/oregon-state-basketballs-leading-scorer-daniel-freitag-out-with-left-leg-injury-expected-back-soon.html",
+        "link_kind": "item",
+        "date": "2026-11-30T00:08:02+00:00",
+        "summary": "Oregon State's top scorer Daniel Freitag is sidelined with a left leg injury but is expected to return soon, with Legend Smiley stepping in to start.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "5a8118b3e528f15a",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Josiah Lake II carries Oregon State past Milwaukee in OT",
+        "link": "https://www.oregonlive.com/beavers/2026/11/josiah-lake-ii-oregon-state-basketball-pull-away-from-milwaukee-in-overtime.html",
+        "link_kind": "item",
+        "date": "2026-11-29T23:56:25+00:00",
+        "summary": "Josiah Lake II scored 20 of his 22 points during the second half and overtime, including the go-ahead layup off a spin move with 55.6 to go in regulation",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "8cea63b02f6c743c",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Beavers Move to 9-0 with Overtime Win",
+        "link": "https://osubeavers.com/news/2026/11/29/mens-basketball-beavers-move-to-9-0-with-overtime-win",
+        "link_kind": "item",
+        "date": "2026-11-29T22:50:00+00:00",
+        "summary": "<img alt=\"Smiley\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/ECS05581.jpg\" /><br /><br />CORVALLIS – The Oregon State men's basketball team continued its undefeated start to the season Sunday with an 85-76 overtime win over Milwaukee at Gill Coliseum.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "2a2942c5248cd9db",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "What Matt Entz said after Fresno State lost to Oregon State",
+        "link": "https://www.oregonlive.com/beavers/2026/11/what-matt-entz-said-after-fresno-state-lost-to-oregon-state.html",
+        "link_kind": "item",
+        "date": "2026-11-29T14:09:41+00:00",
+        "summary": "What Matt Entz said after losing to Oregon State",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "90fc7887bfc19d36",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "What JaMarcus Shephard said after Oregon State beat Fresno State",
         "link": "https://www.oregonlive.com/beavers/2026/11/what-jamarcus-shephard-said-after-oregon-state-beat-fresno-state.html",
@@ -4308,20 +4364,6 @@
         "medium": "text"
       },
       {
-        "title": "Oregon State opens as underdog in Fresno State rematch",
-        "link": "https://www.oregonlive.com/beavers/2026/11/oregon-state-opens-as-slight-underdog-at-fresno-state.html",
-        "link_kind": "item",
-        "date": "2026-11-22T20:08:57+00:00",
-        "summary": "Oregon State is a narrow underdog in its rematch with Fresno State.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "5741f12adc28af6d",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "WBB Opens Scout Jacksonville Classic Monday Morning",
         "link": "https://osubeavers.com/news/2026/11/22/womens-basketball-wbb-opens-scout-jacksonville-classic-monday-morning",
         "link_kind": "item",
@@ -4548,20 +4590,6 @@
         "medium": "text"
       },
       {
-        "title": "Beavers To Host East Texas A&M in Monday Tilt",
-        "link": "https://osubeavers.com/news/2026/11/15/mens-basketball-beavers-to-host-east-texas-am-in-monday-tilt",
-        "link_kind": "item",
-        "date": "2026-11-15T19:54:00+00:00",
-        "summary": "<img alt=\"Evans\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/15/DSC02914.jpeg\" /><br /><br />THE GAME: Oregon State hosts East Texas A&M on Monday night.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "20b835732b77aad5",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Oregon State's Huge Task At Boise State, and Atkinson's 2027 Commitment",
         "link": "https://traffic.megaphone.fm/TDSPT9459319551.mp3",
         "link_kind": "enclosure",
@@ -4624,7 +4652,7 @@
     ],
     "San Diego State": [
       {
-        "title": "Aztecs Fall at Washington State 20-14 in Regular Season Finale",
+        "title": "Aztecs Fall at Washington State, 20-14, in Regular Season Finale",
         "link": "https://goaztecs.com/news/2026/11/28/aztecs-fall-at-washington-state-14-20-in-regular-season-finale",
         "link_kind": "item",
         "date": "2026-11-29T03:44:41+00:00",
@@ -6413,51 +6441,23 @@
         "extent": "1h 10m",
         "sport": "all",
         "medium": "audio"
-      },
-      {
-        "title": "San Diego State Football Announces Promotions for Homecoming Weekend",
-        "link": "https://goaztecs.com/news/2026/10/15/san-diego-state-football-announces-promotions-for-homecoming-weekend",
-        "link_kind": "item",
-        "date": "2026-10-16T01:18:56+00:00",
-        "summary": "San Diego State has officially announced its promotions for the Aztec’s Homecoming game against The Team Up North.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "4fb6e41698e7a4c9",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "SDSU Football to Honor 1966 and 1986 Conference Championship Teams on Saturday",
-        "link": "https://goaztecs.com/news/2026/10/15/sdsu-football-to-honor-1966-and-1986-conference-championship-teams-on-saturday",
-        "link_kind": "item",
-        "date": "2026-10-15T18:14:39+00:00",
-        "summary": "Aztecs meet Fresno State at 7:30 p.m. PT for Homecoming game.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "cdca6a828447ebad",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Aztecs National TV Schedule Released",
-        "link": "https://goaztecs.com/news/2026/10/15/aztecs-national-tv-schedule-released",
-        "link_kind": "item",
-        "date": "2026-10-15T18:00:00+00:00",
-        "summary": "A program record six San Diego State women’s basketball games will be broadcast on national television, the Pac-12 announced Thursday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "11f5a78f7b8fbc7f",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Texas State": [
+      {
+        "title": "Bobcats finish November undefeated with win over Nicholls",
+        "link": "https://universitystar.com/37304/sports/bobcats-finish-november-undefeated-with-win-over-nicholls/",
+        "link_kind": "item",
+        "date": "2026-11-30T01:46:22+00:00",
+        "summary": "Junior guard Quel&#8217;Ron House led with 17 points as the Texas State Bobcats extended its undefeated start to 10 games Sunday, rolling past Nicholls 82-61 at Strahan Arena. Sophomore forward DJ Hall added to the win with 15 points, three rebounds and one assist on 7-of-8 shooting, while senior forward Paul Djobet adscoreded 11 points,...",
+        "author": "Kaden Cuyler, Sports Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The University Star",
+        "id": "babd4e99c44912f3",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Bobcats’ comeback comes up short in flex-game rematch at Utah State",
         "link": "https://universitystar.com/37301/sports/bobcats-comeback-comes-up-short-in-flex-game-rematch-at-utah-state/",
@@ -6851,20 +6851,6 @@
         "medium": "text"
       },
       {
-        "title": "Former Bobcat pitcher Levi Wells makes the Baltimore Orioles 40-man roster",
-        "link": "https://universitystar.com/37268/sports/former-bobcat-pitcher-levi-wells-makes-the-baltimore-orioles-40-man-roster/",
-        "link_kind": "item",
-        "date": "2026-11-20T20:39:22+00:00",
-        "summary": "Former Texas State pitcher Levi Wells made the MLB&#8217;s Baltimore Orioles&#8217; 40-man roster earlier this week on Nov. 17 Wells, the 23rd ranked prospect for the Orioles according to MLB&#8217;s official prospect ratings, was one of seven prospects added to Baltimore&#8217;s 40-man roster ahead of the Rule 5 draft deadline, a way for teams to...",
-        "author": "Cash Arenas, Sports Reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The University Star",
-        "id": "b8553a58efe1d0f0",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Game Preview: TXST vs Washington State",
         "link": "https://txst.com/news/2026/11/19/football-game-preview-txst-vs-washington-state.aspx",
         "link_kind": "item",
@@ -6992,6 +6978,34 @@
       }
     ],
     "Utah State": [
+      {
+        "title": "Women’s Basketball Faces In-State Challenge at Utah",
+        "link": "https://utahstateaggies.com/news/2026/11/29/womens-basketball-womens-basketball-faces-in-state-challenge-at-utah.aspx",
+        "link_kind": "item",
+        "date": "2026-11-29T23:03:00+00:00",
+        "summary": "<img alt=\"Sami Mancini calls out the defensive play call during a recent home game for Utah State women's basketball\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/PAN07498.jpg\" /><br /><br />TIP-OFF",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Utah State Athletics",
+        "id": "4dc9fd1d4f187031",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Aggies Fall For First Time in 77-71 Loss at New Mexico",
+        "link": "https://utahstateaggies.com/news/2026/11/29/mens-basketball-aggies-fall-for-first-time-in-77-71-loss-at-new-mexico.aspx",
+        "link_kind": "item",
+        "date": "2026-11-29T22:30:00+00:00",
+        "summary": "<img alt=\"MBB\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/DSC00630.png\" /><br /><br />Utah State men's basketball (7-1, 0-0 Pac-12) suffered its first misstep of the season Sunday afternoon at The Pit in Albuquerque, falling for the first time in a 77-71 loss to New Mexico.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Utah State Athletics",
+        "id": "7050f9e0a15c7db9",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Aggie Football Celebrates Senior Day with Offensive Explosion in 37-31 Win Over Texas State",
         "link": "https://utahstateaggies.com/news/2026/11/29/aggie-football-celebrates-senior-day-with-offensive-explosion-in-37-31-win-over-texas-state.aspx",
@@ -7357,20 +7371,6 @@
         "medium": "text"
       },
       {
-        "title": "Falslev Named Lute Olson Award National Player of the Week",
-        "link": "https://utahstateaggies.com/news/2026/11/16/mens-basketball-falslev-named-lute-olson-award-national-player-of-the-week.aspx",
-        "link_kind": "item",
-        "date": "2026-11-16T18:28:00+00:00",
-        "summary": "<img alt=\"Mason Falslev\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/DSC00222.jpg\" /><br /><br />After helping Utah State men's basketball to a pair of dominant wins last week, defeating Utah Tech 118-86 on Tuesday and UC San Diego 120-82 on Friday, senior guard Mason Falslev was named the Lute Olsen Award National Player of the Week.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Utah State Athletics",
-        "id": "7601fd1d13dfb716",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Utah State Football Continues Road Swing at Oregon State on Saturday",
         "link": "https://utahstateaggies.com/news/2026/11/16/utah-state-football-continues-road-swing-at-oregon-state-on-saturday.aspx",
         "link_kind": "item",
@@ -7479,20 +7479,6 @@
         "channel_url": "",
         "source": "Utah State Athletics",
         "id": "bd12dd4384665d88",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Women’s Basketball Returns Home to Host Idaho State and Bethune-Cookman",
-        "link": "https://utahstateaggies.com/news/2026/11/10/womens-basketball-womens-basketball-returns-home-to-host-idaho-state-and-bethune-cookman.aspx",
-        "link_kind": "item",
-        "date": "2026-11-10T17:51:00+00:00",
-        "summary": "<img alt=\"Mirembe Twehamye Montanana dribbles up the court during the team's game against LMU\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/10/DSC06770.jpg\" /><br /><br />TIP-OFF",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Utah State Athletics",
-        "id": "1002d344e067d2c7",
         "sport": "wbb",
         "medium": "text"
       },
@@ -7615,11 +7601,63 @@
     ],
     "Washington State": [
       {
+        "title": "Coug Talk (WSU vs. San Diego State) 11-28-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/73a3cf2f-512c-49b5-8f0a-ef31a270b58d.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-11-29T16:02:00+00:00",
+        "summary": "<p>Postgame coverage from WSU's 20-14 win at Gesa Field against San Diego State on 11-28-26</p>",
+        "author": "",
+        "duration": 6102,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "7b7f8654225c086f",
+        "extent": "1h 42m",
+        "sport": "all",
+        "medium": "audio",
+        "also": [
+          "Washington State Athletics"
+        ]
+      },
+      {
+        "title": "Cougar Football Replay (WSU vs. San Diego State) 11-28-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f2834852-ddc6-45a1-be7d-a444422a42f3.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-11-29T16:01:00+00:00",
+        "summary": "<p>Full game broadcast from WSU's 20-14 win at Gesa Field against San Diego State on 11-28-26.</p>",
+        "author": "",
+        "duration": 15059,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "f935eb32ea21cf8f",
+        "extent": "4h 11m",
+        "sport": "football",
+        "medium": "audio",
+        "also": [
+          "The Seattle Times",
+          "Washington State Athletics"
+        ]
+      },
+      {
+        "title": "Cougar Tailgate Show (WSU vs. San Diego State) 11-28-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/9979a08d-5839-46a2-8610-b5a46d6d872b.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-11-29T16:00:00+00:00",
+        "summary": "<p>Cougar Tailgate Show pregame coverage prior to the WSU vs. San Diego State game on 11-28-26.</p>",
+        "author": "",
+        "duration": 7493,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "8bafff1f0cf64931",
+        "extent": "2h 5m",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
         "title": "After down year, WSU football’s Kirby Moore finishes 1st season on high note",
         "link": "https://www.seattletimes.com/sports/wsu-cougar-football/after-down-year-wsu-footballs-kirby-moore-finishes-1st-season-on-high-note/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
         "link_kind": "item",
         "date": "2026-11-29T06:08:16+00:00",
-        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/11/11212026_tzr_tzr_190442.jpg?d=1200x630\"><br/>Despite their starting QB going down after three plays, WSU football rallied to beat San Diego State in its season finale. Kirby Moore deserves a lot of credit.",
+        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/11/11292026_tzr_tzr_162852.jpg?d=1200x630\"><br/>Despite their starting QB going down after three plays, WSU football rallied to beat San Diego State in its season finale. Kirby Moore deserves a lot of credit.",
         "author": "Greg Woods",
         "duration": null,
         "channel_url": "",
@@ -7627,24 +7665,6 @@
         "id": "6ce2458d7d8f0348",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "WSU Football: Highlights vs. San Diego State | 11/28/26",
-        "link": "https://wsucougars.com/news/2026/11/28/wsu-football-highlights-vs-san-diego-state-112826",
-        "link_kind": "item",
-        "date": "2026-11-29T04:50:00+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "eeb14f25da74c504",
-        "sport": "football",
-        "medium": "text",
-        "also": [
-          "The Seattle Times",
-          "Washington State Cougars Podcast"
-        ]
       },
       {
         "title": "WSU beats San Diego State in season finale after QB exits due to injury",
@@ -10083,6 +10103,36 @@
         "medium": "text"
       },
       {
+        "title": "Coug Talk (WSU vs. San Diego State) 10-31-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/5fd7efc2-cde7-42cd-9b5d-2226d65bc22e.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-11-01T16:02:00+00:00",
+        "summary": "<p>Postgame coverage from WSU's 26-20 loss at San Diego State 10-31-26.</p>",
+        "author": "",
+        "duration": 6809,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "1b8c352c95d1495c",
+        "extent": "1h 53m",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
+        "title": "Cougar Football Replay (WSU vs. San Diego State) 10-31-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a55bc7fd-a2d5-450b-913c-6801c2586f71.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-11-01T16:01:00+00:00",
+        "summary": "<p>Full game broadcast from WSU's 26-20 loss at San Diego State 10-31-26.</p>",
+        "author": "",
+        "duration": 13032,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "a32f98a29f1bb9c6",
+        "extent": "3h 37m",
+        "sport": "football",
+        "medium": "audio"
+      },
+      {
         "title": "Cougar Tailgate Show (WSU vs. San Diego State) 10-31-26",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/0e5ea9dd-39a3-4e97-890b-dae7b33c4464.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
         "link_kind": "enclosure",
@@ -10096,20 +10146,6 @@
         "extent": "1h 51m",
         "sport": "all",
         "medium": "audio"
-      },
-      {
-        "title": "WSU Football: Kirby Moore | San Diego State Postgame | 10/31/26",
-        "link": "https://wsucougars.com/news/2026/10/31/wsu-football-kirby-moore-san-diego-state-postgame-103126",
-        "link_kind": "item",
-        "date": "2026-11-01T05:02:20+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "08ddf7a07df16f03",
-        "sport": "football",
-        "medium": "text"
       },
       {
         "title": "WSU Football: Owen Eshelman | Jaylen Thomas | Daniel Blood | San Diego State Postgame | 10/31/26",
@@ -10249,6 +10285,20 @@
         "source": "The Spokesman-Review",
         "id": "4b80e081e176613b",
         "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "What WSU football needs to happen to beat San Diego State",
+        "link": "https://www.seattletimes.com/sports/wsu-cougar-football/what-wsu-football-needs-to-happen-to-beat-san-diego-state/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
+        "link_kind": "item",
+        "date": "2026-10-30T23:47:16+00:00",
+        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/10/10302026_tzr_tzr_164303.jpg?d=1200x630\"><br/>Looking to earn its first FBS win of the season and end a five-game slide, WSU will need to exploit San Diego State's beleaguered defense.",
+        "author": "Greg Woods",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Seattle Times",
+        "id": "02d169be3cdd2fae",
+        "sport": "football",
         "medium": "text"
       },
       {
@@ -11107,20 +11157,6 @@
         "source": "The Spokesman-Review",
         "id": "2ec5e37bde66e69c",
         "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Pac-12 Announces 2026-27 Women's Basketball TV and Tip Time Schedule",
-        "link": "https://wsucougars.com/news/2026/10/15/pac-12-announces-2026-27-womens-basketball-tv-schedule-and-times",
-        "link_kind": "item",
-        "date": "2026-10-15T18:00:00+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "a3eb6fb34d8a2b60",
-        "sport": "wbb",
         "medium": "text"
       }
     ]
