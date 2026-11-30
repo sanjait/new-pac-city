@@ -34662,6 +34662,120 @@
       ],
       "extent": "3 min read",
       "run": "run_2026-11-30-0239"
+    },
+    "1fa47221b1fa8056": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece is a season-ending recap of Washington State football, covering Cougars players and performance throughout.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-11-30-1440"
+    },
+    "3bcf0e9f60cb8503": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Boise State's football ranking movement after beating Colorado State is the subject.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-11-30-1440"
+    },
+    "4f9ca97e6b6ae236": {
+      "subjects": {
+        "boise-state/football": "about",
+        "colorado-state/football": "about",
+        "san-diego-state/football": "about",
+        "washington-state/football": "about",
+        "texas-state/football": "about",
+        "utah-state/football": "about",
+        "oregon-state/football": "about",
+        "fresno-state/football": "about",
+        "conference": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full recap of the week's results gives each of eight covered football teams its own detailed treatment.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jeffrey Carter"
+      ],
+      "extent": "10 min read",
+      "run": "run_2026-11-30-1440"
+    },
+    "9bde12eb29d08a6d": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Headline and summary establish Fresno State football's 6-6 finish and a commentator's reaction as the subject.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Dylan Morgan"
+      ],
+      "run": "run_2026-11-30-1440"
+    },
+    "de6f398d94dfcb9f": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish Fresno State football's season-ending loss and record as the subject.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-11-30-1440"
+    },
+    "f3203ca6edf6aab6": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "The recap covers only Mountain West teams outside the nine covered schools; no covered program appears.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Chase Dulude"
+      ],
+      "extent": "16 min read",
+      "run": "run_2026-11-30-1440"
+    },
+    "ff19ad2054384344": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A former Fresno State player's rushing record is the subject of this recurring history feature.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-11-30-1440"
     }
   },
   "runs": {
@@ -40201,6 +40315,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 15.580385599983856,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-11-30-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-11-30T14:39:01.237396+00:00",
+      "items": 7,
+      "verdict_counts": {
+        "publish": 6,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 3
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "3bcf0e9f60cb8503",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 14.264934999868274,
       "tokens": null,
       "tokens_source": null
     }
