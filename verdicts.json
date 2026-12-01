@@ -34776,6 +34776,153 @@
         "Angelique Martinez"
       ],
       "run": "run_2026-11-30-1440"
+    },
+    "0490ba3b232c649b": {
+      "subjects": {
+        "texas-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Quarters-format scoring in the recap identifies the women's team, with Texas State's win over UTEP as the subject.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Carisa Arellano"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-01-0240"
+    },
+    "194e42377f07cf5d": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary establish Oregon State basketball received its first poll votes since 2020.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-01-0240"
+    },
+    "269baf20458c59e9": {
+      "subjects": {
+        "utah-state/mens-basketball": "involves",
+        "oregon-state/mens-basketball": "involves",
+        "texas-state/mens-basketball": "involves",
+        "boise-state/mens-basketball": "involves"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "This mid-major column gives Utah State, Oregon State and Texas State each a dedicated analysis paragraph and previews a Boise State game.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "8 min read",
+      "lock": "free",
+      "run": "run_2026-12-01-0240"
+    },
+    "4b80e1cdbd784339": {
+      "subjects": {
+        "oregon-state/football": "about",
+        "fresno-state/football": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The headline and summary establish a takeaways recap of Oregon State's football win over Fresno State.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-01-0240"
+    },
+    "5e337ad1ec6298bd": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary establishes Fresno State football is parting ways with its offensive coordinator.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-01-0240"
+    },
+    "7474d88e69d2b87c": {
+      "subjects": {
+        "boise-state/football": "about",
+        "texas-state/football": "about",
+        "san-diego-state/football": "about",
+        "fresno-state/football": "about",
+        "oregon-state/football": "about",
+        "utah-state/football": "about",
+        "washington-state/football": "about",
+        "colorado-state/football": "about",
+        "conference": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "This Pac-12 football power-rankings column ranks and comments on all eight football-playing conference schools plus conference-wide postseason context.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jon Wilner"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-01-0240"
+    },
+    "96adf9c3f083b547": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about",
+        "utah-state/mens-basketball": "involves",
+        "oregon-state/mens-basketball": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The story is about Gonzaga's poll drop and devotes paragraphs to Utah State's and Oregon State's standing in the receiving-votes list.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-01-0240"
+    },
+    "97f3c8405ce320f9": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece frames a G League game entirely around three former Gonzaga players, coverage of alumni that attaches to the program.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-01-0240"
+    },
+    "e7187d920617fa81": {
+      "subjects": {
+        "boise-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "One paragraph of this weekend digest covers Boise State's comeback win and its path to the conference championship game.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-01-0240"
     }
   },
   "runs": {
@@ -40349,6 +40496,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 14.264934999868274,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-01-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-01T02:39:17.817038+00:00",
+      "items": 9,
+      "verdict_counts": {
+        "publish": 9
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 22.272685500094667,
       "tokens": null,
       "tokens_source": null
     }
