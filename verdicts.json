@@ -34923,6 +34923,244 @@
       ],
       "extent": "2 min read",
       "run": "run_2026-12-01-0240"
+    },
+    "08da72757fbea50b": {
+      "subjects": {
+        "fresno-state/football": "about",
+        "boise-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports the death of a coach who built his reputation at Fresno State and, per the text, was serving as Boise State's defensive line coach at the time.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The text names his current employer only as 'the Broncos'; reading that as Boise State requires recognizing the mascot rather than an explicit school name.",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "0f3a778c86270329": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Fresno State football's split with its offensive coordinator.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cristian Ceballos"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "20e5a17638e38aa0": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Fresno State men's basketball's win over South Dakota State in a showcase.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "4b7cef2bb2b70ecd": {
+      "subjects": {
+        "fresno-state/football": "about",
+        "oregon-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece is about Fresno State's bowl prospects after its loss to Oregon State, which figures substantively as the team that beat them.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Adam Evarts"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "6335d7ab870c506b": {
+      "subjects": {
+        "boise-state/football": "involves",
+        "oregon-state/football": "involves",
+        "utah-state/football": "involves",
+        "texas-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "fresno-state/football": "involves",
+        "washington-state/football": "involves",
+        "colorado-state/football": "involves",
+        "conference": "about"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "A weekly power ranking gives substantive, dedicated treatment to eight of the nine schools' football teams across the whole conference.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Whether each school's own paragraph counts as 'about' or 'involves' in a multi-team slate like this is a close call; I used involves for the individual teams and about for the conference as the piece's unifying subject.",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "6bb3bbb835c3be65": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The headline and summary identify an Oregon State women's basketball comeback win, with the program named directly in the article's own link.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-01-1441"
+    },
+    "7081f60f8504c454": {
+      "subjects": {
+        "oregon-state/mens-soccer": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Oregon State men's soccer's penalty-shootout win advancing to the NCAA quarterfinals.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Ryland Bickley"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "7f3c8be9c84d3322": {
+      "subjects": {
+        "utah-state/football": "about",
+        "oregon-state/football": "about",
+        "boise-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Weekly honors go to named players from Utah State, Oregon State and Boise State, each with its own dedicated writeup.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "8bd4b9a48ad00e0f": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Fresno State women's basketball sweeping the Big Easy Classic.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "b0e8e0de37ffad66": {
+      "subjects": {
+        "boise-state/football": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Wyoming",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A Mountain West recruiting roundup singles out Boise State as this week's featured team for its commitment haul.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "b51cffcc2e1cb71f": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Every honored player (New Mexico, NDSU, UNLV, Northern Illinois) plays for a Mountain West program outside the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "b940fb7b93abeb71": {
+      "subjects": {
+        "texas-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Profiles returning players fueling Texas State men's basketball's 10-0 start.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cody Dotson"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "c9cb41d6d697bb98": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "All ranked teams (Grand Canyon, Nevada, New Mexico, Wyoming, UNLV, UTEP, San Jose State, Hawaii, Air Force, UC Davis) are outside the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-01-1441"
+    },
+    "ddf9ba28d2a1c059": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Washington State men's basketball's road loss to Murray State.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-01-1441"
+    },
+    "f06a1736208a31b5": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "All ranked teams (New Mexico, Air Force, NDSU, UNLV, Wyoming, Nevada, San Jose State, Hawaii, Northern Illinois, UTEP) are Mountain West programs outside the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-01-1441"
     }
   },
   "runs": {
@@ -40523,6 +40761,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 22.272685500094667,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-01-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-01T14:39:25.854861+00:00",
+      "items": 15,
+      "verdict_counts": {
+        "publish": 12,
+        "drop": 3
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 3
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "b0e8e0de37ffad66",
+          "source": "Mountain West Connection",
+          "phrase": "Wyoming",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 31.274484700057656,
       "tokens": null,
       "tokens_source": null
     }
