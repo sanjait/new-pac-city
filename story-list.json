@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-01T02:03:38.091669+00:00",
+  "generated_at": "2026-12-01T14:03:38.988320+00:00",
   "teams": {
     "conference": [
+      {
+        "title": "Lumen and Pac-12 Expand Partnership to Power Coast-to-Coast Sports Broadcasting",
+        "link": "http://pac-12.com/news/2026/12/1/general-lumen-and-pac-12-expand-partnership-to-power-coast-to-coast-sports-broadcasting.aspx",
+        "link_kind": "item",
+        "date": "2026-12-01T06:00:00+00:00",
+        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/Pac_12_x_Lumen_Logo_Lockup_16x9.png\" /><br /><br />Lumen Technologies and the Pac-12 Conference today announced an expanded partnership that puts Lumen's network capabilities behind Pac-12 Enterprises’ coast-to-coast broadcast operation. As The Trusted Network Partner of the Pac-12, Lumen connects schools, venues, broadcasters and production teams, helping Pac-12 Enterprises move live video quickly and reliably across its expanding national footprint.\n\nAs Pac-12 Enterprises connects more games and venues over longer distances, broadcasters need practical ways to produce live sports with people and equipment spread across multiple locations without sending a full production team to every venue. Seven new Pac-12 universities needed to be connected to Pac-12 Enterprises’ broadcast operations, with Lumen scaling event bandwidth from 1 Gbps to 10 Gbps. These capabilities support the Pac-12 as it continues the 2026-27 season with nine full-time member universities across seven states, from the Pacific Northwest to Texas.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Pac-12 Conference",
+        "id": "b980cd4e91ca01c6",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Mid-Major Monday: A Reminder After 60 Years, The Pit at New Mexico Remains Dangerous",
         "link": "https://pressbreak.substack.com/p/mid-major-monday-a-reminder-after",
@@ -13,6 +27,104 @@
         "channel_url": "",
         "source": "Press Break",
         "id": "269baf20458c59e9",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "MWCConnection Recruiting Roundup 11-30-26. Signing Day looms.",
+        "link": "https://www.mwcconnection.com/pac-12-football-recruiting/96628/pac-12-football-recruiting-national-signing-day-boise-state-broncos",
+        "link_kind": "item",
+        "date": "2026-11-30T19:00:00+00:00",
+        "summary": "It’s another week of the Recruiting Roundup. Signing Day is on Wednesday and there has been no shortage of action in the days leading up to that. Teams and players are reevaluating their options. Players are decommitting, either due to their own choices or because a team is telling them they will not honor their [&#8230;]",
+        "author": "Mike Wittmann",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "b0e8e0de37ffad66",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Mountain West Football Rankings: Week 13: NIU finally moves up!",
+        "link": "https://www.mwcconnection.com/mountain-west-rankings/96672/mountain-west-football-rankings-week-13-unlv-rebels-new-mexico-lobos",
+        "link_kind": "item",
+        "date": "2026-11-30T18:00:00+00:00",
+        "summary": "The college football season is firing on all cylinders, and games are happening every weekend. The rankings are back for another week. Read on to see how this week’s slate of games affected each team’s status in the MWCConnection Mountain West rankings. 1) New Mexico (0) The Lobos made short work of Air Force to [&#8230;]",
+        "author": "Mike Wittmann",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "f06a1736208a31b5",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "2026-27 Mountain West Basketball Power Rankings: Nov. 30",
+        "link": "https://www.mwcconnection.com/mountain-west-basketball/96658/2026-27-mountain-west-basketball-power-rankings-nov-30",
+        "link_kind": "item",
+        "date": "2026-11-30T18:00:00+00:00",
+        "summary": "Feast week for most teams have come and gone. Which teams helped elevate their stock, and which worsened theirs? Here is this week’s edition of our Mountain West men’s basketball power rankings! 1. Grand Canyon Skinny: Grand Canyon remains the lone unbeaten after a 3-0 week against Saint Louis, Colorado and Incarnate Word, respectively. The [&#8230;]",
+        "author": "Matt Hanifan",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "c9cb41d6d697bb98",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "PAC-12 Power Rankings: Week 13",
+        "link": "https://www.mwcconnection.com/pac-12-rankings/96444/pac-12-power-rankings-week-13",
+        "link_kind": "item",
+        "date": "2026-11-30T17:00:00+00:00",
+        "summary": "The final week of the regular season has concluded, with the PAC-12’s “flex” week featuring rematches from earlier in the season. Could San Diego State keep its momentum going before taking on Boise State in the championship game? Did Boise State get the statement win it needed after a disappointing loss to San Diego State? [&#8230;]",
+        "author": "Zach Ballard",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "6335d7ab870c506b",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Fresno State’s loss to Oregon State leaves bowl bid in doubt",
+        "link": "https://www.mwcconnection.com/bowl-predictions/96681/fresno-states-loss-to-oregon-state-leaves-bowl-bid-in-doubt",
+        "link_kind": "item",
+        "date": "2026-11-30T16:00:00+00:00",
+        "summary": "The Fresno State Bulldogs lost to Oregon State on Saturday night, 38-10, to close out the 2026 regular season. The loss dropped the Bulldogs to a 6-6 record, their second such regular season mark in the last three years. What the loss has also caused is the potential of not making a bowl game for [&#8230;]",
+        "author": "Adam Evarts",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "4b7cef2bb2b70ecd",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Mountain West Connection Football: Week 13 Players of the Week",
+        "link": "https://www.mwcconnection.com/mountain-west-football/96688/mountain-west-connection-football-week-13-players-of-the-week",
+        "link_kind": "item",
+        "date": "2026-11-30T16:00:00+00:00",
+        "summary": "The final week of the Mountain West regular season brought plenty of drama, rivalry implications and a conference championship berth. New Mexico secured its place in the Mountain West Championship Game with a 42-19 victory over Air Force, while UNLV finished its regular season by defeating Nevada 34-14 in the Battle for the Fremont Cannon. [&#8230;]",
+        "author": "Dominic Gutierrez",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "b51cffcc2e1cb71f",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "PAC-12 Players of the Week",
+        "link": "https://www.mwcconnection.com/players-of-the-week/96438/pac-12-players-of-the-week",
+        "link_kind": "item",
+        "date": "2026-11-30T15:00:00+00:00",
+        "summary": "The last weekend of the college football regular season has concluded, and with that, we are officially looking forward to the PAC-12 Championship showdown between Boise State and San Diego State. The final week of the regular season saw some fascinating rematches during “flex” week. Let’s take a look at the top performers from this [&#8230;]",
+        "author": "Zach Ballard",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "7f3c8be9c84d3322",
         "sport": "all",
         "medium": "text"
       },
@@ -115,62 +227,6 @@
         "medium": "text"
       },
       {
-        "title": "2026 Mountain West Football Week 13 Recap",
-        "link": "https://www.mwcconnection.com/hawaii-warriors-football/96617/2026-mountain-west-football-week-13-recap",
-        "link_kind": "item",
-        "date": "2026-11-29T17:00:00+00:00",
-        "summary": "Week 13 of the 2026 season is in the books, and it was a rather tame week in terms of action in the Mountain West. Every spread favorite ended up with the win, one of which saw the nation’s only winless team finally break their streak. Four of the six games were decided by one [&#8230;]",
-        "author": "Chase Dulude",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "f3203ca6edf6aab6",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "2026 Pac-12 Week 13: Game Time, TV Schedule, Odds, Predictions",
-        "link": "https://www.mwcconnection.com/pac-12-discussion/96386/pac-12-football-games-week-13-fanduel-odds-games-predictions",
-        "link_kind": "item",
-        "date": "2026-11-28T16:00:00+00:00",
-        "summary": "The college football season is up and running. We are now entering conference play for the Pac-12. Check out the Week 11 action with all the info you need for the games this weekend. Share your thoughts in the comments and enjoy the games! Saturday, November 28th Boise State vs Colorado State (3:00 PM PT) [&#8230;]",
-        "author": "Mike Wittmann",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "3673e687fb39f5db",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "We’re not far off, but we’re off",
-        "link": "https://www.mwcconnection.com/san-jose-state-spartans-football/96566/close-enough-to-hurt-far-enough-to-cost",
-        "link_kind": "item",
-        "date": "2026-11-28T15:00:00+00:00",
-        "summary": "Close enough to hurt. Far enough to cost. Ken Niumatalolo said it quietly Friday night, after North Dakota State beat San Jose State 38-31 to close a 5-8 season. He said it the way a man reads a diagnosis he already long suspected. Then he said the part everyone heard. &#8220;I&#8217;m looking at everything,&#8221; said [&#8230;]",
-        "author": "Vic Aquino",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "494dc159f20f7d55",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "MWCConnection Reacts Results: Broncos should still be ranked.",
-        "link": "https://www.mwcconnection.com/boise-state-broncos-football/96568/college-football-boise-state-broncos-nebraska-iowa",
-        "link_kind": "item",
-        "date": "2026-11-28T14:00:00+00:00",
-        "summary": "This post is brought to you by FanDuel, a proud partner of SBNation. Boise State should still be ranked. Yes the Broncos lost to an inferior team. Yes they are a flawed team with a bad defense. Yes their offense was shut down, which is a huge credit to San Diego State. Despite all that, [&#8230;]",
-        "author": "Mike Wittmann",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "914511d3458d5e64",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Press Break’s 2026 FCS Awards Ballot & FCS Playoffs 1st Round Picks",
         "link": "https://pressbreak.substack.com/p/press-breaks-2026-fcs-awards-ballot",
         "link_kind": "item",
@@ -199,34 +255,6 @@
         "medium": "text"
       },
       {
-        "title": "2026 Mountain West Week 13: Game Time, TV Schedule, Odds, Predictions",
-        "link": "https://www.mwcconnection.com/mountain-west-discussion/96387/mountain-west-football-games-week-13-fanduel-odds-games-predictions",
-        "link_kind": "item",
-        "date": "2026-11-27T20:00:00+00:00",
-        "summary": "The college football season is in full swing, and with it, the shift towards mostly conference games. This week, every Mountain West team plays on Saturday. Check out the Week 11 action, with all the info you need for the games below. Share your thoughts in the comments! Friday, November 27th North Dakota State vs [&#8230;]",
-        "author": "Mike Wittmann",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "8d7d6cf55c846da2",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Hawaii Warriors Weekly Countdown: Sacramento State",
-        "link": "https://www.mwcconnection.com/hawaii-warriors-football/96316/hawaii-warriors-weekly-countdown-sacramento-state",
-        "link_kind": "item",
-        "date": "2026-11-27T19:00:00+00:00",
-        "summary": "Never ask if things can get any worse. A dreadful 2026 season for Hawaii took another awful turn, this time in the form of a serious injury to quarterback Micah Alejado. A merciful end to the campaign arrives tomorrow at Clarence T.C. Ching Complex when the Warriors host Sacramento State. Here are a few things [&#8230;]",
-        "author": "JeremyRodrigues",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "68891ef6005ebd03",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "On The Decline of Northern Illinois Football Ahead of A Historic 2026 Finale",
         "link": "https://pressbreak.substack.com/p/on-the-decline-of-northern-illinois",
         "link_kind": "item",
@@ -241,20 +269,6 @@
         "medium": "text"
       },
       {
-        "title": "2026 Pac-12 Week 13 Game Previews: Game Time, TV Schedule, Odds, Predictions",
-        "link": "https://www.mwcconnection.com/pac-12-football/96485/2026-pac-12-week-13-game-previews-game-time-tv-schedule-odds-predictions",
-        "link_kind": "item",
-        "date": "2026-11-27T16:00:00+00:00",
-        "summary": "Boise State (9-2) at Colorado State (3-8) Date &#38; Time: Saturday, November 28, 3:00 p.m. PT&#160; Network: USA Network Spread: Boise State -21.5, O/U 76.5 Preview: After having its nine-game winning streak snapped against San Diego State, Boise State looks to close out the regular season on a high note against Colorado State. Despite the [&#8230;]",
-        "author": "Zane Woods",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "3f94467c8b2cbbbf",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Colorado State Rallies to Win Pac-12 Championship, 3-2, Over San Diego State",
         "link": "http://pac-12.com/news/2026/11/26/womens-volleyball-colorado-state-rallies-to-win-pac-12-championship-3-2-over-san-diego-state.aspx",
         "link_kind": "item",
@@ -266,20 +280,6 @@
         "source": "Pac-12 Conference",
         "id": "5c552a2ffc4e84eb",
         "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "This Week in Pac-12 Football - Week 13",
-        "link": "http://pac-12.com/news/2026/11/25/this-week-in-pac-12-football-week-13.aspx",
-        "link_kind": "item",
-        "date": "2026-11-25T14:55:01+00:00",
-        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/2/This_week_in_v2.png\" /><br /><br />This Week in Pac-12 Football - Week 13 of the 2026 season",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Pac-12 Conference",
-        "id": "2563efb88ecb5ab2",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -1289,6 +1289,21 @@
     ],
     "Colorado State": [
       {
+        "title": "Emergency pod: CSU athletics in crisis as Mora, Weber and two senior administrators placed on leave",
+        "link": "https://bleav.com/shows/ramnation-radio/episodes/emergency-pod-csu-athletics-in-crisis-as-mora-weber-and-two-senior-administrators-placed-on-leave/",
+        "link_kind": "item",
+        "date": "2026-12-01T02:41:00+00:00",
+        "summary": "<p>Just when Ram fans thought things couldn't get any worse, Colorado State athletics has been thrown into turmoil. With head football coach Jim Mora, athletic director John Weber, deputy AD Scott Sidwell and senior associate AD Christina Diaz reportedly placed on administrative leave, Joel and Mike convene an emergency episode to unpack the stunning developments. The guys examine the allegations raised by former athletic director Jack Graham and nearly two dozen former CSU football players, the current players' public defense of Mora, the timing of the investigation, and the involvement of CSU System Chancellor Tony Frank. Joel and Mike also debate whether Mora deserves another year, question how CSU's leadership allowed things to reach this point, and discuss the potentially devastating implications for recruiting, roster retention and the future of the athletic department.</p>\n<p>With the early signing period just days away, the transfer portal looming and a university leadership transition underway, where does CSU go from here? A candid, emotional discussion from two longtime Ram supporters whose patience and passion are being tested like never before.</p>\n<p>This RamNation Radio episode is brought to you by <a href=\"https://bit.ly/38QRcaN\">Pedersen Toyota</a>, your Local Toyota Dealer Serving Fort Collins, Loveland, Windsor and Timnath for more than 50 years. It is also made possible by <a href=\"https://bit.ly/3kBuSnX\">Ginger and Baker</a> — our favorite restaurant(s) in all of Fort Collins, and <a href=\"https://bit.ly/3syDFAy\">Ram Zone (powered by the CSU Bookstore)</a> — the best place to get all your Ram gear.</p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>",
+        "author": "info@milehighsports.com (Mile High Sports)",
+        "duration": 3652,
+        "channel_url": "",
+        "source": "RamNation Radio",
+        "id": "66a42614d21eb69e",
+        "extent": "1h 1m",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
         "title": "Men’s Hoops Home to Open the New Month",
         "link": "https://csurams.com/news/2026/11/30/mens-basketball-mens-hoops-home-to-open-the-new-month",
         "link_kind": "item",
@@ -1315,6 +1330,21 @@
         "id": "d4c6a17e77e03d8e",
         "sport": "wbb",
         "medium": "text"
+      },
+      {
+        "title": "CSU Basketball Show 11-30-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/7a13cd42-e984-4796-85f5-3ea12cfb3660.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-11-30T06:00:00+00:00",
+        "summary": "<p>CSU Basketball Show 11-30-26</p><p>See Privacy Policy at <a href=\"https://art19.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy</a> and California Privacy Notice at <a href=\"https://art19.com/privacy#do-not-sell-my-info\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy#do-not-sell-my-info</a>.</p>",
+        "author": "",
+        "duration": 3526,
+        "channel_url": "https://art19.com/shows/the-colorado-state-insider",
+        "source": "The Colorado State Insider",
+        "id": "092bb996f3f0859d",
+        "extent": "59 min",
+        "sport": "all",
+        "medium": "audio"
       },
       {
         "title": "Rams Flex Early, Fall in the End",
@@ -1892,6 +1922,20 @@
     ],
     "Fresno State": [
       {
+        "title": "2026 Bulldogs in the NFL: Week 12",
+        "link": "https://gobulldogs.com/news/2026/11/30/football-2026-bulldogs-in-the-nfl-week-12",
+        "link_kind": "item",
+        "date": "2026-12-01T04:04:00+00:00",
+        "summary": "<img alt=\"NFL: Green Bay Packers at Los Angeles Rams\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/img_tag_reuters.com_2026_newsml_MT1USATODAY30454338_1636505234_rHhya.jpg\" /><br /><br />Week 12 of the NFL is in the books; let's see how the former Bulldogs are doing across the league.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "1ff1876a4af3e4b4",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
         "title": "Fabrega Urpina earns second Pac-12 Freshman of the Week honor",
         "link": "https://gobulldogs.com/news/2026/11/30/mens-basketball-fabrega-urpina-earns-second-pac-12-freshman-of-the-week-honor",
         "link_kind": "item",
@@ -1906,16 +1950,61 @@
         "medium": "text"
       },
       {
-        "title": "Fresno State parting ways with Offensive Coordinator Josh Davis",
-        "link": "https://www.yourcentralvalley.com/bulldog-sports/reports-fresno-state-fires-offensive-coordinator-josh-davis/",
+        "title": "Former Fresno State defensive line coach Jamar Cain dies",
+        "link": "https://fscollegian.com/2026/11/former-fresno-state-defensive-line-coach-jamar-cain-dies/",
         "link_kind": "item",
-        "date": "2026-11-30T21:56:55+00:00",
-        "summary": "FRESNO, Calif. (KSEE/KGPE)- Fresno State is parting ways with offensive coordinator Josh Davis. The Athletic Department confirmed that Davis' contract will not be renewed. Davis served as the Bulldogs' offensive coordinator for the last two seasons under head coach Matt Entz. Davis joined Fresno State's staff after serving as the offensive coordinator at the University of [...]",
-        "author": "Angelique Martinez",
+        "date": "2026-11-30T23:17:20+00:00",
+        "summary": "Former Fresno State football defensive line coach Jamar Cain died Monday, Nov. 30. Cain spent the 2017 and 2018 seasons with the Bulldogs under former head coach Jeff Tedford, playing a significant role in the program’s defensive turnaround. “The Bulldog football program is devastated at the passing of Jamar Cain and sends its deepest condolences...",
+        "author": "Paloma Schuller, Enterprise Sports Editor",
         "duration": null,
         "channel_url": "",
-        "source": "YourCentralValley",
-        "id": "5e337ad1ec6298bd",
+        "source": "The Collegian",
+        "id": "08da72757fbea50b",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Fresno State parts ways with offensive coordinator Josh Davis",
+        "link": "https://fscollegian.com/2026/11/fresno-state-parts-ways-with-offensive-coordinator-josh-davis/",
+        "link_kind": "item",
+        "date": "2026-11-30T23:09:47+00:00",
+        "summary": "Fresno State football has parted ways with offensive coordinator Josh Davis following the Bulldogs’ 6-6 regular-season campaign in the program&#8217;s first year in the Pac-12. Davis joined Fresno State in December 2024 as offensive coordinator under head coach Matt Entz. In Davis’ first season leading the offense, the Bulldogs finished 9-4 and averaged 25.8 points...",
+        "author": "Cristian Ceballos, Daily Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "0f3a778c86270329",
+        "sport": "all",
+        "medium": "text",
+        "also": [
+          "YourCentralValley"
+        ]
+      },
+      {
+        "title": "Big Easy, big sweep: Bulldogs survive Jackrabbits in New Orleans",
+        "link": "https://fscollegian.com/2026/11/big-easy-big-sweep-bulldogs-survive-jackrabbits-in-new-orleans/",
+        "link_kind": "item",
+        "date": "2026-11-30T19:47:06+00:00",
+        "summary": "The Fresno State men’s basketball team capped off its Thanksgiving weekend in New Orleans with an 81-79 victory over South Dakota State on Nov. 29 in the inaugural Second Line Showcase at the Xavier University of Louisiana Convocation Center.  The Bulldogs (6-2) went undefeated in the showcase after previously defeating South Alabama on Nov. 27....",
+        "author": "Paloma Schuller , Enterprise Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "20e5a17638e38aa0",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Bulldogs sweep Big Easy Classic with two wins",
+        "link": "https://fscollegian.com/2026/11/bulldogs-sweep-big-easy-classic-with-two-wins/",
+        "link_kind": "item",
+        "date": "2026-11-30T18:23:05+00:00",
+        "summary": "The Fresno State women&#8217;s basketball team is returning to California after a successful road trip. Over Thanksgiving weekend, the Bulldogs competed in the 2026 Big Easy Classic in Westwego, Louisiana, southwest of New Orleans.  During the showcase, the ‘Dogs faced off against the University of Louisiana-Monroe and the University of Texas-Arlington, winning both matchups.  The...",
+        "author": "Sam Quintero, Sports Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "8bd4b9a48ad00e0f",
         "sport": "all",
         "medium": "text"
       },
@@ -1976,6 +2065,20 @@
         "medium": "text"
       },
       {
+        "title": "Bulldogs close regular season at .500 following blowout home loss to Oregon State.",
+        "link": "https://fscollegian.com/2026/11/bulldogs-close-regular-season-at-500-following-blowout-home-loss-to-oregon-state/",
+        "link_kind": "item",
+        "date": "2026-11-29T23:01:16+00:00",
+        "summary": "Fresno State’s senior night was spoiled Saturday night as Oregon State exacted revenge, defeating the Bulldogs 38-10 to close out the regular season.  In this team’s first meeting back on Halloween night, Fresno State was able to hold the high-flying Beavers&#8217; offense to 22 points. However, in the rematch, Oregon State’s offense flourished while the...",
+        "author": "Juan Cebreiros Jr. , Print Managing Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "b1166c35a3321d12",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Bulldogs fall to Oregon State in regular-season finale",
         "link": "https://gobulldogs.com/news/2026/11/28/football-bulldogs-fall-to-oregon-state-in-regular-season-finale",
         "link_kind": "item",
@@ -1987,7 +2090,10 @@
         "source": "Fresno State Athletics",
         "id": "7ea3e21659912545",
         "sport": "football",
-        "medium": "text"
+        "medium": "text",
+        "also": [
+          "The Collegian"
+        ]
       },
       {
         "title": "Bulldogs a build five game win streak with win over UT Arlington",
@@ -2001,6 +2107,20 @@
         "source": "Fresno State Athletics",
         "id": "4f9ea77ef96cc434",
         "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Game Recap: Beavers redeem themselves in re-match against Bulldogs on senior night",
+        "link": "https://fscollegian.com/2026/11/live-updates-bulldogs-close-regular-season-with-re-match-against-oregon-state/",
+        "link_kind": "item",
+        "date": "2026-11-29T02:18:47+00:00",
+        "summary": "The Fresno State football team (6-5, 3-4 Pac-12) will close out its inaugural Pac-12 regular season against Oregon State (6-5, 4-3 Pac-12) tonight at 7 p.m. at Valley Children’s Stadium. The Bulldogs will celebrate Senior Night while looking to complete a season sweep of the Beavers after defeating them 38-22 on Oct. 31. Coming off...",
+        "author": "Paloma Schuller, Enterprise Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "186379754aa2ebfd",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -2029,6 +2149,20 @@
         "source": "Fresno State Athletics",
         "id": "f4ac8c406575e1e2",
         "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Candelino catches fire as Bulldogs cruise past South Alabama in day one of Second Line Showcase",
+        "link": "https://fscollegian.com/2026/11/candelino-catches-fire-as-bulldogs-cruise-past-south-alabama-in-day-one-of-second-line-showcase/",
+        "link_kind": "item",
+        "date": "2026-11-27T22:16:44+00:00",
+        "summary": "The Fresno State men’s basketball team opened its Thanksgiving weekend in New Orleans with an 81-61 victory over the South Alabama Jaguars on Friday, Nov. 27, in the inaugural Second Line Showcase.  The Bulldogs (5-2) put on a shooting clinic from beyond the arc, knocking down 19 3-pointers on 39 attempts, shooting 48.7% from deep. ...",
+        "author": "Paloma Schuller, Enterprise Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "1ed322082b70f4c9",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -2536,20 +2670,6 @@
         "source": "YourCentralValley",
         "id": "ba7e8367db53b107",
         "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "2026 Bulldogs in the NFL: Week 9",
-        "link": "https://gobulldogs.com/news/2026/11/10/football-2026-bulldogs-in-the-nfl-week-9",
-        "link_kind": "item",
-        "date": "2026-11-10T23:25:00+00:00",
-        "summary": "<img alt=\"NFL: Green Bay Packers at New England Patriots\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/10/img_tag_reuters.com_2026_newsml_MT1USATODAY30315986_1188700643_dBa4l.jpg\" /><br /><br />Week nine of the NFL season is in the books. Let's take a look at how former Bulldogs did across the League.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "129649cd814e359e",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -3587,6 +3707,34 @@
     ],
     "Oregon State": [
       {
+        "title": "Warpus Continues Breakout in Home Win",
+        "link": "https://osubeavers.com/news/2026/11/30/womens-basketball-warpus-continues-breakout-in-home-win",
+        "link_kind": "item",
+        "date": "2026-12-01T07:09:00+00:00",
+        "summary": "<img alt=\"Field Warpus High Five\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/JOR06500.jpg\" /><br /><br />Warpus made 5-of-11 from the floor, 2-of-7 from 3-point range and 5-of-6 at the line. Her 17 points outpaced the career high of 15 set in OSU's previous game and the Beavers outscored Southern by 16 points in her 23:32 on the floor.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "ee75282c41da10b5",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Freshman Warpus sparks Beavers' comeback win over Southern",
+        "link": "https://www.oregonlive.com/beavers/2026/12/maggie-warpus-takes-over-in-4th-as-oregon-state-womens-basketball-pulls-away-from-southern.html",
+        "link_kind": "item",
+        "date": "2026-12-01T05:20:54+00:00",
+        "summary": "Maggie Warpus scored 10 of her career-high 17 points and grabbed all five of her rebounds during the deciding fourth quarter",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "6bb3bbb835c3be65",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Oregon State basketball gets first poll votes since 2020",
         "link": "https://www.oregonlive.com/beavers/2026/11/oregon-state-basketball-earns-national-poll-votes-for-first-time-since-2020.html",
         "link_kind": "item",
@@ -3629,6 +3777,20 @@
         "medium": "text"
       },
       {
+        "title": "Beavers advance to NCAA Quarterfinals",
+        "link": "https://dailybaro.orangemedianetwork.com/33982/daily-barometer-sports/daily-barometer-sports-mens-soccer/beavers-advance-to-ncaa-quarterfinals/",
+        "link_kind": "item",
+        "date": "2026-11-30T17:22:04+00:00",
+        "summary": "Hosting a record crowd of 1,518 late Sunday night, Corvallis’ Paul Lorenz Field was on its feet. Oregon State men’s soccer midfielder Diego Rodriguez, a redshirt sophomore with one goal scored on the season, stood alone facing North Carolina State goalkeeper Gabe Lamphere on the south side of the field. A goal, and the Beavers...",
+        "author": "Ryland Bickley, Sports Writer",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "7081f60f8504c454",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Oregon State's top scorer Freitag out but expected back 'soon'",
         "link": "https://www.oregonlive.com/beavers/2026/11/oregon-state-basketballs-leading-scorer-daniel-freitag-out-with-left-leg-injury-expected-back-soon.html",
         "link_kind": "item",
@@ -3654,20 +3816,6 @@
         "source": "The Oregonian",
         "id": "8cea63b02f6c743c",
         "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Beavers Move to 9-0 with Overtime Win",
-        "link": "https://osubeavers.com/news/2026/11/29/mens-basketball-beavers-move-to-9-0-with-overtime-win",
-        "link_kind": "item",
-        "date": "2026-11-29T22:50:00+00:00",
-        "summary": "<img alt=\"Smiley\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/ECS05581.jpg\" /><br /><br />CORVALLIS – The Oregon State men's basketball team continued its undefeated start to the season Sunday with an 85-76 overtime win over Milwaukee at Gill Coliseum.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "2a2942c5248cd9db",
-        "sport": "mbb",
         "medium": "text"
       },
       {
@@ -3840,20 +3988,6 @@
         "medium": "text"
       },
       {
-        "title": "Beavers Return Home to Take on Panthers",
-        "link": "https://osubeavers.com/news/2026/11/27/mens-basketball-beavers-return-home-to-take-on-panthers",
-        "link_kind": "item",
-        "date": "2026-11-27T20:34:00+00:00",
-        "summary": "<img alt=\"Team\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/27MBB_vsEast_Texas__Team_02284.jpg\" /><br /><br />THE GAME: Oregon State will return to Gill Coliseum to take on Milwaukee Sunday morning at 11:30 a.m.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "271b52fdec2b3977",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Oregon State Beavers vs. Fresno State Bulldogs preview: Will OSU avenge loss, earn season split?",
         "link": "https://www.oregonlive.com/beavers/2026/11/oregon-state-beavers-vs-fresno-state-bulldogs-preview-will-osu-avenge-loss-earn-season-split.html",
         "link_kind": "item",
@@ -3865,20 +3999,6 @@
         "source": "The Oregonian",
         "id": "e2f3025158e60188",
         "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Sunday’s Game Moved to 11:30 a.m.",
-        "link": "https://osubeavers.com/news/2026/11/27/mens-basketball-sundays-game-moved-to-11-30-am",
-        "link_kind": "item",
-        "date": "2026-11-27T18:12:00+00:00",
-        "summary": "<img alt=\"Men's Basketball\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2022/4/13/22MBB_Nicholls_Ball_029.jpg\" /><br /><br />CORVALLIS – Sunday's men's basketball game between Oregon State and Milwaukee has been moved to 11:30 a.m. The game was originally scheduled for 11 a.m.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "cf31caa527529e2d",
-        "sport": "mbb",
         "medium": "text"
       },
       {
@@ -3994,20 +4114,6 @@
         "medium": "text"
       },
       {
-        "title": "Beavers Take Down USF, Move to 8-0",
-        "link": "https://osubeavers.com/news/2026/11/24/mens-basketball-beavers-take-down-usf-move-to-8-0",
-        "link_kind": "item",
-        "date": "2026-11-24T21:37:00+00:00",
-        "summary": "<img alt=\"smiley\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/6M4A5409.JPG\" /><br /><br />PALM SPRINGS, Calif. – The Oregon State men's basketball team took down San Francisco 87-73 Tuesday morning at the Acrisure Series in Palm Springs, Calif.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "f74991b185bec715",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Oregon State Football: Offense, Defense Meets The Media (Nov. 24, 2026)",
         "link": "https://osubeavers.com/news/2026/11/24/oregon-state-football-offense-defense-meets-the-media-nov-24-2026",
         "link_kind": "item",
@@ -4078,17 +4184,59 @@
         "medium": "text"
       },
       {
-        "title": "Smiley, Evans Earn Pac-12 Awards",
-        "link": "https://osubeavers.com/news/2026/11/23/mens-basketball-smiley-evans-earn-pac-12-awards",
+        "title": "No amount of AC can cool Gill Coliseum",
+        "link": "https://dailybaro.orangemedianetwork.com/33976/daily-barometer-sports/daily-barometer-sports-womens-volleyball/no-amount-of-ac-can-cool-gill-coliseum/",
         "link_kind": "item",
-        "date": "2026-11-23T22:37:00+00:00",
-        "summary": "<img alt=\"Smiley\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/_Z929542.jpeg\" /><br /><br />CORVALLIS – Oregon State standouts Legend Smiley and Dennis Evans have both earned Pac-12 Weekly Awards, the conference office announced Monday.",
-        "author": "",
+        "date": "2026-11-24T01:44:19+00:00",
+        "summary": "For the first time in Pac-12 history, the Women’s Volleyball Player of the Year is a Beaver, one of two major awards that Oregon State won via the Pac-12. AC Froehlich, the fourth-year transfer from Louisiana State University flourished in her first year in the orange and black. Froehlich played in all 27 games, and...",
+        "author": "Aiden Kiichle, Sports Writer",
         "duration": null,
         "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "7fe26883f73a147f",
-        "sport": "mbb",
+        "source": "The Daily Barometer",
+        "id": "4f7eb2b1121f3a98",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Jensen Huang returns to position as NVIDIA CEO",
+        "link": "https://dailybaro.orangemedianetwork.com/33972/daily-barometer-news/jensen-huang-returns-to-position-as-nvidia-ceo/",
+        "link_kind": "item",
+        "date": "2026-11-24T00:03:43+00:00",
+        "summary": "Editor&#8217;s Note: This story has been updated to clarify who Jen-Hsun Huang had an affair with.  Today, the technology company, NVIDIA, announced that Jen-Hsun Huang, Oregon State University alum and former chief executive officer of NVIDIA, has now been reinstated as NVIDIA’s CEO. According to the NVIDIA Newsroom, Huang resigned from his position as NVIDIA’s...",
+        "author": "Shayna Boettner, Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "ddc60611807010ed",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Photo Gallery: Beavers’ football wins big game on Senior Night",
+        "link": "https://dailybaro.orangemedianetwork.com/33967/daily-barometer-sports/beavers-football-wins-big-game-on-senior-night/",
+        "link_kind": "item",
+        "date": "2026-11-23T23:31:24+00:00",
+        "summary": "",
+        "author": "Bryce Powell, Photographer",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "6a6fb44f0d22d60d",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Photo Gallery: Beavers wrestling defeats Northern Illinois",
+        "link": "https://dailybaro.orangemedianetwork.com/33954/daily-barometer-sports/photo-gallery-beavers-wrestling-defeats-northern-illinois/",
+        "link_kind": "item",
+        "date": "2026-11-23T23:07:36+00:00",
+        "summary": "",
+        "author": "Bryce Powell, Photographer",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "cbc2dd96cb25c369",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -4103,20 +4251,6 @@
         "source": "Oregon State Athletics",
         "id": "cbed4efa88357d1e",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Beavers Take Down Tulsa, Move to 7-0",
-        "link": "https://osubeavers.com/news/2026/11/23/mens-basketball-beavers-take-down-tulsa-move-to-7-0",
-        "link_kind": "item",
-        "date": "2026-11-23T22:03:00+00:00",
-        "summary": "<img alt=\"Freitag\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/6M4A5288.JPG\" /><br /><br />PALM SPRINGS, Calif. – The Oregon State men's basketball team extended its unbeaten streak to begin the season with a 69-66 win over Tulsa Monday morning at the Acrisure Series in Palm Springs, Calif.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "e06516a07e2b04c0",
-        "sport": "mbb",
         "medium": "text"
       },
       {
@@ -4162,6 +4296,20 @@
         "medium": "text"
       },
       {
+        "title": "Beavers close out win at home vs Utah State",
+        "link": "https://dailybaro.orangemedianetwork.com/33932/daily-barometer-sports/daily-barometer-sports-football/beavers-close-out-win-at-home-vs-utah-state/",
+        "link_kind": "item",
+        "date": "2026-11-22T20:36:47+00:00",
+        "summary": "Editor&#8217;s note: JaMarcus Shephard, Cynai Thomas, Maalik Murphy, Jesse Legree, Jake Reichle and Anthony Garcia&#8217;s names were misspelled and have since been updated. Additionally, the game against Fresno State was incorrectly identified as a bowl game. It is a regular-season Pac-12 flex game scheduled for Nov. 28. The Barometer regrets these errors. The Oregon State...",
+        "author": "Nicholas Spink, Sports Writer",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "0728aaa26dbb4a62",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "WBB Opens Scout Jacksonville Classic Monday Morning",
         "link": "https://osubeavers.com/news/2026/11/22/womens-basketball-wbb-opens-scout-jacksonville-classic-monday-morning",
         "link_kind": "item",
@@ -4173,6 +4321,20 @@
         "source": "Oregon State Athletics",
         "id": "00b5b2c732ed5f7f",
         "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "International students share a taste of home",
+        "link": "https://dailybaro.orangemedianetwork.com/33930/daily-barometer-news/international-students-share-a-taste-of-home/",
+        "link_kind": "item",
+        "date": "2026-11-22T18:42:33+00:00",
+        "summary": "On Tuesday, University Housing and Dining Services hosted its fourth annual “Global Cuisine Showcase,” a tasting of international students’ favorite dishes from home. The free event took place from 5 to 7 p.m. at both McNary and West dining halls, and was a collaboration between international students and Oregon State University’s Food Projects course, with...",
+        "author": "John Pranger, Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "24aaa7cacfb45802",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -4232,20 +4394,6 @@
         "medium": "text"
       },
       {
-        "title": "Beavers Headed to Palm Springs for Acrisure Series",
-        "link": "https://osubeavers.com/news/2026/11/21/mens-basketball-beavers-headed-to-palm-springs-for-acrisure-series",
-        "link_kind": "item",
-        "date": "2026-11-21T21:43:00+00:00",
-        "summary": "<img alt=\"Pinnis and Lake\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/_Z922274.jpeg\" /><br /><br />THE GAME: Oregon State will head to Palm Springs, Calif. this week to take part in the Acrisure Series. The beavers will face Tulsa on Monday and San Francisco on Tuesday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "1c0bb5247464ab85",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Beavers Battle Fairfield on Saturday",
         "link": "https://osubeavers.com/news/2026/11/20/womens-basketball-beavers-battle-fairfield-on-saturday",
         "link_kind": "item",
@@ -4257,20 +4405,6 @@
         "source": "Oregon State Athletics",
         "id": "2124969d4b0490c4",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Beavers Drop Ducks at Moda",
-        "link": "https://osubeavers.com/news/2026/11/19/mens-basketball-beavers-drop-ducks-at-moda",
-        "link_kind": "item",
-        "date": "2026-11-20T05:10:00+00:00",
-        "summary": "<img alt=\"Legend Smiley\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/_Z921572.jpeg\" /><br /><br />PORTLAND, Ore.  – The Oregon State men's basketball team took down Oregon 82-71 Thursday evening at Moda Center in Portland, Ore.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "7b4b128adc2cb053",
-        "sport": "mbb",
         "medium": "text"
       },
       {
@@ -4289,34 +4423,6 @@
         "medium": "audio"
       },
       {
-        "title": "WATCH: Oregon State Women's Basketball Highlights vs. UC Riverside",
-        "link": "https://osubeavers.com/news/2026/11/18/watch-oregon-state-womens-basketball-highlights-vs-uc-riverside",
-        "link_kind": "item",
-        "date": "2026-11-19T05:19:00+00:00",
-        "summary": "<img alt=\"YouTube Header: OSU WBB v. UCR\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/26wbb_youtube_cover.jpg\" /><br /><br />",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "b4728e6c602c8a6f",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Oregon State Set to Renew Rivalry at Moda Center",
-        "link": "https://osubeavers.com/news/2026/11/17/mens-basketball-oregon-state-set-to-renew-rivalry-at-moda-center",
-        "link_kind": "item",
-        "date": "2026-11-17T20:23:00+00:00",
-        "summary": "<img alt=\"Freitag\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/_Z926657.jpeg\" /><br /><br />THE GAME: Oregon State will take on Oregon on Thursday at Moda Center.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "0fcdbd20c946ff55",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Oregon State Beavers vs Utah State Aggies | Dam Podcast",
         "link": "https://cms.megaphone.fm/channel/CAD1283298451",
         "link_kind": "item",
@@ -4330,20 +4436,6 @@
         "extent": "1h 1m",
         "sport": "all",
         "medium": "audio"
-      },
-      {
-        "title": "Beavers Thrash Lions, Move to 5-0",
-        "link": "https://osubeavers.com/news/2026/11/16/mens-basketball-beavers-thrash-lions-move-to-5-0",
-        "link_kind": "item",
-        "date": "2026-11-17T05:20:00+00:00",
-        "summary": "<img alt=\"Smiley\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/_Z926970.jpeg\" /><br /><br />CORVALLIS  – The Oregon State men's basketball team exploded past East Texas A&M 109-71 Monday evening at Gill Coliseum.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "22f10e23f6e2a618",
-        "sport": "mbb",
-        "medium": "text"
       },
       {
         "title": "Oregon State's Huge Task At Boise State, and Atkinson's 2027 Commitment",
@@ -4407,6 +4499,21 @@
       }
     ],
     "San Diego State": [
+      {
+        "title": "#372: What's At Stake for Boise State vs SDSU in the PAC-12 Championship Game",
+        "link": "https://sonsofmontezuma.libsyn.com/372-whats-at-stake-for-boise-state-vs-sdsu-in-the-pac-12-championship-game",
+        "link_kind": "item",
+        "date": "2026-12-01T07:09:00+00:00",
+        "summary": "<p>The 2026 PAC-12 Conference Championship game between SDSU vs Boise State is on CBS this Friday, December 4th. Join Us each night this week as we count down to kickoff. Today's guests include: Caleb Davis, GM of SDSU Football and Andre Haghverdian, reporter for the East Village Times. SDSU held Boise State to a 22-20 victory two weeks ago. Now with the College Football Playoffs on the line, who will make the most out of their opportunity.</p>",
+        "author": "",
+        "duration": 4225,
+        "channel_url": "",
+        "source": "Sons of Montezuma",
+        "id": "4997646726d3c774",
+        "extent": "1h 10m",
+        "sport": "all",
+        "medium": "audio"
+      },
       {
         "title": "Monday, Nov. 30 Press Conference",
         "link": "https://goaztecs.com/news/2026/11/30/monday-nov-30-press-conference",
@@ -6182,23 +6289,23 @@
         "id": "38d8d1467ba2881b",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "Men’s Hoops Fall at Arizona in First Exhibition of the Year",
-        "link": "https://goaztecs.com/news/2026/10/16/mens-hoops-fall-at-arizona-in-first-exhibition-of-the-year",
-        "link_kind": "item",
-        "date": "2026-10-17T05:14:09+00:00",
-        "summary": "Four Aztecs scored in double figures led by Isaiah Sy’s game-high 17 points.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "7abf04cb696fe855",
-        "sport": "mbb",
-        "medium": "text"
       }
     ],
     "Texas State": [
+      {
+        "title": "Returning Leaders Fuel Texas State’s Historic Start",
+        "link": "https://universitystar.com/37316/sports/returning-leaders-fuel-texas-states-historic-start/",
+        "link_kind": "item",
+        "date": "2026-12-01T04:31:54+00:00",
+        "summary": "In college sports, a commitment traditionally represented a recruit&#8217;s decision to join and develop within one program. With the rise of the transfer portal, athletes now change schools more frequently than in previous eras. Once a season ends, there is one question that looms: Who on the current roster is going to be on the...",
+        "author": "Cody Dotson, Sports Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The University Star",
+        "id": "b940fb7b93abeb71",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Fantroy Earns Pac-12 Defensive Player of the Week",
         "link": "https://txst.com/news/2026/11/30/womens-basketball-fantroy-earns-pac-12-defensive-player-of-the-week.aspx",
@@ -6273,20 +6380,6 @@
         "medium": "text"
       },
       {
-        "title": "Game Recap: Bobcats Fall at Utah State",
-        "link": "https://txst.com/news/2026/11/29/football-game-recap-bobcats-fall-at-utah-state.aspx",
-        "link_kind": "item",
-        "date": "2026-11-29T07:33:00+00:00",
-        "summary": "<img alt=\"Jayden Bradley tackle at Utah State\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/TXST-USU-2.jpg\" /><br /><br />LOGAN, Utah -- Texas State fell, 37-31, in its regular season finale at Utah State on Saturday night. The match-up with the Aggies was a Pac-12 Conference flex selection and did not count against the Bobcat's final conference standings. TXST was 5-2 in their first season as a member of the Pac-12, matching its best conference win total as an FBS member (2024, 2014).",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "e5af70aa5d2fb517",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Texas State Welcomes Nicholls to Strahan Arena",
         "link": "https://txst.com/news/2026/11/28/mens-basketball-texas-state-welcomes-nicholls-to-strahan-arena.aspx",
         "link_kind": "item",
@@ -6354,20 +6447,6 @@
         "source": "The University Star",
         "id": "88f5e504915c8636",
         "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Game Preview: TXST vs Utah State",
-        "link": "https://txst.com/news/2026/11/26/football-game-preview-txst-vs-utah-state.aspx",
-        "link_kind": "item",
-        "date": "2026-11-26T22:52:00+00:00",
-        "summary": "<img alt=\"Beau Sparks Touchdown vs Washington State\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/261122_FB_WASHST_AL_GAME-10.jpg\" /><br /><br />Texas State (7-4, 5-2 Pac-12) vs Utah State (4-7, 3-4)\n\nSaturday, Nov. 28, 2026\nMaverik Stadium (25,100) | Logan, Utah\nKickoff: 8:30 p.m. CT / 7:30 p.m. MT",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "46e95dac742cfb1e",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -6469,20 +6548,6 @@
         "medium": "text"
       },
       {
-        "title": "WATCH | TXST Football Media Availability vs Utah State (112426)",
-        "link": "https://txst.com/news/2026/11/24/watch-txst-football-media-availability-vs-utah-state-112426.aspx",
-        "link_kind": "item",
-        "date": "2026-11-24T21:48:00+00:00",
-        "summary": "<img alt=\"Chris Dawn Jr vs Washington State\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/261121_FB_vsWAZZU_INGAME_EDITS_KH-01069.jpg\" /><br /><br />HC GJ Kinne, DC Will Windham",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "cc6e5f30bfbdaeb4",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Burks Earns Second Straight Pac-12 Offensive Player of the Week",
         "link": "https://txst.com/news/2026/11/23/womens-basketball-burks-earns-second-straight-pac-12-offensive-player-of-the-week.aspx",
         "link_kind": "item",
@@ -6508,20 +6573,6 @@
         "source": "Texas State Athletics",
         "id": "fceb98e4c1cf8af4",
         "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Brad Jackson Named Pac-12 Offensive Player of the Week",
-        "link": "https://txst.com/news/2026/11/23/football-brad-jackson-named-pac-12-offensive-player-of-the-week.aspx",
-        "link_kind": "item",
-        "date": "2026-11-23T20:04:00+00:00",
-        "summary": "<img alt=\"Brad Jackson rush vs Washington State\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/261121_FB_VS_WSU_INGAME_AC-280.jpg\" /><br /><br />SAN RAMON, California – Texas State quarterback Brad Jackson was named Pac-12 Offensive Player of the Week following a standout performance in the Bobcats' 42-14 victory over Washington State.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "7185914278272d9a",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -6567,34 +6618,6 @@
         "medium": "text"
       },
       {
-        "title": "Texas State keeps Pac-12 Championship hopes alive with win over Washington State",
-        "link": "https://universitystar.com/37272/sports/texas-state-keeps-pac-12-championship-hopes-alive-with-win-over-washington-state/",
-        "link_kind": "item",
-        "date": "2026-11-22T04:36:40+00:00",
-        "summary": "Torrance Burgess Jr. and Brad Jackson combined for 273 rushing yards and four rushing touchdowns on the way to a dominant 42-14 Texas State win over Washington State Saturday night at UFCU Stadium. Texas State (7-4, 5-2 Pac-12) finished with 421 total yards of offense, including 299 rushing yards. Jackson had 249 total yards and...",
-        "author": "Jackson Grettler, Sports Reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The University Star",
-        "id": "4b8e56e468a176a2",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Game Recap: Bobcats Earn 42-14 Senior Night Victory Over Washington State",
-        "link": "https://txst.com/news/2026/11/21/football-game-recap-bobcats-earn-42-14-senior-night-victory-over-washington-state.aspx",
-        "link_kind": "item",
-        "date": "2026-11-22T03:56:00+00:00",
-        "summary": "<img alt=\"Beau Sparks vs Washington State\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/21/261121_FB_vsWAZZU_INGAME_TOUCHDOWNN_KH-01983.jpg\" /><br /><br />SAN MARCOS, Texas (AP) — Brad Jackson threw a touchdown pass and ran for three scores to lead Texas State to a 42-14 romp over Washington State on Saturday in a regular-season finale.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "aa246b44f9a310e8",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Texas State Squares with McNeese in Sunday Afternoon Showdown",
         "link": "https://txst.com/news/2026/11/21/mens-basketball-texas-state-squares-with-mcneese-in-sunday-afternoon-showdown.aspx",
         "link_kind": "item",
@@ -6620,20 +6643,6 @@
         "source": "Texas State Athletics",
         "id": "b8b71cfa9f2ed0ee",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Game Preview: TXST vs Washington State",
-        "link": "https://txst.com/news/2026/11/19/football-game-preview-txst-vs-washington-state.aspx",
-        "link_kind": "item",
-        "date": "2026-11-20T02:43:00+00:00",
-        "summary": "<img alt=\"Chris Dawn Jr\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/19/MRR_09893.jpg\" /><br /><br />Texas State (6-4, 4-2 Pac-12) vs Washington State (2-8, 1-5)\n\nSaturday, Nov. 21, 2026\nUFCU Stadium (28,000) | San Marcos, Texas\nKickoff: 5:00 p.m.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "510172bf9f6bd92a",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -6665,20 +6674,6 @@
         "medium": "text"
       },
       {
-        "title": "WATCH: TXST Football Media Availability vs Washington State (111726)",
-        "link": "https://txst.com/news/2026/11/17/watch-txst-football-media-availability-vs-washington-state-111726.aspx",
-        "link_kind": "item",
-        "date": "2026-11-17T21:15:00+00:00",
-        "summary": "<img alt=\"FB Helmet Generic\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/17/261114_FB_FRESNO_INGAME_KP-41.jpg\" /><br /><br />HC GJ Kinne, WR Chris Dawn, Jr., WR Beau Sparks",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "44f6ec6768015f71",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Texas State Hits the Road to Take on UIW and Lamar",
         "link": "https://txst.com/news/2026/11/16/womens-basketball-texas-state-hits-the-road-to-take-on-uiw-and-lamar.aspx",
         "link_kind": "item",
@@ -6690,34 +6685,6 @@
         "source": "Texas State Athletics",
         "id": "15df4599e13815cb",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Game Recap: Texas State Secures Bowl Eligibility with 37-35 Victory Over Fresno State",
-        "link": "https://txst.com/news/2026/11/14/football-game-recap-texas-state-secures-bowl-eligibility-with-37-35-victory-over-fresno-state.aspx",
-        "link_kind": "item",
-        "date": "2026-11-15T01:31:00+00:00",
-        "summary": "<img alt=\"Beau Sparks Catch\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/14/20261114_FB_FRESNO_2ND-5.jpg\" /><br /><br />SAN MARCOS, Texas (AP) — Brad Jackson threw three touchdown passes, and Davian Jackson had a 2-yard touchdown run with a minute left to give Texas State a 37-35 victory over Fresno State on Saturday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "fda848f70c014ca3",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Game Preview: TXST vs Fresno State",
-        "link": "https://txst.com/news/2026/11/12/football-game-preview-txst-vs-fresno-state.aspx",
-        "link_kind": "item",
-        "date": "2026-11-12T19:37:00+00:00",
-        "summary": "<img alt=\"TXST football game vs Colorado State\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/10/22/261610_FB_COLORADOSTATE_KP-CELEBRATION-67.jpg\" /><br /><br />Texas State (5-4, 3-2 Pac-12) vs Fresno State (5-4, 2-3)\n\nSaturday, Nov. 14, 2026\nUFCU Stadium (28,000) | San Marcos, Texas\nKickoff: 3:00 p.m.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "6f8a8c989ee53c46",
-        "sport": "football",
         "medium": "text"
       }
     ],
@@ -7345,6 +7312,49 @@
     ],
     "Washington State": [
       {
+        "title": "Cougar Basketball Replay (WSU vs. Murray State) 11-30-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/05fd983f-71ce-46d5-b3d8-1bf60f1dd115.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-12-01T04:15:00+00:00",
+        "summary": "<p>Full game broadcast from WSU's 76-72 loss vs Murray State on 11-30-26.</p>",
+        "author": "",
+        "duration": 11598,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "58f7b71c8c340343",
+        "extent": "3h 13m",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
+        "title": "Cougs to Wrap Up Long Trip at Nevada Tuesday",
+        "link": "https://wsucougars.com/news/2026/11/30/cougs-to-wrap-up-long-trip-at-nevada-tuesday",
+        "link_kind": "item",
+        "date": "2026-12-01T00:14:22+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "91dea21babc66944",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Cougs In Pro Basketball | November 30, 2026",
+        "link": "https://wsucougars.com/news/2026/11/30/cougs-in-pro-basketball-or-november-30-2026",
+        "link_kind": "item",
+        "date": "2026-11-30T19:59:03+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "7cc0a75c889ed79c",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
         "title": "Boise State and Texas State on top, WSU the 'biggest disappointment' | Pac-12 power rankings",
         "link": "http://www.spokesman.com/stories/2026/nov/30/boise-state-and-texas-state-on-top-wsu-the-biggest/",
         "link_kind": "item",
@@ -7356,6 +7366,20 @@
         "source": "The Spokesman-Review",
         "id": "7474d88e69d2b87c",
         "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "WSU's comeback effort fizzles out in final seconds of 76-72 road loss to Murray State",
+        "link": "http://www.spokesman.com/stories/2026/nov/30/wsus-comeback-effort-fizzles-out-in-final-seconds-/",
+        "link_kind": "item",
+        "date": "2026-11-30T00:00:00+00:00",
+        "summary": "<p>PULLMAN – At some point on the team’s return trip, when Washington State players head home from a road loss to Murray State on Monday evening, they will regret a few things.</p><p>They won’t like that they turned the ball over 19 times,  resulting in 23 Murray State points. They won’t be thrilled with their effort at the free -throw line, where they made 10 of 17. And they certainly will cringe at the fact the Racers pulled down 15 offensive rebounds.</p><p>All of that led to Murray State’s 76-72 win over WSU, handing the Cougars their first loss since a close setback to Duke more than a week ago.</p><p>“That’s inexcusable,” WSU coach David Riley said of his team’s turnover numbers. “We gotta do better than that. We gotta make sure that we’re moving the ball with simple passes. I thought we had guys taking turns, kinda trying to feel it out, doing it themselves. And once they all took a turn doing that, then we started playing team ball, and that’s gotta get to the point where we trust what we’re gonna do for 40 minutes.”</p><p>Redshirt freshman Jaylen Harrell led with 15 points and forward Tyler Kropp added 12 for the Cougars, who at one point trailed by as many as 13 with a shade under 10 minutes to play. But WSU (4-5) made a late run, including an 8-0 spurt, to pull back within two with six minutes left.</p><p>That’s about where the Racers’ lead stood in the final minutes, when the Cougars missed a couple key shots. The first one came from senior wing Ronnie Harrison, who found himself wide open on the left side for a game-tying triple. He missed, and Murray State maintained a 70-67 lead with about two minutes left.</p><p>Then, a few moments after Kropp canned a clutch 3-pointer to bring his team within two, Harrell poked away a steal and got the Cougars the ball back with some 30 seconds left as Murray State nursed a 74-72 lead. Later in that possession, Harrell missed a wide open 3-pointer, which was the last chance for WSU. .</p><p>WSU struggled to convert its free throws when it needed them most, and committed too many turnovers. </p><p>In the last few minutes, WSU freshman big man Mohamed Sankhe pulled down several key rebounds, using his 6-foot-10, 265-pound frame to clear space inside. But when he went to the free -throw line for 1-and-1s, he had a critical miss with 1:19 to play, whiffing on a chance to tie the game. That was one of three free throws the Cougs missed in the second half, the other two came from forward Ladji Dembele, who missed a pair with three minutes left.</p><p>“I thought he provided a great spark, and that’s what we need,” Riley said of Sankhe. “We need some consistency now. All these guys that are playing minutes, we’ve seen them play really, really good. We’ve gotta know what we’re getting every night because I was really impressed.”</p><p>All things considered, the Cougars played a solid game, particularly on the defensive end against the Racers, who entered the game No. 72 in the KenPom rankings.</p><p>They limited Murray State wing Ramon Domon, who entered No. 2 in the country in fouls drawn, to 17 points on 20 shots. The Racers also converted only 44% of their shots from the field, and they lost 14 turnovers to the Cougars, who parlayed those into 14 points.</p><p>But most importantly, Murray State (7-1) converted 51% of its shots from inside the arc, a critical part of Riley and coaches’ priorities on defense. The Racers also shot 60% from the field in the second half.</p><p>The Cougs have been better on that front lately, limiting Idaho to 34% shooting in a win and Sam Houston State to 44% in another victory, but Riley’s team hasn’t played quite as well on the road. WSU is 1-4 away from Pullman this season, including an encouragingly close loss to powerhouse Duke.</p><p>Things don’t get easier for WSU, which travels to face Southern Illinois on Thursday evening, set for 5 p.m. on ESPN+.</p><p>“We gotta make sure that we are getting consistency every day from these guys, and we know where we’re getting,” Riley said. “There’s no more time for the ‘my bads.’ That’s number one. Number two, you gotta make some free throws, make some shots down the stretch on the road. But we don’t want to get to that point. And if we play more consistent with the game plan, we won’t be in that situation, whether that’s turnovers or offensive rebounds.”</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "ddf9ba28d2a1c059",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -7832,6 +7856,20 @@
         "medium": "text"
       },
       {
+        "title": "Top Takeaways: Sweeps, upsets, and an outdoor game",
+        "link": "https://dailyevergreen.com/202037/sports/hockey/top-takeaways-sweeps-upsets-and-an-outdoor-game/",
+        "link_kind": "item",
+        "date": "2026-11-26T05:34:17+00:00",
+        "summary": "Two weeks, three wins and no losses. It was a productive fortnight for Cougar hockey, sweeping San Jose State in two games and upsetting the Western Vikings in the Collegiate Classic in Winthrop. While the Cougs may be stuck in third place in the Pac-8, they showed exactly what kind of team they can be...",
+        "author": "SMITH SLYE, Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Evergreen",
+        "id": "a47bcab73ac4c2e7",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "WSU and Idaho Renew One of the Nation's Most Played Rivalries",
         "link": "https://wsucougars.com/news/2026/11/25/cougs-and-vandals",
         "link_kind": "item",
@@ -8003,6 +8041,20 @@
         "medium": "audio"
       },
       {
+        "title": "“It was like a dream” Cougar hockey upsets Western in the Collegiate Classic",
+        "link": "https://dailyevergreen.com/202004/sports/it-was-like-a-dream-cougar-hockey-upsets-western-in-the-collegiate-classic/",
+        "link_kind": "item",
+        "date": "2026-11-25T00:01:52+00:00",
+        "summary": "For the first time in seven meetings, the Cougs have bested the Western Vikings on the ice. Both teams ventured north to Winthrop on Saturday, Nov. 21, and took each other on in the third annual Collegiate Classic beneath the stars. The two teams entered the rivalry with a win and a loss, and both...",
+        "author": "SMITH SLYE, Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Evergreen",
+        "id": "76c854fef88d958c",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Washington State set to host San Diego State for Senior Day",
         "link": "https://wsucougars.com/news/2026/11/24/washington-state-set-to-host-san-diego-state-for-senior-day",
         "link_kind": "item",
@@ -8120,6 +8172,34 @@
         "also": [
           "The Spokesman-Review"
         ]
+      },
+      {
+        "title": "Wazzu football misses the mark in 42-14 loss against the Bobcats",
+        "link": "https://dailyevergreen.com/201994/sports/wazzu-football-misses-the-mark-in-42-14-loss-against-the-bobcats/",
+        "link_kind": "item",
+        "date": "2026-11-23T22:00:30+00:00",
+        "summary": "WSU (2-9,1-6), dropped their ninth game of the season in their loss to Texas State (7-4,5-2).  The Bobcats had a strong night on both sides of the ball, but the same struggles continued for Washington State. Kirby Moore’s offense opened the scoring with a five-play, 60-yard touchdown drive that ended in a 22-yard touchdown pass...",
+        "author": "KellerRay Hutsell Zandell",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Evergreen",
+        "id": "d8871d3559e52fd1",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Audrey Hollis to enter transfer portal",
+        "link": "https://dailyevergreen.com/201987/sports/audrey-hollis-to-enter-transfer-portal/",
+        "link_kind": "item",
+        "date": "2026-11-23T20:18:49+00:00",
+        "summary": "WSU setter Audrey Hollis announced Saturday afternoon she is entering the transfer portal.  The 6-foot Coloradan posted her decision on Instagram. “I never thought I’d be entering the portal and ending my time here in Pullman,” she wrote in the post’s caption. “I love this sport and the community at Washington State, and I’m looking...",
+        "author": "Conner Orr, Deputy Campus Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Evergreen",
+        "id": "6c2cac73e32e5662",
+        "sport": "all",
+        "medium": "text"
       },
       {
         "title": "PAC-12 FOOTBALL IS GETTING WILD! Boise State UPSET, WSU CRUSHED & Week 12 Preview | Pac Pulse",
@@ -10901,20 +10981,6 @@
         "source": "Washington State Athletics",
         "id": "4f38397d3fe39766",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Washington State hoops rolled by New Mexico in exhibition; Andrew Cook shines in EWU's win over CSU Bakersfield",
-        "link": "http://www.spokesman.com/stories/2026/oct/18/washington-state-mens-basketball-loses-big-against/",
-        "link_kind": "item",
-        "date": "2026-10-18T00:00:00+00:00",
-        "summary": "<p>Mountain West Freshman of the Year and sophomore guard Jake Hall scored 22 points on 8 of 10 shooting and the University of New Mexico Lobos Men&#8217;s basketball team beat the Washington State Cougars 92-64 in an exhibition game at The Pit in Albuquerque, New Mexico on Sunday. </p><p>The Cougars never really stood a chance after the Lobos went on an 8-2 run to start the game, and pulled away with a 16-0 run with just under 14 minutes left in the first half.</p><p>Midway through the second half, the Cougs trailed by 42 points 80-38, their largest deficit of the game. </p><p>Uriah Tennette hit a 3-pointer on the Lobos&#8217; first possession but East Texas A&amp;M senior transfer guard Ronnie Harrison replied with a layup to make it 3-2. </p><p>But the Lobos separated themselves with a 16-point surge in a four-minute span in the first period started by redshirt freshman Imran Suljanovic&#8217;s 3-pointer at 13 minutes, 47 seconds. </p><p>The Cougars stopped the bleeding when Dembele stole the ball from Hall, and connected with Houston on a fastbreak to make it 30-16. But WSU couldn&#8217;t recover and found themselves in a 25-point deficit entering halftime. </p><p>Houston led WSU with 14 points and two assists, and Harrison added 12 points, four rebounds, and four assists for the Cougs. </p><h3>Andrew Cook leads Eagles to close win over CSU Bakersfield </h3><p>After missing all of last season with an ankle injury, and uncertainty surrounding his college eligibility this year, Andrew Cook shined in his 2026 season debut with the Eastern Washington Eagles, leading all players with 24 points in a 71-65 exhibition victory against CSU Bakersfield Roadrunners at Reese Court in Cheney on Sunday. </p><p>Cook also added five rebounds to go with three assists. He was also a defensive force with a block early in the first half and two steals, including a critical one late in the second half that helped the Eagles retake the lead with just over three minutes remaining. </p><p>Down 58-56 with 4 minutes, 7 seconds remaining, Cook stole the ball and was fouled by Tom Koppens on the fastbreak. Cook made his first free throw, but missed the second. But returning redshirt junior forward Emmett Marquardt got the offensive rebound, and Cook converted the layup to make it 59-58. EWU never trailed again. </p><p>After a close first five minutes, the Eagles scored six straight thanks to a 3-pointer from Isak Homelius and found themselves up by eight 15-7 midway through the first half – their largest lead of the game. </p><p>But the Roadrunners marched back, regaining the lead with 5 minutes, 25 seconds left in the first period after Malachi Richardson missed his 3-pointer, and Jaden Alexander converted his shot to make it 23-21. </p><p>EWU and CSU Bakersfield exchanged leads, and the Eagles entered halftime down three. </p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "2ec5e37bde66e69c",
-        "sport": "all",
         "medium": "text"
       }
     ]
