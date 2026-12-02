@@ -35411,6 +35411,153 @@
       ],
       "extent": "4 min read",
       "run": "run_2026-12-02-0241"
+    },
+    "3f1fdd7d3112d1cc": {
+      "subjects": {
+        "colorado-state/football": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Northern Illinois",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Colorado State's head coach and athletic-department leadership being placed on administrative leave is the piece's central subject.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dan Allison"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-02-1440"
+    },
+    "6f148618d761efdd": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The piece argues about Nevada football's coaching decision and athletic-director timeline; covered schools appear only in a one-line list of teams the Mountain West lost to the Pac-12.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "19 min read",
+      "run": "run_2026-12-02-1440"
+    },
+    "8c39e782a9a42313": {
+      "subjects": {
+        "washington-state/football": "about",
+        "oregon-state/football": "about",
+        "boise-state/football": "about",
+        "san-diego-state/football": "about",
+        "texas-state/football": "about",
+        "fresno-state/football": "involves",
+        "utah-state/football": "involves",
+        "conference": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "NIU",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Air Force",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A week-13 grading roundup gives dedicated paragraphs to five of the nine schools' final regular-season performances.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "6 min read",
+      "run": "run_2026-12-02-1440"
+    },
+    "ae49dad314cae91e": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The body is entirely SB Nation Reacts survey boilerplate and community-guideline text naming no specific covered program.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Kyle Thele"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-02-1440"
+    },
+    "d3ea5ce973a460ab": {
+      "subjects": {
+        "colorado-state/football": "involves",
+        "boise-state/football": "involves",
+        "conference": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "UNM",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Northern Illinois",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "NDSU",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "TCU",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The episode description names Colorado State's coaching upheaval and Boise State's CFP-resume case, and previews the Pac-12 championship, as distinct segments.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "This is a podcast promo's teaser list rather than discussion, so the involves calls for Colorado State and Boise State are closer than a fuller writeup would be.",
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-02-1440"
+    },
+    "df9ce19eefb0fd2a": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The recap covers Washington State's fourth-quarter collapse and a WSU player's full stat line in a nonconference loss.",
+      "evidence_basis": "title+full-text",
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-02-1440"
     }
   },
   "runs": {
@@ -41086,6 +41233,102 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 36.297062600031495,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-02-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-02T14:39:17.539119+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "publish": 4,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [
+        {
+          "id": "3f1fdd7d3112d1cc",
+          "source": "Mountain West Connection",
+          "phrase": "Northern Illinois",
+          "kind": "not-ours"
+        },
+        {
+          "id": "6f148618d761efdd",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        },
+        {
+          "id": "8c39e782a9a42313",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "id": "8c39e782a9a42313",
+          "source": "Mountain West Connection",
+          "phrase": "NIU",
+          "kind": "not-ours"
+        },
+        {
+          "id": "8c39e782a9a42313",
+          "source": "Mountain West Connection",
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        },
+        {
+          "id": "8c39e782a9a42313",
+          "source": "Mountain West Connection",
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        },
+        {
+          "id": "8c39e782a9a42313",
+          "source": "Mountain West Connection",
+          "phrase": "Air Force",
+          "kind": "not-ours"
+        },
+        {
+          "id": "d3ea5ce973a460ab",
+          "source": "Mountain West Connection",
+          "phrase": "UNM",
+          "kind": "not-ours"
+        },
+        {
+          "id": "d3ea5ce973a460ab",
+          "source": "Mountain West Connection",
+          "phrase": "Northern Illinois",
+          "kind": "not-ours"
+        },
+        {
+          "id": "d3ea5ce973a460ab",
+          "source": "Mountain West Connection",
+          "phrase": "NDSU",
+          "kind": "not-ours"
+        },
+        {
+          "id": "d3ea5ce973a460ab",
+          "source": "Mountain West Connection",
+          "phrase": "TCU",
+          "kind": "not-ours"
+        },
+        {
+          "id": "df9ce19eefb0fd2a",
+          "source": "The Spokesman-Review",
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 10.822579499799758,
       "tokens": null,
       "tokens_source": null
     }
