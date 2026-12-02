@@ -35161,6 +35161,256 @@
       ],
       "extent": "4 min read",
       "run": "run_2026-12-01-1441"
+    },
+    "2b9475c75218bffe": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The article is a season-ending review of Washington State football's 2026 season and outlook for 2027.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "11 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-02-0241"
+    },
+    "3532da6579e74bb9": {
+      "subjects": {},
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The piece proposes a Group of Six Playoff restructuring built around UTSA, Liberty, New Mexico and North Dakota State; the real Boise State-SDSU championship game is only a two-sentence opening frame, never developed further.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Boise State and SDSU's actual championship game opens the piece and touches on Boise State's Playoff resume, so the call is close to involves rather than mentions.",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "6 min read",
+      "lock": "free",
+      "run": "run_2026-12-02-0241"
+    },
+    "388065dc42edd5ef": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The article recaps Washington State men's basketball's loss at Murray State.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Owen Sullivan"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-02-0241"
+    },
+    "3b0409571f2a6b99": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The article reports Fresno State guard Roger Fabrega Urpina's Pac-12 Freshman of the Week honor.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-02-0241"
+    },
+    "4c99b38d259e026a": {
+      "subjects": {
+        "gonzaga/mens-basketball": "involves"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The article previews Eastern Oregon's Logan Orchard facing Gonzaga's backcourt, with the game counting toward Gonzaga's record.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-02-0241"
+    },
+    "727d2368732a7b2f": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The article previews Fresno State women's basketball's game at San Diego.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jacob Velasco"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-02-0241"
+    },
+    "76435670fd41d59c": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The newsletter's items concern New Mexico's and Nevada's head coaching situations, neither of which is one of the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-02-0241"
+    },
+    "7fdeb5dd4c501e19": {
+      "subjects": {
+        "texas-state": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The article covers the design and installation of Texas State's new Strahan Arena basketball court, a facility used by its basketball programs.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kaden Cuyler"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-02-0241"
+    },
+    "815849e1bf4e8848": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The podcast transcript recaps Gonzaga's Players Era games and previews the UCLA matchup.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-02-0241"
+    },
+    "99e52291d55f839a": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The column argues that Washington State should retain football coach Kirby Moore despite a 3-9 season.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ibrahim Daniel"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-02-0241"
+    },
+    "a6fe7c7e6e115560": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The article previews Gonzaga's game against Eastern Oregon and discusses the team's free-throw shooting and injury situations.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-02-0241"
+    },
+    "b8bc675bbefb7943": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The article previews Fresno State men's basketball's game at Santa Clara.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jacob Velasco"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-02-0241"
+    },
+    "d26386ed38029a4a": {
+      "subjects": {
+        "oregon-state/baseball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary establish a major endowment for Oregon State baseball's pitching coach position.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-02-0241"
+    },
+    "d8166c2611bc5618": {
+      "subjects": {
+        "boise-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The article recaps Boise State men's basketball going 3-0 at the Snake River Invitational.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jake Zamora"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-02-0241"
+    },
+    "ee326b0f214986d2": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary establish that Oregon State football player Maalik Murphy accepted a Hula Bowl all-star invite.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-02-0241"
+    },
+    "efbbee64973c006a": {
+      "subjects": {
+        "san-diego-state/football": "about",
+        "boise-state/football": "involves"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The article previews SDSU's Pac-12 Championship matchup against Boise State, analyzing both teams' players at length.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Iain Henderson"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-02-0241"
     }
   },
   "runs": {
@@ -40795,6 +41045,47 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 31.274484700057656,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-02-0241": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-02T02:39:38.124797+00:00",
+      "items": 16,
+      "verdict_counts": {
+        "publish": 14,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Press Break": 1,
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "76435670fd41d59c",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "id": "76435670fd41d59c",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 36.297062600031495,
       "tokens": null,
       "tokens_source": null
     }
