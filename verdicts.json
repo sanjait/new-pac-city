@@ -35726,6 +35726,256 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-03-0241"
+    },
+    "2456938dc4abb145": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Every player, including transfers to Boise State, Oregon State, Utah State, San Diego State, Colorado State, Texas State, Washington State and Fresno State, gets only a name-and-stat-line entry in a roster spanning both conferences, with no program singled out as subject or substantively discussed.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Several covered schools have multiple transfer entries with real stat detail rather than a single passing line, which could support involves for a program like Texas State; I treated the whole piece as a stat table and every entry as incidental.",
+      "unrecognized": [],
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "6 min read",
+      "run": "run_2026-12-03-1442"
+    },
+    "4e5b9b202b1fb661": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "The whole story is a recap of Nevada men's basketball, a Mountain West team outside the nine schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-03-1442"
+    },
+    "7eef3ee71a65483d": {
+      "subjects": {
+        "utah-state/mens-basketball": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "A full paragraph examines Utah State men's basketball's own pattern of coaches leaving right after NCAA tournament runs, used as one of the column's central supporting examples for the Group-of-Six coaching-exodus trend.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The Utah State paragraph is a supporting example in a piece centrally about New Mexico's Jason Eck, which could read as the kind of anecdote the standard treats as incidental; I judged it substantive because it names three specific coaches with years and destinations rather than a single passing line.",
+      "byline": [
+        "Derek Raridon"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-03-1442"
+    },
+    "a19419cfd5a0951c": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "drop",
+      "reason": "A betting preview entirely about the Mountain West championship game between New Mexico and North Dakota State, neither a covered program.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-03-1442"
+    },
+    "ab2959f9569b64ce": {
+      "subjects": {
+        "boise-state/football": "about",
+        "colorado-state/football": "about",
+        "washington-state/football": "involves",
+        "fresno-state/football": "involves",
+        "utah-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "oregon-state/football": "involves",
+        "texas-state/football": "involves",
+        "conference": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "A column arguing the Pac-12's inaugural Flex Week lacked stakes, built around Boise State's landing-spot decision against Colorado State and recapping all three Flex Week matchups involving the other six schools.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-03-1442"
+    },
+    "beedbd0ed552fd23": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A game recap of Gonzaga's win over Eastern Oregon.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-03-1442"
+    },
+    "ced0240721ff5269": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary establish that Oregon State football signed its 2027 recruiting class.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-03-1442"
+    },
+    "d5b64b84b0d895a4": {
+      "subjects": {
+        "san-diego-state/football": "about",
+        "texas-state/football": "about",
+        "oregon-state/football": "about",
+        "fresno-state/football": "about",
+        "boise-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Gives specific, repeated bowl-slot predictions across three rounds of projections for San Diego State, Texas State, Oregon State, Fresno State and Boise State.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-03-1442"
+    },
+    "e2014ad4f31530ae": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Covers Washington State football's full 2027 signing class in detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "16 min read",
+      "run": "run_2026-12-03-1442"
+    },
+    "e7874d3eb0b7f910": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Three takeaways from Gonzaga's win over Eastern Oregon.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-03-1442"
+    },
+    "e93a0d54fbb33717": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports on Gonzaga guard Isiah Harwell's back injury and uncertain availability.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-03-1442"
+    },
+    "ebd8dcff59f0a915": {
+      "subjects": {
+        "san-diego-state/football": "about",
+        "boise-state/football": "about",
+        "texas-state/mens-basketball": "involves",
+        "oregon-state/mens-basketball": "involves",
+        "utah-state/mens-basketball": "involves",
+        "gonzaga/mens-basketball": "involves"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Previews Friday's championship game between San Diego State and Boise State with injury analysis and a prediction for both, plus a basketball briefing giving several other schools multi-sentence standings writeups.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The basketball-briefing writeups for Texas State, Oregon State, Utah State and Gonzaga sit between a passing stat line and substantive coverage; each gets a few descriptive sentences but no real narrative.",
+      "unrecognized": [],
+      "byline": [
+        "Jeffrey Carter"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-03-1442"
+    },
+    "ed662cb7b451fd5b": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A recap of Gonzaga's win over Eastern Oregon; the feed's team label (Washington State) does not match the story's actual subject.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-03-1442"
+    },
+    "fae92387d72f0e8e": {
+      "subjects": {
+        "colorado-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The CSU head coach's firing and the AD's expected departure get two dedicated sentences, more substantive than the other one-line teasers in this roundup.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-03-1442"
     }
   },
   "runs": {
@@ -41539,6 +41789,64 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 25.807721100049093,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-03-1442": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-03T14:39:42.875147+00:00",
+      "items": 14,
+      "verdict_counts": {
+        "drop": 3,
+        "publish": 11
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 3
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "4e5b9b202b1fb661",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        },
+        {
+          "id": "7eef3ee71a65483d",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "id": "7eef3ee71a65483d",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        },
+        {
+          "id": "a19419cfd5a0951c",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "id": "a19419cfd5a0951c",
+          "source": "Mountain West Connection",
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 25.761589200003073,
       "tokens": null,
       "tokens_source": null
     }
