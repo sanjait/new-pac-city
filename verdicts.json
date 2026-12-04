@@ -36184,6 +36184,101 @@
       ],
       "extent": "3 min read",
       "run": "run_2026-12-04-0241"
+    },
+    "1a11baa4571a10bd": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece is about San Jose State's football coaching staff search, a school outside the nine covered.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-04-1440"
+    },
+    "5c19d4516546596c": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A game recap of Washington State men's basketball's loss to Southern Illinois.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-04-1440"
+    },
+    "7046b45cb7b98015": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about",
+        "texas-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece is a feature on Oregon State's and Texas State's combined 20-0 men's basketball starts, both the subject throughout.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dan Allison"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-04-1440"
+    },
+    "70d52d690641b029": {
+      "subjects": {
+        "colorado-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The podcast gives Colorado State's Jim Mora firing a full, substantive segment alongside two other coaching stories.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Derek Raridon",
+        "Dominic Gutierrez"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-04-1440"
+    },
+    "e29b0dc4d3e9bef4": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "A general explainer comparing recruiting-ranking services; Boise State and Utah State appear only as brief illustrative examples, not as the subject.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Toby McMahon"
+      ],
+      "extent": "9 min read",
+      "run": "run_2026-12-04-1440"
+    },
+    "f7d0390990e0fad6": {
+      "subjects": {
+        "san-diego-state/football": "about",
+        "boise-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "A betting-picks column built entirely around the San Diego State-Boise State Pac-12 football championship game.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-04-1440"
     }
   },
   "runs": {
@@ -42092,6 +42187,36 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 28.968356400029734,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-04-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-04T14:39:26.071548+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "drop": 2,
+        "publish": 4
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [
+        {
+          "id": "1a11baa4571a10bd",
+          "source": "Mountain West Connection",
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 10.76678379997611,
       "tokens": null,
       "tokens_source": null
     }
