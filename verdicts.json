@@ -35976,6 +35976,214 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-03-1442"
+    },
+    "023063dc9ec47c8f": {
+      "subjects": {
+        "texas-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A box-score recap of Texas State women's basketball's road win over North Dakota.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zachary Wojs"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-04-0241"
+    },
+    "1bd81a9830624c3e": {
+      "subjects": {
+        "gonzaga/womens-basketball": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Mostly a high-school feature on signee Aylah Cornwall's senior season, but her Gonzaga commitment and quotes from Gonzaga coach Lisa Fortier figure substantively.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The bulk of the piece is about her high school team rather than the Gonzaga program, so how substantively the commitment counts is a close call.",
+      "byline": [
+        "Dave Nichols"
+      ],
+      "extent": "8 min read",
+      "run": "run_2026-12-04-0241"
+    },
+    "3d7cb12cfaf294f1": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish an Oregon State player's injury status ahead of a game, though the specific sport isn't stated.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-04-0241"
+    },
+    "4043103e635acfd6": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline calls her a Beavers guard and the summary uses 'her,' establishing an Oregon State women's basketball injury update.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-04-0241"
+    },
+    "4d376306b827e313": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A postgame breakdown of Gonzaga's blowout win over Eastern Oregon, with player and coach quotes.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-04-0241"
+    },
+    "538d14c463be2bc5": {
+      "subjects": {
+        "gonzaga/mens-basketball": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "UCLA",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A scouting Q&A ahead of Saturday's Gonzaga-UCLA game, framed around what the Zags will face even though the interview content is mostly about UCLA.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-04-0241"
+    },
+    "59878787ca6252f4": {
+      "subjects": {
+        "texas-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A box-score recap of Texas State men's basketball's win over Louisiana Tech, with a note on the upcoming Houston game.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Rhianna Aleman"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-04-0241"
+    },
+    "81ca4c2c566ff5f1": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Wake Forest",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The whole piece is an alternate-history frame built on Washington State football's trajectory under Dickert, Mateer and Hernandez, with WSU's record and roster discussed at length.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "5 min read",
+      "lock": "free",
+      "run": "run_2026-12-04-0241"
+    },
+    "8509d0cfff98bab4": {
+      "subjects": {
+        "washington-state/womens-volleyball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports a Washington State volleyball player's decision to enter the transfer portal, with her career stats on the team.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Conner Orr"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-04-0241"
+    },
+    "affbca4ba6f7594f": {
+      "subjects": {
+        "san-diego-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A game-by-game recap and analysis of San Diego State men's basketball's three games in the Players Era Festival.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Samuel Cozart"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-04-0241"
+    },
+    "cac0c77c719466e3": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full box-score recap of Fresno State women's basketball's win over San Diego.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-04-0241"
+    },
+    "dc882c1595e35fc7": {
+      "subjects": {
+        "gonzaga/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A feature profile of Gonzaga women's basketball player Teryn Gardner's transfer path and development.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Lee"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-04-0241"
+    },
+    "dfe8fda73f620ae6": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full box-score recap of Fresno State men's basketball's loss to Santa Clara.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-04-0241"
     }
   },
   "runs": {
@@ -41847,6 +42055,43 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 25.761589200003073,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-04-0241": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-04T02:39:39.891548+00:00",
+      "items": 13,
+      "verdict_counts": {
+        "publish": 13
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "538d14c463be2bc5",
+          "source": "The Spokesman-Review",
+          "phrase": "UCLA",
+          "kind": "not-ours"
+        },
+        {
+          "id": "81ca4c2c566ff5f1",
+          "source": "Press Break",
+          "phrase": "Wake Forest",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 28.968356400029734,
       "tokens": null,
       "tokens_source": null
     }
