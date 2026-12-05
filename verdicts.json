@@ -36279,6 +36279,132 @@
       ],
       "extent": "2 min read",
       "run": "run_2026-12-04-1440"
+    },
+    "0eea4f534063272d": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A key-matchup feature previewing Saturday's Gonzaga-UCLA game through the lens of Gonzaga's scouting history on UCLA guard Trent Perry.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-05-0240"
+    },
+    "1a7093d514100205": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A gamethread for tonight's Boise State-San Diego State Pac-12 Championship game, with both teams the subject of the matchup.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "MichaelFKWG"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-05-0240"
+    },
+    "1e28be25b995e444": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The body names only FCS playoff teams and results (Harvard, Monmouth, Lehigh, UAlbany, Austin Peay, Illinois State), none of the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-05-0240"
+    },
+    "49531c9d4748f35e": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Within the digest, the Broncos' playoff push and the Pac-12 Championship matchup against San Diego State get real, named treatment.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The body mashes together several unrelated digest items and an ad; whether Boise State's share rises to full 'about' treatment inside that roundup, rather than a passing mention, was a close call.",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-05-0240"
+    },
+    "4a1316ff62b50768": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A Boise State blog's full preview of tonight's Pac-12 Championship game, breaking down the Broncos' roster, prior loss to San Diego State, and keys to tonight's rematch.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "HunterFKWG"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-05-0240"
+    },
+    "51a7501ec5e34693": {
+      "subjects": {
+        "washington-state/womens-volleyball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports WSU volleyball player Kate Hayhurst's decision to enter the transfer portal, with her career stats at the program.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Conner Orr"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-05-0240"
+    },
+    "6303e9e2ac74909a": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A full preview of Saturday's Gonzaga-UCLA game, covering both teams' recent form, rankings, and Mark Few's comments on the matchup.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-05-0240"
+    },
+    "dd6abb119a51777c": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about",
+        "fresno-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Previews Saturday's men's and women's basketball doubleheader opening Fresno State's homestand, with recent results and matchup details for both teams.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-05-0240"
     }
   },
   "runs": {
@@ -42217,6 +42343,29 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 10.76678379997611,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-05-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-05T02:39:22.453076+00:00",
+      "items": 8,
+      "verdict_counts": {
+        "publish": 7,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Press Break": 1
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 20.435752300079912,
       "tokens": null,
       "tokens_source": null
     }
