@@ -36405,6 +36405,181 @@
       ],
       "extent": "2 min read",
       "run": "run_2026-12-05-0240"
+    },
+    "05aeee3eb763996b": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Play-by-play recap of Boise State's 28-17 win over San Diego State in the Pac-12 Championship Game.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "MichaelFKWG"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-05-1441"
+    },
+    "0634e500b9394920": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Full preview of the Pac-12 Championship Game with stats, matchup breakdowns and a prediction covering both Boise State and San Diego State football.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zane Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-05-1441"
+    },
+    "0972b5481b373659": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "drop",
+      "reason": "The piece previews the Mountain West Championship between North Dakota State and New Mexico, neither of which is one of the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-05-1441"
+    },
+    "139acc742266bec3": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Title and link identify this as a game-time/TV-schedule preview for the Pac-12 Championship between Boise State and San Diego State, both covered football programs.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The title names San Diego State as the opponent but the body text instead says 'UNLV vs Boise State', an apparent template error in the source; the verdict follows the title since it matches the known matchup.",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-05-1441"
+    },
+    "21d97af0daf4a033": {
+      "subjects": {
+        "texas-state/mens-basketball": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Houston Cougars",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The column argues the keys for Texas State men's basketball to upset Houston, with Texas State as the subject throughout.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-05-1441"
+    },
+    "5573455e254ace52": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports on a Boise State football post-championship press conference with named players and the head coach.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "MichaelFKWG"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-05-1441"
+    },
+    "a213be49324fc377": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "drop",
+      "reason": "The full preview covers only the Mountain West Championship between North Dakota State and New Mexico, neither a covered school.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Chase Dulude"
+      ],
+      "extent": "10 min read",
+      "run": "run_2026-12-05-1441"
+    },
+    "b29fbb2bdb27f65e": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of Boise State's 28-17 win over San Diego State to capture the Pac-12 football championship.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Sports Team"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-05-1441"
+    },
+    "c97f0f1a31612370": {
+      "subjects": {
+        "gonzaga/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of Gonzaga women's basketball's 87-45 win over Yale, with box-score detail and quotes from Gonzaga's coach and players.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Lee"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-05-1441"
+    },
+    "f7496921eaa3cf8c": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary establish Oregon State as the subject of an NCAA Tournament upset over Indiana, and 'College Cup' identifies the sport as soccer, satisfying both prongs even without full text.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "Neither the headline nor the summary states men's or women's soccer, so the subject is recorded at the department level rather than a specific team.",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-05-1441"
     }
   },
   "runs": {
@@ -42366,6 +42541,64 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 20.435752300079912,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-05-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-05T14:39:31.312504+00:00",
+      "items": 10,
+      "verdict_counts": {
+        "publish": 8,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "0972b5481b373659",
+          "source": "Mountain West Connection",
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        },
+        {
+          "id": "0972b5481b373659",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "id": "21d97af0daf4a033",
+          "source": "Mountain West Connection",
+          "phrase": "Houston Cougars",
+          "kind": "not-ours"
+        },
+        {
+          "id": "a213be49324fc377",
+          "source": "Mountain West Connection",
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        },
+        {
+          "id": "a213be49324fc377",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 21.638098699972034,
       "tokens": null,
       "tokens_source": null
     }
