@@ -36580,6 +36580,101 @@
         "James Crepea"
       ],
       "run": "run_2026-12-05-1441"
+    },
+    "617bd64fadf192c6": {
+      "subjects": {
+        "utah-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Utah State women's basketball's loss to San Jose State with stats and player quotes.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mark Greenwood"
+      ],
+      "extent": "36 min read",
+      "run": "run_2026-12-06-0240"
+    },
+    "7945b10b1926dffc": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about",
+        "fresno-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps both Fresno State basketball teams' doubleheader wins play by play.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "15 min read",
+      "run": "run_2026-12-06-0240"
+    },
+    "89bf2132b5cea932": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary establish an Oregon State basketball buzzer-beater over BYU, but not which team plays, so only the department is keyed.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-06-0240"
+    },
+    "8fc089723bba0c25": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Georgia Southern",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The piece is about Clay Helton and Georgia Southern's Sun Belt title, a school outside the nine.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-06-0240"
+    },
+    "acd18c1f94076c42": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Boise State's Pac-12 Championship win over San Diego State with quotes from both sides.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zane Woods"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-06-0240"
+    },
+    "cfe031d94663f181": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Oregon State women's basketball's win over BYU on Jenna Villa's buzzer-beater.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cuauhtemoc Newburg"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-06-0240"
     }
   },
   "runs": {
@@ -42599,6 +42694,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 21.638098699972034,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-06-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-06T02:39:33.772278+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "publish": 5,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Press Break": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "8fc089723bba0c25",
+          "source": "Press Break",
+          "phrase": "Georgia Southern",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 17.26391559978947,
       "tokens": null,
       "tokens_source": null
     }
