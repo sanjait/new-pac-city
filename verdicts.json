@@ -36675,6 +36675,217 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-06-0240"
+    },
+    "118de9df5d7276d0": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "New Mexico Lobos",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "North Dakota State Bison",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "The recap covers New Mexico's championship win over NDSU, neither a covered school; Boise State appears only in a brief closing note about playoff seeding.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Chase Dulude"
+      ],
+      "extent": "9 min read",
+      "run": "run_2026-12-06-1441"
+    },
+    "15af5096e8d62696": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of Gonzaga's overtime loss to UCLA.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-06-1441"
+    },
+    "1d752b7843af8c52": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full recap of Oregon State's 99-85 comeback win over Southern Miss.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Aiden Kiichle"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-06-1441"
+    },
+    "218a11543cb72b06": {
+      "subjects": {
+        "texas-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full recap of Texas State's loss to Houston, with Texas State's performance as the subject.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Rhianna Aleman"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-06-1441"
+    },
+    "542f2f19b103452d": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary establish Oregon State guard Freitag's record scoring night in a win over Southern Miss.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-06-1441"
+    },
+    "620d5838a6d55b1c": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full recap of Washington State women's win over Portland.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-06-1441"
+    },
+    "77e66e5244aafe07": {
+      "subjects": {
+        "boise-state/football": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "New Mexico Lobos",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A fan-poll writeup reporting CFP-worthiness votes names Boise State's specific vote share alongside New Mexico's.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The item is a thin poll blurb where Boise State's mention is brief, so involves vs. mentions is a close call.",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-06-1441"
+    },
+    "7e65aa691e9f7146": {
+      "subjects": {
+        "utah-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full recap of Utah State's blowout win over Montana.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Rory McNeill"
+      ],
+      "extent": "26 min read",
+      "run": "run_2026-12-06-1441"
+    },
+    "a1fefe9be66a1b77": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "New Mexico Lobos",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "An opinion column argues at length, using detailed resume and performance comparisons, that Boise State's football playoff case is weaker than New Mexico's.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Roger A Holien"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-06-1441"
+    },
+    "b3ff975e91eb974e": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full recap of Oregon State's comeback win over Southern Miss, led by Freitag's 43 points.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Aiden Kiichle"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-06-1441"
+    },
+    "ce32c1ab56b66b65": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A three-takeaways breakdown of Gonzaga's overtime loss to UCLA.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-06-1441"
+    },
+    "e3899f4b002fc3cf": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full game recap of Boise State's conference championship win over San Diego State, both covered football programs.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jeffrey Carter"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-06-1441"
+    },
+    "fb8e5436a7345019": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A detailed game story on Gonzaga's overtime loss to UCLA, with coach quotes and a full stat breakdown.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-06-1441"
     }
   },
   "runs": {
@@ -42728,6 +42939,58 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 17.26391559978947,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-06-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-06T14:39:48.420801+00:00",
+      "items": 13,
+      "verdict_counts": {
+        "drop": 1,
+        "publish": 12
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "118de9df5d7276d0",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico Lobos",
+          "kind": "not-ours"
+        },
+        {
+          "id": "118de9df5d7276d0",
+          "source": "Mountain West Connection",
+          "phrase": "North Dakota State Bison",
+          "kind": "not-ours"
+        },
+        {
+          "id": "77e66e5244aafe07",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico Lobos",
+          "kind": "not-ours"
+        },
+        {
+          "id": "a1fefe9be66a1b77",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico Lobos",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 27.253732500132173,
       "tokens": null,
       "tokens_source": null
     }
