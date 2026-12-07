@@ -37054,6 +37054,236 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-07-0240"
+    },
+    "09652236267e8b06": {
+      "subjects": {
+        "san-diego-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece is a betting-odds preview framed around San Diego State football's Hawai'i Bowl trip.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "1bff2d46d203ed53": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece is a betting-odds preview of Fresno State football's San Juan Bowl matchup.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "33eaf16a26e5c4ba": {
+      "subjects": {
+        "san-diego-state/football": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "UNLV",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "San Diego State football is the Hawai'i Bowl opponent and gets substantial individual analysis of its personnel and trends.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "393a70e01f16f741": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece is entirely about San Jose State's offensive coordinator search, a school outside the nine covered programs.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "4e6816de5ecb452e": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Boise State football is named the top-ranked Group of Six team in both the AP and Coaches polls.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "5b0057a28a0078ed": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full-text recap of Washington State men's basketball's blowout loss at Southern Illinois.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Owen Sullivan"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "636eb4b295996579": {
+      "subjects": {
+        "texas-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full-text recap of Texas State women's basketball's win over Nevada to stay unbeaten.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Julia Veilleux"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "8c428331b588cce8": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "drop",
+      "reason": "The Arizona Bowl matchup is North Dakota State against Ohio, neither of which is one of the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "9ffce3734611d239": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "involves"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary establish a Fresno State men's basketball historical feature about its 2015 win over San Diego State.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-07-1441"
+    },
+    "b377a4a9c84f55a0": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece is a betting-odds preview of Boise State football's College Football Playoff game against Texas.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "e15e0a113c3f07e4": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish a discussion of Fresno State football's offensive coordinator departure and bowl game.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-07-1441"
+    },
+    "e519166acb429909": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece is a betting-odds preview of Oregon State football's Poinsettia Bowl matchup.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "f9bbec587ee98f33": {
+      "subjects": {
+        "utah-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full-text season-ending recap of Utah State football's 2026 campaign.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mark Greenwood"
+      ],
+      "extent": "30 min read",
+      "run": "run_2026-12-07-1441"
+    },
+    "fdeb4897dcf8dc8e": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "BYU",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full-text recap of Oregon State women's basketball's upset win over BYU.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cuauhtemoc Newburg"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-07-1441"
     }
   },
   "runs": {
@@ -43186,6 +43416,64 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 27.34263790003024,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-07-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-07T14:39:01.310312+00:00",
+      "items": 14,
+      "verdict_counts": {
+        "publish": 12,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "33eaf16a26e5c4ba",
+          "source": "Mountain West Connection",
+          "phrase": "UNLV",
+          "kind": "not-ours"
+        },
+        {
+          "id": "393a70e01f16f741",
+          "source": "Mountain West Connection",
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        },
+        {
+          "id": "4e6816de5ecb452e",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "id": "8c428331b588cce8",
+          "source": "Mountain West Connection",
+          "phrase": "North Dakota State",
+          "kind": "not-ours"
+        },
+        {
+          "id": "fdeb4897dcf8dc8e",
+          "source": "The Daily Barometer",
+          "phrase": "BYU",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 29.036833299789578,
       "tokens": null,
       "tokens_source": null
     }
