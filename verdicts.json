@@ -37284,6 +37284,258 @@
       ],
       "extent": "2 min read",
       "run": "run_2026-12-07-1441"
+    },
+    "02baeb882af1d694": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary report on OSU's injured quarterback's practice status ahead of the bowl game.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-08-0241"
+    },
+    "0c1dc9bcae7ddc74": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Gonzaga's NET ranking and AP poll standing is the subject throughout.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Eight other Pac-12 schools get only a one-line record-and-number mention in a table-like paragraph; that falls short of 'involves', and conference was left out since the rule adds it alongside recorded schools, not instead of them.",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-08-0241"
+    },
+    "14746f95e2a08288": {
+      "subjects": {
+        "texas-state/mens-basketball": "about",
+        "texas-state/womens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Covers both Texas State basketball programs' debut NET rankings.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Juan Pereira Casanoba"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "1d3080b33576c563": {
+      "subjects": {
+        "san-diego-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of SDSU men's basketball's win over UNLV.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Will Magni"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "1db96d29b7162727": {
+      "subjects": {
+        "texas-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Texas State football's defensive coordinator departure and related staffing changes.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ayden Oredson"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "47bd34136386dacd": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Reports the betting line ahead of Oregon State's Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-08-0241"
+    },
+    "6b384c8dcb47ff6d": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A full paragraph covers Boise State's Pac-12 championship win over San Diego State.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "6c571026e3315775": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The whole piece reports Fresno State football's bowl invitation.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Adam Evarts"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "741cb5f144502f3c": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline ties a 10-0 record and NCAA Tournament numbers to Oregon State without saying men's or women's basketball, so only the department can be keyed.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "Likely men's basketball given the ranking-metric language, but neither headline nor summary names the gender, so the specific program was not inferred.",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-08-0241"
+    },
+    "7dc7b187324f1468": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary both identify OSU women's basketball and its NET-ranking debut.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-08-0241"
+    },
+    "92151bf24ef8ba17": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary report two injured OSU football defenders ahead of the Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-08-0241"
+    },
+    "bd7cc28268996cd0": {
+      "subjects": {
+        "utah-state/womens-soccer": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Season-ending recap of Utah State women's soccer's conference title and Sweet 16 run.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Rory McNeill"
+      ],
+      "extent": "18 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "c75df3c2651d37de": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Reports Boise State's CFP berth and previews the Texas matchup at length.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jake Zamora"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "cd4489442001e0d3": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece profiles SDSU's student engineering racing club, which is not an athletics program in the registry.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Novalyne Petreikis"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "e0e08ad1fc68aefa": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Fresno State football's San Juan Bowl assignment.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Cristian Ceballos"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "f377eb0d46179413": {
+      "subjects": {
+        "utah-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Profile of a Utah State men's basketball player's new role on the team.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Rory McNeill"
+      ],
+      "extent": "47 min read",
+      "run": "run_2026-12-08-0241"
+    },
+    "f4e01b3f46b03797": {
+      "subjects": {},
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The piece is entirely about High Point and its non-conference opponents; no Pac-12 school figures in it.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-08-0241"
     }
   },
   "runs": {
@@ -43474,6 +43726,34 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 29.036833299789578,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-08-0241": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-08T02:39:17.543369+00:00",
+      "items": 17,
+      "verdict_counts": {
+        "publish": 15,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "The Daily Aztec": 1,
+        "Press Break": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 5
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 38.26839310023934,
       "tokens": null,
       "tokens_source": null
     }
