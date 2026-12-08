@@ -37536,6 +37536,154 @@
       "extent": "1 min read",
       "lock": "paywall",
       "run": "run_2026-12-08-0241"
+    },
+    "0b78331d489c0c34": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Game recap of Washington State women's basketball's 57-56 loss to Nevada.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Talyn Bell"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-08-1441"
+    },
+    "0bd2b09063102017": {
+      "subjects": {
+        "conference": "about",
+        "boise-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "oregon-state/football": "involves",
+        "texas-state/football": "involves",
+        "utah-state/football": "involves",
+        "fresno-state/football": "involves",
+        "washington-state/football": "involves",
+        "colorado-state/football": "involves"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Season-ending PAC-12 power rankings give dedicated analysis to all eight football-playing conference schools after Boise State's championship win over San Diego State.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-08-1441"
+    },
+    "0c3593294741920b": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Title and summary establish Oregon State football is headed to the Poinsettia Bowl, a postseason game.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-08-1441"
+    },
+    "20d40709f9888218": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Title identifies this as All-Mountain West team honors, a different conference than the nine schools covered here; no covered school is named.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-08-1441"
+    },
+    "31c6db6fbc2de743": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Covers Boise State players' standout performances in the PAC-12 championship game against San Diego State.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-08-1441"
+    },
+    "49037e677f661ba1": {
+      "subjects": {},
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "Mountain West basketball power rankings cover Grand Canyon, Nevada, New Mexico, Wyoming, UNLV, Hawaii, San Jose State, UTEP, UC Davis and Air Force; none of the nine covered schools appear.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-08-1441"
+    },
+    "7547dba8e6d79091": {
+      "subjects": {
+        "conference": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Title and URL identify this as MWCConnection's All-Pac-12 (the new conference) all-conference team honors, a conference-wide award piece.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-08-1441"
+    },
+    "7d43671c937ee214": {
+      "subjects": {},
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "Mountain West Championship Game players-of-the-week piece covers only New Mexico and North Dakota State, neither a covered school.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-08-1441"
+    },
+    "87791bd4fc005950": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Mountain West recruiting rankings list only non-Pac-12 schools (UNLV, North Dakota State, New Mexico, Wyoming, San Jose State, Northern Illinois, Nevada, Hawaii, UTEP, Air Force); none of the nine covered schools appear.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-08-1441"
+    },
+    "e18cf7566606a65a": {
+      "subjects": {},
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "Final Mountain West football rankings cover only New Mexico, Air Force, North Dakota State, UNLV, Wyoming, Nevada, San Jose State, Hawaii, Northern Illinois and UTEP; none of the nine covered schools appear.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-08-1441"
     }
   },
   "runs": {
@@ -43754,6 +43902,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 38.26839310023934,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-08-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-08T14:39:00.245266+00:00",
+      "items": 10,
+      "verdict_counts": {
+        "publish": 5,
+        "drop": 5
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 5
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 18.596720399800688,
       "tokens": null,
       "tokens_source": null
     }
