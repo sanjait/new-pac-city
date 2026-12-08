@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:03:06.954044+00:00",
+  "generated_at": "2026-12-08T14:03:10.952342+00:00",
   "teams": {
     "conference": [
       {
@@ -13,6 +13,118 @@
         "channel_url": "",
         "source": "Press Break",
         "id": "f4e01b3f46b03797",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "MWCConnection Recruiting Roundup 12-7-26. Mountain West December Team Rankings",
+        "link": "https://www.mwcconnection.com/mountain-west-football-recruiting/96924/mountain-west-football-recruiting-rankings-2027-class-unlv-rebels",
+        "link_kind": "item",
+        "date": "2026-12-07T22:00:00+00:00",
+        "summary": "It’s another week of the Recruiting Roundup. Signing Day has come and gone, and an influx of talent has been added to rosters in the Mountain West and Pac-12. The December Recruiting Roundups will be dedicated to looking into that talent a bit further. Today will list the Mountain West Team Recruiting Rankings post-signing day. [&#8230;]",
+        "author": "Mike Wittmann",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "87791bd4fc005950",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "The MWCConnection 2026 All-Pac-12 Teams",
+        "link": "https://www.mwcconnection.com/pac-12-conference-team/96934/pac-12-football-conference-team-boise-state-broncos-san-diego-aztecs",
+        "link_kind": "item",
+        "date": "2026-12-07T21:00:00+00:00",
+        "summary": "Here at MWCConnection, we are releasing our end-of-year votes all week. Today is our all-conference teams. Members of our team submitted their list of votes, and we took the top vote-getters at each position to form our two teams. There are 12 players selected for both offense and defense. Since offensive formations are so different, [&#8230;]",
+        "author": "Mike Wittmann",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "7547dba8e6d79091",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "The MWCConnection 2026 All-Mountain West Teams",
+        "link": "https://www.mwcconnection.com/mountain-west-football/96933/mountain-west-football-conference-team-north-dakota-state-bison-new-mexico-lobos",
+        "link_kind": "item",
+        "date": "2026-12-07T20:00:00+00:00",
+        "summary": "Here at MWCConnection, we are releasing our end-of-year votes all week. Today is our all-conference teams. Members of our team submitted their list of votes, and we took the top vote-getters at each position to form our two teams. There are 12 players selected for both offense and defense. Since offensive formations are so different, [&#8230;]",
+        "author": "Mike Wittmann",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "20d40709f9888218",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Mountain West Football Rankings: Final 2026 Rankings",
+        "link": "https://www.mwcconnection.com/mountain-west-rankings/96978/mountain-west-football-rankings-2026-season-new-mexico-lobos",
+        "link_kind": "item",
+        "date": "2026-12-07T18:00:00+00:00",
+        "summary": "The college football season is firing on all cylinders, and games are happening every weekend. The rankings are back for another week. Read on to see how this week’s slate of games affected each team’s status in the MWCConnection Mountain West rankings. 1) New Mexico (0) The Lobos got to another milestone for their dream [&#8230;]",
+        "author": "Mike Wittmann",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "e18cf7566606a65a",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "2026-27 Mountain West Basketball Power Rankings: Dec. 7",
+        "link": "https://www.mwcconnection.com/mountain-west-basketball/97142/2026-27-mountain-west-basketball-power-rankings-dec-7",
+        "link_kind": "item",
+        "date": "2026-12-07T18:00:00+00:00",
+        "summary": "Now that we are one month into the 2026-27 college basketball season, we’re starting to gather more information on each team across the Mountain West. Here is this week’s power rankings, we get closer and closer to the start of conference play — where it really gets exciting! 1. Grand Canyon Skinny: Grand Canyon’s seven-game [&#8230;]",
+        "author": "Matt Hanifan",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "49037e677f661ba1",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "PAC-12 Power Rankings: Championship Week",
+        "link": "https://www.mwcconnection.com/college-football-rankings/96661/pac-12-power-rankings-championship-week",
+        "link_kind": "item",
+        "date": "2026-12-07T17:00:00+00:00",
+        "summary": "The first season of the new-look PAC-12 has concluded, and the Boise State Broncos were crowned champions after a convincing 28-17 victory over San Diego State. The championship victory marks the Broncos&#8217; fourth consecutive conference championship, an impressive feat regardless of conference affiliation. Was an appearance in the conference championship game enough to have the [&#8230;]",
+        "author": "Zach Ballard",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "0bd2b09063102017",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Mountain West Connection Football Players of the Week: Championship Game Edition",
+        "link": "https://www.mwcconnection.com/mountain-west-football/97163/mountain-west-connection-football-players-of-the-week-championship-game-edition",
+        "link_kind": "item",
+        "date": "2026-12-07T16:00:00+00:00",
+        "summary": "The Mountain West season ended with a championship thriller, and the final Players of the Week selections belong largely to the team that made history. New Mexico defeated North Dakota State 30-27 in the Mountain West Championship Game on Friday night, capturing its first conference championship since 1964. The Lobos received standout performances on both [&#8230;]",
+        "author": "Dominic Gutierrez",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "7d43671c937ee214",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "PAC-12 Championship Players of the Game",
+        "link": "https://www.mwcconnection.com/players-of-the-week/96655/pac-12-championship-players-of-the-game",
+        "link_kind": "item",
+        "date": "2026-12-07T15:00:00+00:00",
+        "summary": "Every PAC-12 team entered the season with championship aspirations, but only Boise State and San Diego State earned the right to compete for the unique trophy. Could the Broncos exact revenge against the Aztecs, or would San Diego State pull off the upset on “the Blue” for the second consecutive time? Offensive Player of the [&#8230;]",
+        "author": "Zach Ballard",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "31c6db6fbc2de743",
         "sport": "all",
         "medium": "text"
       },
@@ -73,104 +185,6 @@
         "medium": "text"
       },
       {
-        "title": "North Dakota State opens as a big Arizona Bowl favorite over Ohio",
-        "link": "https://www.mwcconnection.com/betting-news/97126/north-dakota-state-opens-as-a-big-arizona-bowl-favorite-over-ohio",
-        "link_kind": "item",
-        "date": "2026-12-07T01:00:00+00:00",
-        "summary": "Two days after a missed 48-yarder cost it a Mountain West title, North Dakota State landed a consolation prize with some flavor. The Bison (10-3) face Ohio (8-4, 6-2 MAC) in the Snoop Dogg Arizona Bowl, the program&#8217;s first FBS bowl in its first FBS season. FanDuel&#8217;s opening line has the Bison as clear favorites. [&#8230;]",
-        "author": "Vic Aquino",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "8c428331b588cce8",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "UNLV opens as a slim Hawai’i Bowl favorite over San Diego State",
-        "link": "https://www.mwcconnection.com/unlv-rebels-football/97110/unlv-opens-as-a-slim-hawaii-bowl-favorite-over-san-diego-state",
-        "link_kind": "item",
-        "date": "2026-12-07T00:00:00+00:00",
-        "summary": "Bowl season is here, and the Rebels are packing for Christmas Eve in Honolulu. UNLV (8-4, 6-2 Mountain West) draws San Diego State in the Sheraton Hawai&#8217;i Bowl, the program&#8217;s first trip to this bowl game and a program-record fourth straight postseason. FanDuel&#8217;s opening line has the Rebels as a short favorite. Here&#8217;s what the [&#8230;]",
-        "author": "Vic Aquino",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "33eaf16a26e5c4ba",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "San Juan Bowl FanDuel Opening Odds: Fresno State vs. South Alabama",
-        "link": "https://www.mwcconnection.com/fresno-state-bulldogs-football/97100/fresno-state-south-alabama-san-juan-bowl-fanduel-opening-odds",
-        "link_kind": "item",
-        "date": "2026-12-06T23:30:00+00:00",
-        "summary": "Welcome to bowl season! This post will feature the odds from the San Juan Bowl game between the Fresno State Bulldogs and the South Alabama Jaguars. Looking over at FanDuel’s opening odds can tell us quite a bit about what oddsmakers think about this specific bowl game. This post is not to tell you who [&#8230;]",
-        "author": "Zach Ballard",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "1bff2d46d203ed53",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Poinsettia Bowl FanDuel Opening Odds: Oregon State vs. Stanford",
-        "link": "https://www.mwcconnection.com/oregon-state-football/97113/oregon-state-stanford-poinsettia-bowl-fanduel-opening-odds",
-        "link_kind": "item",
-        "date": "2026-12-06T23:00:00+00:00",
-        "summary": "Welcome to the bowl season! This post will feature the odds from the SDCCU Poinsettia Bowl, featuring the Oregon State Beavers and Stanford Cardinal.&#160; Looking over at FanDuel’s opening odds can tell us a bit about what the oddsmakers think about this specific bowl game. FanDuel Odds &#38; Thoughts Oregon State/Stanford: Beavers -2.5, O/U 58.5 [&#8230;]",
-        "author": "JeremyRodrigues",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "e519166acb429909",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Hawai’i Bowl FanDuel Opening Odds: San Diego State vs. UNLV",
-        "link": "https://www.mwcconnection.com/san-diego-state-football/97103/aztecs-rebels-hawaii-bowl-fanduel-opening-odds",
-        "link_kind": "item",
-        "date": "2026-12-06T22:00:00+00:00",
-        "summary": "Welcome to the bowl season! This post will feature the odds from the Sheraton Hawai’i Bowl, featuring the San Diego State Aztecs and the UNLV Rebels Looking over at FanDuel’s opening odds can tell us a bit about what the oddsmakers think about this specific bowl game. FanDuel Odds &#38; Thoughts San Diego State/UNLV: Aztecs [&#8230;]",
-        "author": "JeremyRodrigues",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "09652236267e8b06",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "College Football Playoff FanDuel Opening Odds: Boise State @ Texas",
-        "link": "https://www.mwcconnection.com/boise-state-broncos-football/97094/boise-state-texas-college-football-playoff-fanduel-opening-odds",
-        "link_kind": "item",
-        "date": "2026-12-06T20:16:02+00:00",
-        "summary": "Welcome to bowl season and the College Football Playoff! This post will feature the odds from the College Football Playoff game between the Boise State Broncos and the Texas Longhorns. Looking over at FanDuel’s opening odds can tell us quite a bit about what oddsmakers think about this specific College Football Playoff game. This post [&#8230;]",
-        "author": "Zach Ballard",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "b377a4a9c84f55a0",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Mountain West and PAC-12 in the Rankings",
-        "link": "https://www.mwcconnection.com/college-football-rankings/96665/mountain-west-and-pac-12-in-the-rankings",
-        "link_kind": "item",
-        "date": "2026-12-06T19:42:02+00:00",
-        "summary": "The final rankings of the regular season are set. While there weren’t any Group of Six teams included in the final College Football Playoff rankings, the Mountain West and PAC-12 were represented in the other polls. Let’s see how the final ranking shaped up. In the Associated Press Poll, Boise State was the highest ranked [&#8230;]",
-        "author": "Zach Ballard",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "4e6816de5ecb452e",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Pac-12 Sends Boise State to CFP, Four to Bowl Season",
         "link": "http://pac-12.com/news/2026/12/6/football-pac-12-sends-five-teams-to-the-postseason.aspx",
         "link_kind": "item",
@@ -181,20 +195,6 @@
         "channel_url": "",
         "source": "Pac-12 Conference",
         "id": "66567521d9068307",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "The Shred heads north as Sparta builds with purpose",
-        "link": "https://www.mwcconnection.com/san-jose-state-spartans-football/97001/the-shred-heads-north-as-sparta-builds-from-within",
-        "link_kind": "item",
-        "date": "2026-12-06T15:00:00+00:00",
-        "summary": "Final: Part 3 of 3 The Spread-N-Shred is alive and well. It just has a new ZIP code. Craig Stutzmann, San Jose State&#8217;s offensive coordinator the past three seasons, is headed to Cal as its pass game coordinator and wide receivers coach, ESPN&#8217;s Pete Thamel reported Friday, and Cal made it official the same day. [&#8230;]",
-        "author": "Vic Aquino",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "393a70e01f16f741",
         "sport": "all",
         "medium": "text"
       },
@@ -1349,6 +1349,21 @@
         "id": "db7fc24d6670e6dc",
         "sport": "football",
         "medium": "text"
+      },
+      {
+        "title": "Modelo CSU Basketball Show 12-07-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/642841c5-8b7c-40b1-ada5-ca55de8efa76.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-12-07T06:00:00+00:00",
+        "summary": "<p>Modelo CSU Basketball Show 12-07-26</p><p>See Privacy Policy at <a href=\"https://art19.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy</a> and California Privacy Notice at <a href=\"https://art19.com/privacy#do-not-sell-my-info\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy#do-not-sell-my-info</a>.</p>",
+        "author": "",
+        "duration": 3526,
+        "channel_url": "https://art19.com/shows/the-colorado-state-insider",
+        "source": "The Colorado State Insider",
+        "id": "bceb65e366ee72aa",
+        "extent": "59 min",
+        "sport": "all",
+        "medium": "audio"
       },
       {
         "title": "Cold Shooting Hurts Rams in Boulder",
@@ -2808,6 +2823,20 @@
     ],
     "Gonzaga": [
       {
+        "title": "MBB Hosts Incarnate Word Wednesday",
+        "link": "https://gozags.com/news/2026/12/7/mens-basketball-mbb-hosts-incarnate-word-wednesday",
+        "link_kind": "item",
+        "date": "2026-12-08T03:29:00+00:00",
+        "summary": "<img alt=\"Diop U C L A celebration\" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/NJT_6102.jpg\" /><br /><br />SPOKANE, Wash. – Gonzaga welcomes Incarnate Word to the McCarthey Athletic Center Wednesday at 6 p.m. It will be the second meeting between the programs with the Zags winning the only other previous meeting in 2017.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Gonzaga Athletics",
+        "id": "a586c22cc3d0c036",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
         "title": "Multiple Pac-12 teams positioned higher than No. 36 Gonzaga in new NCAA NET rankings",
         "link": "http://www.spokesman.com/stories/2026/dec/07/multiple-pac-12-teams-positioned-higher-than-no-36/",
         "link_kind": "item",
@@ -3480,20 +3509,6 @@
         "medium": "text"
       },
       {
-        "title": "MBB Opens Players Era against Kansas State",
-        "link": "https://gozags.com/news/2026/11/23/mens-basketball-mbb-opens-players-era-against-kansas-state",
-        "link_kind": "item",
-        "date": "2026-11-24T00:40:00+00:00",
-        "summary": "<img alt=\"Wiggins three\" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/MBB-vs-LSU-84.jpg\" /><br /><br />SPOKANE, Wash. – Gonzaga opens the Players Era 16 against Kansas State inside T-Mobile Arena in Las Vegas at 9:30 p.m. It's the fourth all-time meeting between the programs.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Gonzaga Athletics",
-        "id": "5cdd1c48478207ca",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Inconsistent Gonzaga women fall to California at North Shore Classic",
         "link": "http://www.spokesman.com/stories/2026/nov/23/inconsistent-gonzaga-women-fall-to-california-at-n/",
         "link_kind": "item",
@@ -3820,6 +3835,20 @@
       }
     ],
     "Oregon State": [
+      {
+        "title": "Oregon State heads to San Diego for revived Poinsettia Bowl",
+        "link": "https://www.oregonlive.com/beavers/2026/12/poinsettia-bowl-returns-with-oregon-state-facing-stanford-after-10-year-break.html",
+        "link_kind": "item",
+        "date": "2026-12-08T13:03:26+00:00",
+        "summary": "The San Diego-based bowl game’s hiatus lasted 10 years, but with the LA Bowl among the games that elected to cease operations after last season, the Poinsettia filled a void for the Pac-12",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "0c3593294741920b",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Power of the Unit Episode 2: Piece By Piece",
         "link": "https://osubeavers.com/news/2026/12/7/mens-basketball-power-of-the-unit-episode-2-piece-by-piece",
@@ -4372,20 +4401,6 @@
         "medium": "text"
       },
       {
-        "title": "Freshman Warpus sparks Beavers' comeback win over Southern",
-        "link": "https://www.oregonlive.com/beavers/2026/12/maggie-warpus-takes-over-in-4th-as-oregon-state-womens-basketball-pulls-away-from-southern.html",
-        "link_kind": "item",
-        "date": "2026-12-01T05:20:54+00:00",
-        "summary": "Maggie Warpus scored 10 of her career-high 17 points and grabbed all five of her rebounds during the deciding fourth quarter",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "6bb3bbb835c3be65",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Jesse Legree, Aiden Sullivan Honored By Pac-12 After Regular Season Finale",
         "link": "https://osubeavers.com/news/2026/11/30/football-jesse-legree-aiden-sullivan-honored-by-pac-12-after-regular-season-finale",
         "link_kind": "item",
@@ -4714,6 +4729,35 @@
       }
     ],
     "San Diego State": [
+      {
+        "title": "#376: Pain & Payback-SDSU Loses Pac-12 Title, But Destroys UNLV",
+        "link": "https://sonsofmontezuma.libsyn.com/376-pain-payback-sdsu-loses-pac-12-title-but-destroys-unlv",
+        "link_kind": "item",
+        "date": "2026-12-08T05:59:00+00:00",
+        "summary": "<p>Pain & Payback-SDSU Loses Pac-12 Title, But Destroys UNLV. We recap our WILD Pac-12 Championship Trip to Boise. The crew then flew back to San Diego just in time to see the basketball team WHOOP on UNLV basketball and take out our frustrations!</p>",
+        "author": "",
+        "duration": 4261,
+        "channel_url": "",
+        "source": "Sons of Montezuma",
+        "id": "ede6dfd1b5396e27",
+        "extent": "1h 11m",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
+        "title": "Monday, Dec. 7 Press Conference",
+        "link": "https://goaztecs.com/news/2026/12/07/monday-dec-7-press-conference",
+        "link_kind": "item",
+        "date": "2026-12-08T02:10:03+00:00",
+        "summary": "Head coach Sean Lewis spoke to the media about the Aztec's upcoming trip to the Hawaii Bowl as well as looking back at the program's first ever Pac-12 Championship appearance in Boise.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "5647f4333ea7be6d",
+        "sport": "football",
+        "medium": "text"
+      },
       {
         "title": "Aztec hoops continue their paint prowess with dominant win over UNLV",
         "link": "https://thedailyaztec.com/130257/sports/basketball/aztec-hoops-continue-their-paint-prowess-with-dominant-win-over-unlv/",
@@ -6476,20 +6520,6 @@
         "id": "9d89d0b0e4c5975a",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "Men’s Hoops fall to Southern California, 85-68, in Home Exhibition Game",
-        "link": "https://goaztecs.com/news/2026/10/23/mens-hoops-fall-to-southern-california-85-68-in-home-exhibition-game",
-        "link_kind": "item",
-        "date": "2026-10-24T05:09:48+00:00",
-        "summary": "Elzie Harrington led San Diego State with 19 points.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "6cf557e5c473a974",
-        "sport": "mbb",
-        "medium": "text"
       }
     ],
     "Texas State": [
@@ -7652,6 +7682,20 @@
     ],
     "Washington State": [
       {
+        "title": "Cougs In Pro Basketball | December 7, 2026",
+        "link": "https://wsucougars.com/news/2026/12/07/cougs-in-pro-basketball-or-december-7-2026",
+        "link_kind": "item",
+        "date": "2026-12-07T20:12:36+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "899a0692167a3125",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
         "title": "Cougar Basketball Replay (WSU vs. North Dakota State) 12-6-26",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/3bbf9b61-49f8-45b8-8fde-aae1892d9d68.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
         "link_kind": "enclosure",
@@ -7706,6 +7750,20 @@
         "source": "Washington State Athletics",
         "id": "5ef4713c33b0c273",
         "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Nevada chases down the Cougs 57-56",
+        "link": "https://dailyevergreen.com/202326/sports/nevada-chases-down-the-cougs-57-56/",
+        "link_kind": "item",
+        "date": "2026-12-06T15:30:36+00:00",
+        "summary": "Washington State University women&#8217;s basketball came up short by one point 57-56 when they faced off against the University of Nevada at Lawlor Events Center on Dec. 1. Right off the bat the Cougs won the jump ball and followed it up with an assist from Eleonora Villa to Alex Covill, earning the Cougs a...",
+        "author": "Talyn Bell",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Evergreen",
+        "id": "0b78331d489c0c34",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -8402,20 +8460,6 @@
         "source": "The Spokesman-Review",
         "id": "ed662cb7b451fd5b",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Cougs fall just short at Murray State 76-72",
-        "link": "https://dailyevergreen.com/202081/sports/cougs-fall-just-short-at-murray-state-76-72/",
-        "link_kind": "item",
-        "date": "2026-12-01T23:00:08+00:00",
-        "summary": "WSU came into the game riding a two-game winning streak, having won four of its last five games. The lone outlier was a four-point loss to Duke. Murray State presented another legitimate challenge, entering the game at 6-1, with its only loss coming against NC State. The Cougs started 0-3, but they have been playing...",
-        "author": "Owen Sullivan",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Evergreen",
-        "id": "388065dc42edd5ef",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -11273,20 +11317,6 @@
         "source": "The Seattle Times",
         "id": "60b87e991f6a63a3",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Cougs In Pro Basketball | October 27, 2026",
-        "link": "https://wsucougars.com/news/2026/10/27/cougs-in-pro-basketball-or-october-27-2026",
-        "link_kind": "item",
-        "date": "2026-10-27T17:32:30+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "af4d9cedfb115b63",
-        "sport": "mbb",
         "medium": "text"
       },
       {
