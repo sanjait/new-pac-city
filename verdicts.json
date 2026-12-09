@@ -37684,6 +37684,225 @@
       ],
       "extent": "4 min read",
       "run": "run_2026-12-08-1441"
+    },
+    "09fddf8b8b26aece": {
+      "subjects": {
+        "fresno-state/football": "about",
+        "oregon-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece is primarily about Fresno State's All-Pac-12 honorees, with a dedicated passage on Oregon State's individual-award sweep.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-09-0241"
+    },
+    "23065d150100ce4a": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece details Fresno State football's full 2027 signing class.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "7 min read",
+      "run": "run_2026-12-09-0241"
+    },
+    "30c5b0eacc4de844": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A Gonzaga basketball podcast discussing both the UCLA loss and the coming Creighton rematch.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-09-0241"
+    },
+    "5f89ffe6e917dc24": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece tracks Fresno State football players entering the transfer portal.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-09-0241"
+    },
+    "679a10e1f3403329": {
+      "subjects": {
+        "gonzaga/mens-basketball": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Incarnate Word",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews Wednesday's Gonzaga-Incarnate Word matchup, giving Gonzaga's Braden Huff and Massamba Diop real treatment as the likely defenders.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-09-0241"
+    },
+    "8acc95ca80627825": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece covers Washington State's Jaylen Thomas and Keith Brown earning All-Pac-12 recognition.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "A closing sentence tallies Oregon State's and San Diego State's individual award winners, but as a single list clause it reads as a passing mention rather than real treatment.",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-09-0241"
+    },
+    "8e508d8bec94bbe3": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The column argues Oregon State's Jesse Legree deserves a Heisman invite, making his candidacy the subject.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-09-0241"
+    },
+    "9ac8592b17b4ae25": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Boise State and Utah State appear only as single-clause facts inside a broad Mountain West/CFB rankings roundup, never developed further.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Utah State's NET-rankings debut at #6 gets its own short sentence, which could be read as more than incidental, but it is not developed beyond the one fact.",
+      "unrecognized": [],
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-09-0241"
+    },
+    "b437de00cc28a15e": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The story is about an engineering student club's race-car design plan, not Boise State athletics.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Emilia Rose Nowinski"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-09-0241"
+    },
+    "b90a0fd0993d8df9": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece covers Fresno State's Jada Hunter winning a conference defensive player of the week award.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-09-0241"
+    },
+    "c8abc54b465d9997": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews Gonzaga's game against Incarnate Word and its upcoming Quad 1 tests, quoting Gonzaga's Braden Huff.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-09-0241"
+    },
+    "d13c25035be2ac93": {
+      "subjects": {
+        "texas-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece lists Texas State football's dozen All-Pac-12 selections by position.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Juan Pereira Casanoba"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-09-0241"
+    },
+    "e795c2ebf954c0c1": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece covers Washington State's Jaylen Thomas and Keith Brown earning All-Pac-12 recognition.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "A closing sentence tallies Oregon State's and San Diego State's individual award winners, but as a single list clause it reads as a passing mention rather than real treatment.",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-09-0241"
+    },
+    "fe962064e516bd75": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Title and summary establish Oregon State winning a program-record four Pac-12 individual awards, but neither names which sport.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-09-0241"
     }
   },
   "runs": {
@@ -43929,6 +44148,41 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 18.596720399800688,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-09-0241": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-09T02:39:25.119405+00:00",
+      "items": 14,
+      "verdict_counts": {
+        "publish": 12,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1,
+        "The Arbiter": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "679a10e1f3403329",
+          "source": "The Spokesman-Review",
+          "phrase": "Incarnate Word",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 31.857217400334775,
       "tokens": null,
       "tokens_source": null
     }
