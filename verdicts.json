@@ -38296,6 +38296,177 @@
       "extent": "2 min read",
       "lock": "paywall",
       "run": "run_2026-12-10-0241"
+    },
+    "1af571e9a10a8390": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "New Mexico Lobos",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The column argues Boise State deserved the CFP spot over New Mexico on the strength of its metrics, with Boise State the focus throughout.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-10-1441"
+    },
+    "2b56124994b5ac48": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Isiah Harwell's second-half 3-point outburst in Gonzaga's win over Incarnate Word.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-10-1441"
+    },
+    "358d0d2087d0951e": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The fan survey asks readers' opinion on Boise State's CFP selection.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The substantive content is a single survey question amid site boilerplate, so whether it counts as the subject is a close call.",
+      "byline": [
+        "Kyle Thele"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-10-1441"
+    },
+    "554c82faa622ef4f": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The position-unit list names only Mountain West teams (UNLV, New Mexico, San Jose State, North Dakota State, Air Force, Nevada), none of the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-10-1441"
+    },
+    "5f34170e30a9a1ad": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Gonzaga's 88-55 win over Incarnate Word, centered on Braden Huff's performance.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "They Lawson"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-10-1441"
+    },
+    "748d2e89baa8965f": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Three takeaways from Gonzaga's win over Incarnate Word, covering shooting, defense and the Cardinals' late arrival.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-10-1441"
+    },
+    "80973bbc73230851": {
+      "subjects": {
+        "conference": "about",
+        "oregon-state/football": "involves",
+        "boise-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "utah-state/football": "involves",
+        "washington-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The post ranks the best position units across the conference, naming Oregon State, Boise State, San Diego State, Utah State and Washington State by position.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-10-1441"
+    },
+    "a449bb54a244bb88": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A fuller recap of the same Gonzaga win over Incarnate Word, again centered on Braden Huff.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-10-1441"
+    },
+    "d8a114bcb648172a": {
+      "subjects": {
+        "conference": "about",
+        "oregon-state/football": "involves",
+        "boise-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "utah-state/football": "involves",
+        "washington-state/football": "involves",
+        "colorado-state/football": "involves",
+        "texas-state/football": "involves",
+        "fresno-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The joint Mountain West/PAC-12 transfer-portal team of the year lists transfers' new schools among eight of the nine covered programs, each with stats.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "15 min read",
+      "run": "run_2026-12-10-1441"
+    },
+    "e19288037633f695": {
+      "subjects": {
+        "utah-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Utah State's win over BYU, led by Mason Falslev and Dallin Hall.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mark Greenwood"
+      ],
+      "extent": "71 min read",
+      "run": "run_2026-12-10-1441"
     }
   },
   "runs": {
@@ -44702,6 +44873,36 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 28.925888699945062,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-10-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-10T14:39:32.149933+00:00",
+      "items": 10,
+      "verdict_counts": {
+        "publish": 9,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [
+        {
+          "id": "1af571e9a10a8390",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico Lobos",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 19.01368910027668,
       "tokens": null,
       "tokens_source": null
     }
