@@ -38093,6 +38093,209 @@
       ],
       "extent": "2 min read",
       "run": "run_2026-12-09-1440"
+    },
+    "0706e758d2a486c4": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Fresno State men's basketball adding transfer guard Prophet Johnson midseason, with his background and stats.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-10-0241"
+    },
+    "153c105ab470b123": {
+      "subjects": {
+        "gonzaga/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A game recap of Gonzaga women's basketball's comeback win over Hawaii, during which coach Lisa Fortier became the program's winningest coach.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Lee"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-10-0241"
+    },
+    "29de1076b23f1a02": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "hockey",
+          "kind": "unlisted-program"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "Covers a Washington State ice hockey series against Cal Berkeley, and hockey is not a program listed in Washington State's covered row.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "SMITH SLYE"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-10-0241"
+    },
+    "414f060e3f79eeae": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Previews Washington State men's basketball's road game at Weber State while the Cougars try to end a three-game losing streak.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Owen Sullivan"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-10-0241"
+    },
+    "4674aecdd492acd7": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Oregon State's Freitag earning a USBWA Oscar Robertson Trophy national player-of-the-week nod for a 43-point game, a men's basketball honor.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-10-0241"
+    },
+    "510e13e0903ff619": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A recap of Washington State men's basketball's 76-75 road loss to Weber State, with coach David Riley's postgame comments.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-10-0241"
+    },
+    "a1a5a2d786abe7c3": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Fresno State guard Roger Fabrega Urpina winning Pac-12 Freshman of the Week for the second straight time.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-10-0241"
+    },
+    "a4af787884a109b1": {
+      "subjects": {
+        "oregon-state/football": "involves",
+        "washington-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Surveys candidates for Alabama's open offensive coordinator job, giving substantive treatment to Oregon State's Mitch Dahlen and Washington State's Kirby Moore.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Nick Kelly"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-10-0241"
+    },
+    "ab367046265f669c": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Oregon State football's four Pac-12 season award winners with detail on each player's performance.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Cuauhtemoc Newburg"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-10-0241"
+    },
+    "bcb5b5d3c329221a": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Fresno State guard Ross Candelino being named Pac-12 Defensive Player of the Week with his statistics.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-10-0241"
+    },
+    "d13ae2aeeda22a48": {
+      "subjects": {
+        "boise-state/football": "about",
+        "san-diego-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The digest reports Boise State winning the first new Pac-12 football championship over San Diego State, with game detail (Sire Gaines' three touchdowns).",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The extracted text reads as a garbled multi-item digest rather than one coherent story, making the coverage level of each blurb hard to judge confidently.",
+      "unrecognized": [],
+      "byline": [
+        "Adam Evarts"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-10-0241"
+    },
+    "d85c86ba22867851": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A live-update account of the Fresno State men's basketball game against CSUN, with play-by-play detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller",
+        "Sam Quintero"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-10-0241"
+    },
+    "f4a13845c3d0cb01": {
+      "subjects": {},
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The piece previews FCS playoff matchups among SoCon, MVFC and Big Sky teams, none of which are among the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-10-0241"
     }
   },
   "runs": {
@@ -44464,6 +44667,41 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 17.022336000110954,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-10-0241": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-10T02:39:31.811621+00:00",
+      "items": 13,
+      "verdict_counts": {
+        "publish": 11,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "The Daily Evergreen": 1,
+        "Press Break": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "29de1076b23f1a02",
+          "source": "The Daily Evergreen",
+          "phrase": "hockey",
+          "kind": "unlisted-program"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 28.925888699945062,
       "tokens": null,
       "tokens_source": null
     }
