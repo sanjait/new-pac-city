@@ -38467,6 +38467,169 @@
       ],
       "extent": "71 min read",
       "run": "run_2026-12-10-1441"
+    },
+    "100cae1ca82b31c5": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The 'Rewind' piece reviews Gonzaga men's basketball's win over Incarnate Word, focusing on a player's performance shift and free-throw shooting.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-11-0240"
+    },
+    "13c11eecab07eefb": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The story covers university presidents' objections to a proposed engineering program, a campus academic-policy matter rather than athletics.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jenna Benson"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-11-0240"
+    },
+    "24be3e92dd59aa02": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary name Oregon State's men's basketball coach and the team's national scoring and three-point ranks.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-11-0240"
+    },
+    "3df6c14dee882645": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps Fresno State men's basketball's comeback win over CSUN in detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-11-0240"
+    },
+    "5fd768dbfce294df": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece is a national trivia roundup on same-state FBS/FCS title history that names no team from the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-11-0240"
+    },
+    "b85455145de4366c": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews Fresno State women's basketball's upcoming game against Southern Mississippi.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Estefania Soto"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-11-0240"
+    },
+    "c1bcf566b89bc70b": {
+      "subjects": {
+        "colorado-state": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Among its brief links digest, one item gives real substance to a Colorado State coaching-allegations story, naming the school and its former head coach.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The Colorado State item is only a two-sentence aside within a multi-topic links digest, so involves vs. mentions is a close call.",
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-11-0240"
+    },
+    "c607d67c5e1b9fd5": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The headline and summary report Fresno State men's basketball's win over CSUN with the final score and a top scorer's line.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-11-0240"
+    },
+    "d42d35e11ddbb269": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A Q&A with a Creighton beat writer previews Gonzaga men's basketball's rematch against Creighton.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-11-0240"
+    },
+    "f60f09cbaa1d80ee": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews Fresno State men's basketball's upcoming matchup with CSUN.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-11-0240"
+    },
+    "fee41e45e8f7b06a": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The column devotes substantial detail to Jake Dickert's Washington State football tenure, including specific games and the program's state after his departure, while tracing his later stops.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Vorel"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-11-0240"
     }
   },
   "runs": {
@@ -44903,6 +45066,37 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 19.01368910027668,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-11-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-11T02:39:04.148183+00:00",
+      "items": 11,
+      "verdict_counts": {
+        "publish": 9,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "The Daily Barometer": 1,
+        "Press Break": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 27.70842029992491,
       "tokens": null,
       "tokens_source": null
     }
