@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-10T14:03:43.773980+00:00",
+  "generated_at": "2026-12-11T02:03:06.349010+00:00",
   "teams": {
     "conference": [
+      {
+        "title": "The Rare History of Same-Year, Same-State National Championships",
+        "link": "https://pressbreak.substack.com/p/the-rare-history-of-same-year-same",
+        "link_kind": "item",
+        "date": "2026-12-10T18:02:01+00:00",
+        "summary": "Programs from the same state have never won the FBS and FCS national championships in the same season. Coinciding D-II, D-III and NAIA titles with an FBS title are rare.",
+        "author": "Kyle Kensing",
+        "duration": null,
+        "channel_url": "",
+        "source": "Press Break",
+        "id": "5fd768dbfce294df",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Mountaintop View 12-10-26",
+        "link": "https://www.mwcconnection.com/mountain-west-news/97279/mountain-west-football-basketball-colorado-state",
+        "link_kind": "item",
+        "date": "2026-12-10T14:00:00+00:00",
+        "summary": "Murray: Previews and predictions for every Mountain West football bowl game Chris Murray of NevadaSportsNet posts his predictions for the Mountain West this coming bowl season. I have to say, the conference having zero opportunities against the Power 4 is not ideal. CSU athletics reviews reveal dangerous practices, failures to protect athletes The Coloradoan posted [&#8230;]",
+        "author": "JeremyRodrigues",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "c1bcf566b89bc70b",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "FCS Playoffs Quarterfinals Preview & Picks, and A Mercer Mea Culpa",
         "link": "https://pressbreak.substack.com/p/fcs-playoffs-quarterfinals-preview",
@@ -167,20 +195,6 @@
         "channel_url": "",
         "source": "Mountain West Connection",
         "id": "2843ceace0a12a56",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "The Good, the Bad, the Ugly: Championship Week",
-        "link": "https://www.mwcconnection.com/the-good-the-bad-the-ugly/96663/the-good-the-bad-the-ugly-championship-week",
-        "link_kind": "item",
-        "date": "2026-12-08T16:00:00+00:00",
-        "summary": "Championship week has concluded, and bowl season and the College Football Playoff are upon us. Both the PAC-12 (Boise State) and the Mountain West (New Mexico/NDSU) had playoff aspirations. San Diego State traveled to Boise to take on the Broncos in the PAC-12 Championship, while North Dakota State traveled to Albuquerque to take on New [&#8230;]",
-        "author": "Zach Ballard",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "be1494146bd308c7",
         "sport": "all",
         "medium": "text"
       },
@@ -533,23 +547,51 @@
         "id": "c6717ba3873d2c43",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "Press Break FCS Top 25 Week 9: Thoughts on Playoffs Committee Top 10",
-        "link": "https://pressbreak.substack.com/p/press-break-fcs-top-25-week-9-thoughts",
-        "link_kind": "item",
-        "date": "2026-10-26T20:17:13+00:00",
-        "summary": "The Oct. 20 reveal of the FCS Playoffs committee&#8217;s top 10 one month out from selection Sunday suggests Tarleton and Stephen F. Austin have no room for error.",
-        "author": "Kyle Kensing",
-        "duration": null,
-        "channel_url": "",
-        "source": "Press Break",
-        "id": "3a3d462d98bba491",
-        "sport": "all",
-        "medium": "text"
       }
     ],
     "Boise State": [
+      {
+        "title": "Dear Bronco Nation...",
+        "link": "https://broncosports.com/news/2026/12/10/football-dear-bronco-nation",
+        "link_kind": "item",
+        "date": "2026-12-10T21:00:00+00:00",
+        "summary": "<img alt=\"Maddux B1\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/Maddux_Madsen.png\" /><br /><br />Dear Bronco Nation, \n\nFrom Maddux Madsen.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "8ff6867c37e173d5",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Broncos Return Home to Face Texas A&M-Corpus Christi",
+        "link": "https://broncosports.com/news/2026/12/10/mens-basketball-broncos-return-home-to-face-texas-am-corpus-christi",
+        "link_kind": "item",
+        "date": "2026-12-10T18:30:00+00:00",
+        "summary": "<img alt=\"Lamar Washington vs. Wichita State\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/DSC09704_2.jpg\" /><br /><br />",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "2c7282d7523f7254",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Boise State Hosts Sacramento State and Santa Clara",
+        "link": "https://broncosports.com/news/2026/12/10/womens-basketball-boise-state-hosts-sacramento-state-and-santa-clara",
+        "link_kind": "item",
+        "date": "2026-12-10T18:00:00+00:00",
+        "summary": "<img alt=\"Madeline Cooke clapping.\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/CookeMadeline_20261122_UCDavis_002.jpg\" /><br /><br />Boise State women's basketball will welcome Sacramento State and Santa Clara to ExtraMile Arena. The Broncos will first take on the Hornets on Friday, Dec. 11 at 6:30 p.m. MT, followed by the Broncos on Sunday, Dec. 13 at 2 p.m. MT. Both games will be streamed live on the Pac-12 YouTube and broadcast on The Varsity Network.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "1271b504665ce169",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Riley Earns Trio of Second Team All-America Honors",
         "link": "https://broncosports.com/news/2026/12/9/football-riley-earns-trio-of-second-team-all-america-honors",
@@ -820,20 +862,6 @@
         "medium": "text"
       },
       {
-        "title": "Pac-12 Championship Gameday Availability Report",
-        "link": "https://broncosports.com/news/2026/12/4/football-pac-12-championship-gameday-availability-report",
-        "link_kind": "item",
-        "date": "2026-12-04T23:00:00+00:00",
-        "summary": "<img alt=\"Availability Report\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/aVAILABILTY_REPORT.png\" /><br /><br />All Pac-12 availability reports can be found at Pac-12.com.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "0801ed6e9639f440",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Playoff Push: Boise State vs. San Diego State CHAMPIONSHIP Preview",
         "link": "https://firstkickwasgood.com/2026/12/04/playoff-push-boise-state-vs-san-diego-state-championship-preview/",
         "link_kind": "item",
@@ -852,7 +880,7 @@
         "link": "https://broncosports.com/news/2026/12/4/mens-basketball-broncos-head-southeast-to-face-wichita-state",
         "link_kind": "item",
         "date": "2026-12-04T14:46:00+00:00",
-        "summary": "<img alt=\"Rayzhon Bergersen vs. North Dakota State\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/DSC07972.jpg\" /><br /><br />",
+        "summary": "<img alt=\"Rayzhon Bergersen vs. North Dakota State\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/DSC07972.jpg\" /><br /><br />Riding a four-game winning streak, Boise State heads southeast to play Wichita State in its first true road game of the season.",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -1090,20 +1118,6 @@
         "medium": "text"
       },
       {
-        "title": "Boise State Heads to Idaho Falls for Snake River Invitational",
-        "link": "https://broncosports.com/news/2026/11/26/mens-basketball-boise-state-heads-to-idaho-falls-for-snake-river-invitational",
-        "link_kind": "item",
-        "date": "2026-11-26T18:30:00+00:00",
-        "summary": "<img alt=\"Aginaldo Neto vs. Idaho State\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/Neto__Aginaldo__6_.jpg\" /><br /><br />Boise State is set to participate in the Snake River Invitational and will take on Drake on Friday afternoon.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "fdb4092a50a4f131",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Boise State Ready for Daytona Beach Classic",
         "link": "https://broncosports.com/news/2026/11/25/womens-basketball-boise-state-ready-for-daytona-beach-classic",
         "link_kind": "item",
@@ -1232,20 +1246,6 @@
         "medium": "text"
       },
       {
-        "title": "Boise State Set to Play UC Davis",
-        "link": "https://broncosports.com/news/2026/11/20/womens-basketball-boise-state-set-to-play-uc-davis",
-        "link_kind": "item",
-        "date": "2026-11-20T18:00:00+00:00",
-        "summary": "<img alt=\"Grace Foster looking to pass.\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/18/FosterGrace_20261115_UtahTech_003.jpg\" /><br /><br />Boise State women's basketball will host UC Davis on Sunday, Nov. 22 at 2 p.m. MT in ExtraMile Arena. The game will be streamed live on the Pac-12 YouTube channel and broadcast on 670 KBOI AM.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "66fc325e0cc6460d",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Amid college football chaos, Boise State stays on playoff track",
         "link": "https://www.arbiteronline.com/2026/11/19/amid-college-football-chaos-boise-state-stays-on-playoff-track/",
         "link_kind": "item",
@@ -1336,6 +1336,20 @@
       }
     ],
     "Colorado State": [
+      {
+        "title": "Border War Set for Friday in Moby",
+        "link": "https://csurams.com/news/2026/12/10/mens-basketball-border-war-set-for-friday-in-moby",
+        "link_kind": "item",
+        "date": "2026-12-10T20:29:00+00:00",
+        "summary": "<img alt=\"Jase Butler\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/DSC07238.jpg\" /><br /><br />Colorado State and Wyoming renew rivalry on the hardwood",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Colorado State Athletics",
+        "id": "71da2bfb9924b68a",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Rams Push Through to Extend Streak",
         "link": "https://csurams.com/news/2026/12/9/womens-basketball-rams-push-through-to-extend-streak",
@@ -1762,20 +1776,6 @@
         "medium": "text"
       },
       {
-        "title": "Rams Set for Maui Invitational",
-        "link": "https://csurams.com/news/2026/11/22/mens-basketball-rams-set-for-maui-invitational",
-        "link_kind": "item",
-        "date": "2026-11-23T02:50:00+00:00",
-        "summary": "<img alt=\"Maui Coaches\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/22/112226-Maui-Invite-Coaches-Summit-7.jpg\" /><br /><br />Colorado State opens the Maui Invitational with Arizona on Monday night",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Colorado State Athletics",
-        "id": "deae8ad539c14680",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Rams Bounce Back in the Best Way",
         "link": "https://csurams.com/news/2026/11/22/womens-basketball-rams-bounce-back-in-the-best-way",
         "link_kind": "item",
@@ -1969,6 +1969,65 @@
     ],
     "Fresno State": [
       {
+        "title": "Bulldogs women’s basketball to take on Southern Mississippi Eagles",
+        "link": "https://fscollegian.com/2026/12/bulldogs-womens-basketball-to-take-on-southern-mississippi-eagles/",
+        "link_kind": "item",
+        "date": "2026-12-11T00:28:45+00:00",
+        "summary": "The Fresno State Bulldogs (8-1) will look to extend their winning streak to eight games on Friday, Dec. 11 when they host Southern Mississippi (9-2) at the Save Mart Center. Tipoff is scheduled for 6:30 p.m. Following a doubleheader win against Saint Mary’s 87-47 on Dec. 5, the Bulldogs are looking to carry that momentum...",
+        "author": "Estefania Soto, Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "b85455145de4366c",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Bulldogs stay perfect at home, beat CSUN",
+        "link": "https://www.yourcentralvalley.com/bulldog-sports/bulldogs-stay-perfect-at-home-beat-csun/",
+        "link_kind": "item",
+        "date": "2026-12-11T00:04:10+00:00",
+        "summary": "FRESNO, Calif. (KSEE/KGPE) – The Fresno State men's basketball team defeated CSUN on Wednesday 89-75. With the win, the 'Dogs are now (8-3, 6-0 at home). Brian Amuneke had a team-high 21 points and he hit four shots from beyond the arc. Fresno State returns to action on Saturday when the Bulldogs host San Francisco at [...]",
+        "author": "Angelique Martinez",
+        "duration": null,
+        "channel_url": "",
+        "source": "YourCentralValley",
+        "id": "c607d67c5e1b9fd5",
+        "sport": "all",
+        "medium": "text",
+        "also": [
+          "Fresno State Athletics"
+        ]
+      },
+      {
+        "title": "Bulldogs sink Matadors, overcome slow start",
+        "link": "https://fscollegian.com/2026/12/bulldogs-sink-matadors-overcome-slow-start/",
+        "link_kind": "item",
+        "date": "2026-12-10T21:25:48+00:00",
+        "summary": "After trailing by eight points early in the first half, the Fresno State men’s basketball team found its rhythm from beyond the arc to defeat Cal State Northridge (CSUN) 89-75 on Wednesday, Dec. 9, at the Save Mart Center. The Bulldogs improved to 8-3 on the season behind five double-digit scoring performances and a dominant...",
+        "author": "Paloma Schuller, Enterprise Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "3df6c14dee882645",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Bulldogs set sights on eighth straight win as Southern Miss comes to town",
+        "link": "https://gobulldogs.com/news/2026/12/10/womens-basketball-bulldogs-set-sights-on-eighth-straight-win-as-southern-miss-comes-to-town",
+        "link_kind": "item",
+        "date": "2026-12-10T20:31:00+00:00",
+        "summary": "<img alt=\"lola donez jumper \" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/26-12-06-KL-WBB-vs-STMRY-71.JPG\" /><br /><br />Game 10:Fresno State (8-1, 0-0 Pac-12) vs Southern Mississippi (9-2, 0-0 Sun Belt)",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "8383a6f3c0c90ce7",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
         "title": "Bulldogs tame Matadors at the Save Mart Center",
         "link": "https://gobulldogs.com/news/2026/12/9/mens-basketball-bulldogs-tame-matadors-at-the-save-mart-center",
         "link_kind": "item",
@@ -2042,23 +2101,6 @@
         "medium": "text"
       },
       {
-        "title": "Bulldogs look to stay perfect at home against CSUN",
-        "link": "https://gobulldogs.com/news/2026/12/8/mens-basketball-bulldogs-look-to-stay-perfect-at-home-against-csun",
-        "link_kind": "item",
-        "date": "2026-12-08T23:50:00+00:00",
-        "summary": "<img alt=\"Ross Candelino\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/2026-5-12-NC-MBB-vs-Southern-29.jpg\" /><br /><br />GAME 11: FRESNO STATE vs. CSUN",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "459b21df18a2dbf2",
-        "sport": "mbb",
-        "medium": "text",
-        "also": [
-          "The Collegian"
-        ]
-      },
-      {
         "title": "Live Updates: Fresno State football’s transfer portal activity continues",
         "link": "https://fscollegian.com/2026/12/live-updates-fresno-state-footballs-transfer-portal-activity-continues/",
         "link_kind": "item",
@@ -2101,6 +2143,20 @@
         "medium": "text"
       },
       {
+        "title": "Bulldogs look to extend home dominance against CSUN",
+        "link": "https://fscollegian.com/2026/12/bulldogs-look-to-extend-home-dominance-against-csun-after-87-point-victory/",
+        "link_kind": "item",
+        "date": "2026-12-08T21:01:06+00:00",
+        "summary": "The Fresno State men’s basketball team will look to keep its momentum rolling when it hosts Cal State Northridge on Wednesday, Dec. 9, at the Save Mart Center.  The Bulldogs enter the matchup following a victory over Southern University on Saturday, extending their winning streak to four games and remaining undefeated at home.  Fresno State...",
+        "author": "Paloma Schuller, Enterprise Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "f60f09cbaa1d80ee",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Jada Hunter earns second Pac-12 Defensive Player of the Week honor",
         "link": "https://fscollegian.com/2026/12/jada-hunter-earns-second-pac-12-defensive-player-of-the-week-honor/",
         "link_kind": "item",
@@ -2132,20 +2188,6 @@
         "medium": "text"
       },
       {
-        "title": "Fresno State football announces 25 signees for the 2027 recruiting class",
-        "link": "https://fscollegian.com/2026/12/fresno-state-football-announces-25-signees-for-the-2027-recruiting-class/",
-        "link_kind": "item",
-        "date": "2026-12-08T17:54:16+00:00",
-        "summary": "The Fresno State football team welcomed in 25 new recruits who officially signed earlier this week during National Signing Day on Dec. 2. All 25 commits were three-star recruits. Of the 25 signees, 22 are coming out of high school and three are junior college transfers. Two of those transfers come from the same junior...",
-        "author": "Sam Quintero, Sports Reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "23065d150100ce4a",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Bulldog duo collects Pac-12 weekly honors",
         "link": "https://gobulldogs.com/news/2026/12/7/mens-basketball-bulldog-duo-collects-pac-12-weekly-honors",
         "link_kind": "item",
@@ -2157,20 +2199,6 @@
         "source": "Fresno State Athletics",
         "id": "7876483685051ced",
         "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "The Bulldogs are going bowling: Fresno State football set for San Juan Bowl",
-        "link": "https://fscollegian.com/2026/12/the-bulldogs-are-going-bowling-fresno-state-football-set-for-san-juan-bowl/",
-        "link_kind": "item",
-        "date": "2026-12-07T19:38:00+00:00",
-        "summary": "Fresno State football is headed to San Juan, Puerto Rico, to face South Alabama in the inaugural TransPerfect San Juan Bowl, after securing the final bowl invitation of the year. The Bulldogs ended the season 6-6 overall and 3-4 in the Pac-12. South Alabama finished 7-5 overall and 5-3 in the Sun Belt Conference. The...",
-        "author": "Cristian Ceballos, Daily Sports Editor",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "e0e08ad1fc68aefa",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -2698,20 +2726,6 @@
         "medium": "text"
       },
       {
-        "title": "Lola Donez tabbed Pac-12 Defensive Player of the Week",
-        "link": "https://gobulldogs.com/news/2026/11/16/womens-basketball-donez-tabbed-pac-12-defensive-player-of-the-week",
-        "link_kind": "item",
-        "date": "2026-11-16T21:42:00+00:00",
-        "summary": "<img alt=\"Lola donez defense\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/16/26-11-14-KL-WBB-vs-NAU-40.JPG\" /><br /><br />FRESNO, Calif. - Fresno State women's basketball junior Lola Donez was named the Pac-12 Defensive Player of the Week as announced by the conference on Monday afternoon. Donez earns her second conference recognition of the season, after being named to the preseason impact list.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "7e69b9d4883112d8",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Gruden told Carr 'gonna be great head coach one day'",
         "link": "https://www.yourcentralvalley.com/sports/gruden-told-carr-gonna-be-great-head-coach-one-day/",
         "link_kind": "item",
@@ -2801,6 +2815,20 @@
     ],
     "Gonzaga": [
       {
+        "title": "MBB Visits Creighton in True Road Clash",
+        "link": "https://gozags.com/news/2026/12/10/mens-basketball-mbb-visits-creighton-in-true-road-clash",
+        "link_kind": "item",
+        "date": "2026-12-10T18:52:00+00:00",
+        "summary": "<img alt=\"Fogle Creighton\" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/DSC01408.jpg\" /><br /><br />SPOKANE, Wash. – Gonzaga travels to Creighton in Omaha, Neb., for the first true road game of the season Saturday. The second meeting of the season tips off in the CHI Health Center at 7 p.m. Pacific Time. The Bluejays held off GU on Nov. 27, 97-89, in overtime.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Gonzaga Athletics",
+        "id": "7b959e8ddbbb030a",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
         "title": "Huff Leads Gonzaga to 88-55 Win over UIW",
         "link": "https://gozags.com/news/2026/12/9/mens-basketball-huff-leads-gonzaga-to-88-55-win-over-uiw",
         "link_kind": "item",
@@ -2812,6 +2840,34 @@
         "source": "Gonzaga Athletics",
         "id": "9ea793f64597ceb5",
         "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Braden Huff flips a switch, Gonzaga's FT shooting takes another step back against Incarnate Word | Rewind",
+        "link": "http://www.spokesman.com/stories/2026/dec/10/braden-huff-flips-a-switch-gonzagas-ft-shooting-ta/",
+        "link_kind": "item",
+        "date": "2026-12-10T00:00:00+00:00",
+        "summary": "<p>Gonzaga’s top scorer has settled into a nice offensive rhythm heading into a crucial two-game stretch against Quad 1 opponents. The Bulldogs’ second-leading scorer is trying to get there quickly before traveling to Omaha for Saturday’s much-anticipated road test against Creighton.</p><p>Braden Huff (15.0 points per game) and Davis Fogle (14.4) occupy the top two spots in the scoring column for Gonzaga after Wednesday’s 88-55 home victory over Incarnate Word.</p><p>Huff is in the middle of a nice stretch, scoring 32 points with 11 rebounds and 10 assists over Gonzaga’s last two games. Fogle, the team’s leading scorer before Wednesday, is looking to work his way out of a slump after going 8 of 25 (32%) from the field and 1 of 10 (10%) from the 3-point line against UCLA and Incarnate Word while scoring 22 total points in those games.</p><p>The Zags will likely need something from both players in Saturday’s rematch against Creighton to pick up a key nonconference win at the CHI Health Center, not to mention a week later against fourth-ranked Michigan State in Palm Desert, Calif.</p><p>Huff’s recent stretch, sparked by a mindset shift from the senior forward, leads off today’s Gonzaga-Incarnate Word rewind.</p><h3>Owning it</h3><p>A switch flipped for Huff in the second half of Gonzaga’s overtime loss at UCLA. Huff took just three shots in the first 20 minutes at the Honda Center and only two inside the painted area where he’s been one of the country’s most efficient players the past few seasons.</p><p>In Huff’s words, he was being selfish &#8230; by being unselfish.</p><p>“I think the biggest thing I’ve been focused on recently, I’ve been a little passive,” Huff said. “Obviously trying to figure out this team and roles, but the way I think of it, I’m almost being selfish not being assertive and demanding the ball. It’s been a key emphasis of mine I think, starting in the second half of UCLA and tonight to really be assertive, really be aggressive.</p><p>“Then once I’m aggressive, it opens up a bunch of stuff for this team. Just got to have that mindset and continue to have that mindset this whole year.”</p><p>A more aggressive Huff led to an improved second half for Gonzaga’s offense, which outscored UCLA by 14 points after the break. Huff had 13 points in the game, taking eight of his 11 shots in the second half and overtime, and continued to keep his foot on the pedal against Incarnate Word, scoring 15 points in the first half on efficient 6 of 8 shooting.</p><p>“I thought he did a really nice job of making himself available, but also kind of being way, way, way more assertive, especially on that offensive end. Which is huge,” Gonzaga coach Mark Few said. “It’s really important for us moving forward and it’s not going to be there every night, necessarily the scoring.”</p><p>Huff added four more points and three more assists playing just nine minutes in the second half to finish with 19 points, a career-high six assists and four rebounds.</p><p>“He’s a fifth-year senior and he kind of needs to step up and own this thing a little bit,” Few said. “I thought he did a nice job in the second half of the UCLA game and he did a nice job tonight.”</p><h3>No easy fix</h3><p>Gonzaga’s inconsistent free throw shooting wasn’t going to cost the Bulldogs in a runaway win over Incarnate Word, but another sub-70% showing from the foul line probably left fans uneasy three days before the team’s next marquee nonleague matchup.</p><p>After its best outing of the season from the line – the Zags made 75% of their free throws against UCLA, despite costly misses down the stretch – GU shot its lowest percentage of the year, making just 18 of 29 (62%) against Incarnate Word.</p><p>Few, who’s discussed free throw struggles on multiple occasions the last two weeks, delivered a similar response when asked how he planned to address the topic in upcoming practices.</p><p>“You’re going to get the same answer,” Few said. “You’ve got to get in the gym, rep it out and through reps, you develop confidence. Then you just have to step up and take care of business. That’s all there is. There’s no magic potion, there’s no wiggle your nose or a motivational speech. You’ve got to own it, you’ve got to get in the gym. It’s you at the line and you’ve been doing it your whole life, step up and make them.”</p><p>Gonzaga, which ranks No. 249 nationally making 68.7% from the free throw line, has eclipsed 70% just four times this season. None of Gonzaga’s top four scorers – Huff, Fogle, Isiah Harwell or Izan Almansa – are making better than 65% from the stripe. Point guards Xaivian Lee (78%) and Nathan De Sousa (87%) have been the team’s most reliable free throw shooters up to this point.</p><h3>Hit and miss</h3><p>Incarnate Word missed eight consecutive 3-pointers during the second half of Wednesday’s game, throwing up at least three airballs during a sluggish offensive outing for the visiting Cardinals.</p><p>The final numbers make it seem as though Gonzaga’s perimeter defense was laser-sharp. The Cardinals finished 20 of 63 (31%) from the field and 5 of 27 (18%) from deep, but Few still felt the Zags weren’t always disciplined with their coverages and may have paid for it against a better perimeter shooting team.</p><p>UIW came in with one of the lowest 3-point shooting clips in the country and left the Kennel shooting just 30% through 11 games.</p><p>“I think we lost 4 (Ismail Habib) and 24 (Brandon McCreesh) a couple times, especially in the first half but after halftime I thought we did a really nice job of chasing them and for the most part, kind of shutting that aspect off,” Few said. “I still think we could’ve defended some of their actions a little bit better. They just missed some open shots, too, and missed some things around the rim.”</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "100cae1ca82b31c5",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Guard play, 3-point shooting key in Gonzaga Creighton rematch | Q&A",
+        "link": "http://www.spokesman.com/stories/2026/dec/10/guard-play-3-point-shooting-key-in-gonzaga-creight/",
+        "link_kind": "item",
+        "date": "2026-12-10T00:00:00+00:00",
+        "summary": "<p>It’s not often a college basketball team gets a chance to avenge a non-conference loss roughly two weeks later, but that’s the case for Gonzaga on Saturday.</p><p>The Zags (7-3) visit Creighton, which accounted for one of GU’s three losses with a late rally in regulation and dominant overtime effort resulting in a 97-89 victory at the Players Era 16 in Las Vegas.</p><p>GU’s task figures to be even tougher the second time around, facing the Big East Conference Bluejays on their home court, the CHI Health Center, in Omaha.</p><p>We caught up with Jon Walker, who covers Creighton for the Omaha World-Herald, for a closer look at the rematch.</p><p><strong>Q:</strong> In the first meeting, the Bluejays got it done in crunch time, led by guards Wes Enis, BJ Davis and Austin Swartz. They typically combine to average 43 points, 10.6 rebounds and 8.5 assists. They torched GU for 65 points, 17 rebounds and 17 assists. Davis had a triple-double with 27 points, 11 boards and 11 assists.</p><p>Creighton obviously relies on Enis and Davis with Swartz a key contributor, but why were they so productive against the Zags?</p><p><strong>Walker:</strong> Largely because they didn’t have a choice. Creighton’s guards – are – were pivotal to this matchup. A smaller, floor-spacing lineup effectively neutralized Massamba Diop’s impact as a rim protector – he logged a season-low 15 minutes that night – and the Jays took full advantage.</p><p>Davis and Enis relentlessly attacked the teeth of Gonzaga’s defense, and when they didn’t, they either rained 3s or dished inside to bruising big man Fred King. Thus, CU dropped a season-high 42 points in the paint.</p><p>Swartz didn’t do much until the overtime-forcing scoring spree, but that was just him being the bucket getter he can be. What I vividly remember, though, is Davis and Enis hunting Xaivian Lee when the Zags switched. That was the difference late.</p><p><strong>Q:</strong> Alan Huss isn’t a stranger to Creighton fans as a former player, assistant coach and coach-in-waiting in the program. In his first season as head coach, what are some things he values and is trying to instill? How different is his approach from previous coach Greg McDermott?</p><p><strong>Walker:</strong> Toughness, toughness, toughness. That’s something last year’s team lacked; Gonzaga saw that firsthand.</p><p>Huss is far more intense than McDermott was, at least in my three seasons covering Creighton’s winningest coach before he retired in April, and that has permeated through the roster. It shows in this new defense – which Huss in part credits McDermott for – that harasses ball handlers and thrives on forcing turnovers.</p><p><strong>Q:</strong> Any obvious trends that have emerged in Creighton’s seven wins and its three losses?</p><p><strong>Walker:</strong> McDermott used to say it’s a “make-shot, miss-shot game,” and that’s still true now that he’s gone. Creighton is the “Let it Fly” school, after all. CU has shot 38.7% from beyond the arc in seven wins and 32.8% in three losses. Need I say more? (I will anyway.)</p><p>The new scheme brings two defenders to the ball, often stranding someone on the perimeter, giving the opponent an open look if they can get it there and leaving the Jays scrambling in rotation. Kansas State, Louisville and Nebraska – a combined 44.9% from 3 against Creighton – all seized those opportunities.</p><p><strong>Q:</strong> Both teams will be quite familiar with each other, playing roughly two weeks after meeting in Las Vegas. What’s at the top of Creighton’s scouting report and does it change at all from the first contest?</p><p><strong>Walker:</strong> After what he did in the first meeting, Davis Fogle should be at the top of Creighton’s scouting report. Swartz struggled to stay in front of him, and the Jays collectively lost Fogle in transition a few times.</p><p>CU only has two true wings on the roster, Jasen Green and Hudson Greer, and they logged 14 and 17 minutes, respectively, the first time around. I suspect we’ll see one, perhaps both, a little bit more Saturday night. Don’t expect much to change otherwise. This is a Creighton team still trying to dig into its identity.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "d42d35e11ddbb269",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -3375,34 +3431,6 @@
         "medium": "text"
       },
       {
-        "title": "Drew Timme, David Stockton get the best of Graham Ike in recent G League showdown",
-        "link": "http://www.spokesman.com/stories/2026/nov/30/drew-timme-david-stockton-get-the-best-of-graham-i/",
-        "link_kind": "item",
-        "date": "2026-11-30T00:00:00+00:00",
-        "summary": "<p>No, the G in NBA G League doesn&#8217;t stand for Gonzaga. It could have on Saturday night in Santa Cruz, Calif., however.</p><p>Drew Timme had his fifth triple double and David Stockton chipped in 12 points as the visiting Valley Suns held off the Graham Ike and the Santa Cruz Warriors 134-125 in an G League Tip-Off Tournament game that saw three different Zag eras collide.</p><p>Timme, who starred at GU from 2019-23, had 22 points, 11 rebounds and 12 assists to lead the Suns, who also got nine assists and six rebounds from Stockton, a 2014 Gonzaga graduate.</p><!--[embed id=12576]--><p>Ike, a two-way forward/center with Golden State who played at GU from 2023-26, posted his third double-double for Santa Cruz. He had 19 points, a career-high 14 rebounds, three assists, and three blocks.</p><p>His Suns teammate Alex Toohey, who finished with four points, committed to Gonzaga in November of 2022 before decommitting six months later to stay in Australia.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "97f3c8405ce320f9",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Gonzaga drops out of Associated Press poll after mixed week at Players Era 16",
-        "link": "http://www.spokesman.com/stories/2026/nov/30/gonzaga-drops-out-of-associated-press-poll-after-m/",
-        "link_kind": "item",
-        "date": "2026-11-30T00:00:00+00:00",
-        "summary": "<p> Gonzaga may be a few made free throws from an undefeated record and top-10 national ranking.</p><p>Instead, the Bulldogs  are on the outside of Monday’s Associated Press Top 25 poll  after an overtime loss to Creighton and a 2-1 showing at the Players Era 16.</p><p>Previously ranked No. 22, the Zags (5-2) narrowly dropped out of the poll and now sit right behind the Creighton team that handed them a 97-89 overtime loss Friday at T-Mobile Arena in Las Vegas.</p><p>Creighton is first among teams receiving votes, collecting 111 points and appearing on 28 ballots this week. Despite appearing on five more ballots than Creighton, Gonzaga collected 109 points and came second in the receiving votes category.</p><p>After appearing in every poll from Oct. 31, 2016, to Jan. 25, 2024 – a run that spanned seven full seasons – the Zags have now spent at least one week unranked in the three of the last four seasons. Gonzaga didn’t have a ranking by its name for six weeks in 2023-24 and fell out of the poll again in 2024-25, spending an additional eight weeks unranked that season.</p><p>But it’s been more than 15 years since the Zags dropped out this early in the season. Prior to Monday, Gonzaga had appeared in every November poll – and 48 in a row – since the early stages of the 2010-11 campaign. The Zags went from No. 22 to unranked on Nov. 29, 2010, after dropping consecutive games to San Diego State and Kansas State.</p><p>It could be a short stint outside the Top 25 depending  on how the next six days shake out for Mark Few’s team. Gonzaga is expected to handle NAIA opponent Eastern Oregon in Wednesday’s 7 p.m. matchup at McCarthey Athletic Center, but another resume-boosting opportunity awaits on Saturday when the Bulldogs travel to Anaheim to take on No. 14 UCLA at the Honda Center (8:30 p.m., FOX).</p><p>The Bruins took a substantial hit in Monday’s poll, dropping eight spots after an 85-70 loss to Saint Mary’s at the Rady Children’s Invitational in San Diego. UCLA mitigated damage in the rankings by beating Georgetown 75-63 the next day.</p><p>While Gonzaga dropped out of the Top 25, a few of the Bulldogs’ new Pac-12 opponents gained momentum in the poll, potentially inching closer to their first ranking of the season.</p><p>Utah State, projected to finish No. 2 behind Gonzaga in the Pac-12 standings, is now sixth among teams receiving votes, after picking up wins over SMU and No. 18 USC at the Acrisure Series before losing a true road game to New Mexico on Sunday.</p><p>Just behind Utah State in the receiving votes section is Oregon State. The Beavers improved to 9-0 under first-year coach Justin Joyner after going 3-0 last week against Tulsa, San Francisco and Milwaukee.</p><p>The top four teams in the country – Houston, Virginia, Florida and Illinois – stayed put on Monday, but Players Era and other multiteam events shook up other parts of the poll.</p><p>Texas moved up two spots to No. 5 while former Gonzaga assistant Tommy Lloyd and Arizona slid up to No. 6 after winning three games and a championship at the Maui Invitational. Players Era 16 champ Louisville made a massive leap from No. 25 to No. 8 after an impressive week in Vegas, while No. 8 Michigan State, No. 9 Texas Tech and No. 10 Kansas rounded out the top 10.</p><p>LSU, the only other team to hand Gonzaga a loss this season, moved up three spots to No. 17 after improving to 8-0 on the year.</p><p>While Gonzaga fell out of the AP rankings, the Bulldogs continued to be ranked in the USA Today Coaches’ poll, dropping two spots from No. 20 to 22 on Monday.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "96adf9c3f083b547",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Gonzaga women 'stick together' on defense, control fourth quarter to beat EWU in Cheney",
         "link": "http://www.spokesman.com/stories/2026/nov/29/gonzaga-women-start-fourth-quarter-strong-to-beat-/",
         "link_kind": "item",
@@ -3484,20 +3512,6 @@
         "source": "The Spokesman-Review",
         "id": "7c20c783e00a6b8d",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "MBB Faces Baylor in Players Era Semifinals",
-        "link": "https://gozags.com/news/2026/11/25/mens-basketball-mbb-faces-baylor-in-players-era-semifinals",
-        "link_kind": "item",
-        "date": "2026-11-25T23:07:00+00:00",
-        "summary": "<img alt=\"Harwell Almansa\" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/25/NSH08158.jpg\" /><br /><br />LAS VEGAS – Gonzaga faces Baylor in the semifinals of the Players Era 16 inside T-Mobile Arena in Las Vegas at 8:30 p.m. It's the ninth all-time meeting between the programs.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Gonzaga Athletics",
-        "id": "9f6b6d0fabf58bc0",
-        "sport": "mbb",
         "medium": "text"
       },
       {
@@ -3807,23 +3821,80 @@
         "id": "db51ec7d8256647b",
         "sport": "all",
         "medium": "text"
-      },
-      {
-        "title": "Gonzaga women see plenty of bright spots in exhibition rout of Westmont",
-        "link": "http://www.spokesman.com/stories/2026/oct/27/zags-see-plenty-of-bright-spots-in-exhibition-rout/",
-        "link_kind": "item",
-        "date": "2026-10-27T00:00:00+00:00",
-        "summary": "<p>As exhibitions go, it was true to form.</p><p>Dig deeper and it’s clear to see why there’s excitement about two teams that play in McCarthey Athletic Center.</p><p>Nearly a month to the day of its first preseason practice, the Gonzaga women’s basketball team showed it was ready to play Tuesday, cruising past the NCAA Division II Westmont College Warriors 84-43 before 4,490.</p><p>All 12 available Gonzaga players saw time in the first half, and  a freshman  made an emphatic debut.</p><p>Abby Lusk, the Zags’ lone freshman from Pocatello, Idaho, made the first two shots of her career, both 3-pointers, and had 10 points on 4 of 4 shooting in five minutes.</p><p>Impressive considering she had been out a week after spraining an ankle. Coach Lisa Fortier said Lusk was a game-time decision.</p><p>“It’s the little things that, like, Little Me dreamed about,” Lusk said of her debut. “Getting your first college baskets. It’s just a surreal moment. Being able to make two (back-to-back 3-pointers) is kind of fun too. Seeing the love and support from the bench and the girls on the court &#8230; it was everything I envisioned it being.”</p><p>Lusk finished with 12 points and four rebounds in 11 minutes.</p><p>“We wanted to get her under the lights and see how she did,” Fortier said. “And she did very well. &#8230; I think her parents would have come up if they would have known she was going to play. But we had no idea.”</p><p>Junior forward Lauren Whittaker, who was the West Coast Conference Player and Freshman of the Year last season, scored Gonzaga’s first basket. Whittaker ate up the smaller Warriors inside in the opening 20 minutes with 16 points on 6-of-8 shooting to go with four rebounds, two assists and two steals. She finished with a game-high 24 points, six rebounds and three assists in 21 minutes.</p><p>Four of five starters from a year ago started Tuesday and Mead High graduate and junior guard Teryn Gardner stepped into the lineup, replacing fifth-year guard Ines Bettencourt.</p><p>The lone Zag not to play was sophomore forward Jaiden Haile, who was the WCC’s Sixth Woman of the Year last season. She was wearing a boot from an overuse injury. She started shooting in light practice last week.</p><p>Every Gonzaga player logged at least 10 minutes.</p><p>Another bright spot was the play of senior guard Zeryhia Aokuso. She scored from all areas, finishing with 14 points in 18 minutes.</p><p>Gonzaga asserted authority early in the third quarter, using a 7-0 spurt to set the tone. It was the most pleasing stretch for Fortier.</p><p>“The thing I liked the most was how we came out in the third,” Fortier said. “Hopefully our team is going to be a team that gets leads and then play from the front versus always coming from behind. We talked at halftime about what our energy was going to look like in the third. I thought it was really good energy, probably our best quarter.”</p><p>It was the second game in two days for Westmont, from Santa Barbara, California. The Warriors fell 71-46 at Washington State on Sunday.</p><p>Gonzaga opens the season with three straight home games, beginning Monday when North Dakota State visits. The Bison are picked to win the Summit League championship.</p><p>NDSU is similar to Gonzaga. The Bison return four of five starters including a Player of the Year and Defensive Player of the Year.</p><p>Gonzaga opened the season at NDSU last year, winning 81-66.</p><p>“North Dakota State is really good,” Fortier said. “So it’s a tough opener. Hopefully we’ll get the best work we can in the next few days.”</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "6feb2b4de37553f6",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Oregon State": [
+      {
+        "title": "University presidents address concerns with proposed UO engineering program",
+        "link": "https://dailybaro.orangemedianetwork.com/34026/daily-barometer-news/university-presidents-address-concerns-with-proposed-uo-engineering-program/",
+        "link_kind": "item",
+        "date": "2026-12-11T01:25:39+00:00",
+        "summary": "Multiple public university presidents opposed the proposed addition of another engineering program to the Oregon higher education system at a meeting on Tuesday. The Higher Education Coordinating Commission invited presidents from Oregon State University, Oregon Institute of Technology, Portland State University and University of Oregon to give their remarks on UO’s proposal for a College...",
+        "author": "Jenna Benson, Editor-in-Chief",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "13c11eecab07eefb",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Justin Joyner: Oregon State 'left meat on the bone' in some early games",
+        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-basketball-reaches-10-0-with-ninth-best-scoring-offense-in-the-nation.html",
+        "link_kind": "item",
+        "date": "2026-12-11T01:09:13+00:00",
+        "summary": "Justin Joyner's Beavers rank ninth nationally in scoring and sixth in three-point shooting, but tougher tests arrive this week.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "24be3e92dd59aa02",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Eight-Minute Mingle To Be Discontinued",
+        "link": "https://osubeavers.com/news/2026/12/10/womens-basketball-eight-minute-mingle-discontinued",
+        "link_kind": "item",
+        "date": "2026-12-10T22:35:00+00:00",
+        "summary": "<img alt=\"Photo of the ball going through the net at an Oregon State WBB game. \" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/detail-1.jpg\" /><br /><br />The eight-minute mingle after OSU women's basketball games will be discontinued, including after Sunday's game against Oregon. Oregon State women's basketball will explore alternate opportunities for student-athletes and fans to connect, but no format has been determined at this time.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "5655e6c395682403",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Putting The 2026 Pac-12 Football Season in Perspective For Oregon State, and the Rest of the League",
+        "link": "https://traffic.megaphone.fm/TDSPT1057863187.mp3",
+        "link_kind": "enclosure",
+        "date": "2026-12-10T18:50:00+00:00",
+        "summary": "The 2026-2027 regular season has ended in college football, and it's clear that the Pac-12 Conference has made significant strides in the last several months. \n\nWhile the Oregon State Beavers failed to reach the league title game, it's clear that a path to the College Football Playoff exists for the league after Boise State claimed the spot reserved for the highest-ranked G6 champion. While this spot will remain in the newly expanded playoff format, conference championship games themselves are becoming a thing of the past. \n\nIn Corvallis, JaMarcus Shephard has profoundly changed the culture of the Oregon State program for the better. Ahead of Oregon State's appearance in the Poinsettia Bowl later this month, it's a great time to reflect on the steps Shephard has taken to make the program competitive again amongst their new conference mates. You'll also hear audio from Shephard's media availability following the announcement of the Poinsettia Bowl matchup with Stanford.\n\nThank you for making State of the Beavs a regular part of your week this football season. Go Beavs.\n\nMusic by audionautix.com. All music produced by Jason Shaw on AudionautiX is released under Creative Commons Attribution 4.0 International License.",
+        "author": "",
+        "duration": 3547,
+        "channel_url": "https://cms.megaphone.fm/channel/TDSPT5511450634",
+        "source": "State of the Beavs",
+        "id": "e3c10331e6e84a87",
+        "extent": "59 min",
+        "sport": "football",
+        "medium": "audio"
+      },
+      {
+        "title": "Jesse Legree Named CBS Sports National Freshman Of The Year",
+        "link": "https://osubeavers.com/news/2026/12/10/football-jesse-legree-named-cbs-sports-national-freshman-of-the-year",
+        "link_kind": "item",
+        "date": "2026-12-10T18:08:00+00:00",
+        "summary": "<img alt=\"Jesse Legree\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/18/09122026_FB_Texas_Tech_LegreeJesse_6105.jpg\" /><br /><br />CORVALLIS, Ore. – Oregon State wide receiver Jesse Legree has been named the CBS Sports National Freshman of the Year, the outlet announced Thursday.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "364aae3886b2c9e8",
+        "sport": "football",
+        "medium": "text"
+      },
       {
         "title": "Beaver Football Meets The Media: December 9, 2026",
         "link": "https://osubeavers.com/news/2026/12/9/beaver-football-meets-the-media-december-9-2026",
@@ -4277,34 +4348,6 @@
         "medium": "text"
       },
       {
-        "title": "Oregon State optimistic Daniel Freitag will play vs. Southern Miss",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-optimistic-leading-scorer-daniel-freitag-will-play-vs-southern-miss.html",
-        "link_kind": "item",
-        "date": "2026-12-03T23:57:24+00:00",
-        "summary": "Freitag practiced Thursday and is “doing well,” according to OSU coach Justin Joyner.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "3d7cb12cfaf294f1",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Beavers guard Schimel on track for January return after foot injury",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-womens-basketball-hopeful-starting-guard-returns-in-january.html",
-        "link_kind": "item",
-        "date": "2026-12-03T23:27:06+00:00",
-        "summary": "Schimel injured her left foot during practice before the season and has been wearing a walking boot and using a scooter.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "4043103e635acfd6",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Beavers Set to Host Southern Miss",
         "link": "https://osubeavers.com/news/2026/12/3/mens-basketball-beavers-set-to-host-southern-miss",
         "link_kind": "item",
@@ -4559,48 +4602,6 @@
         "medium": "text"
       },
       {
-        "title": "Oregon State Football: Offense, Defense Meets The Media (Nov. 24, 2026)",
-        "link": "https://osubeavers.com/news/2026/11/24/oregon-state-football-offense-defense-meets-the-media-nov-24-2026",
-        "link_kind": "item",
-        "date": "2026-11-24T20:24:00+00:00",
-        "summary": "<img alt=\"Nov 24 2026 FB Cover\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/261124_COVER.png\" /><br /><br />CORVALLIS, Ore. - Oregon State heads back to Fresno for a Saturday night matchup when the Beavers take on the Bulldogs in the 2026 regular-season finale. Kick is at 7 p.m. and the game will air live on The CW,",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "e70040da86f66d09",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Oregon State Takes on #12 Vanderbilt Wednesday",
-        "link": "https://osubeavers.com/news/2026/11/24/womens-basketball-oregon-state-takes-on-12-vanderbilt-wednesday",
-        "link_kind": "item",
-        "date": "2026-11-24T16:49:00+00:00",
-        "summary": "<img alt=\"Team Celly - MTSU Comeback \" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/AJ9A4771.JPG\" /><br /><br />Oregon State women's basketball will look to bounce back from Monday's defeat with an opportunity to score a ranked win against no. 12 Vanderbilt on Wednesday evening.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "13c29fe08952a126",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "No amount of AC can cool Gill Coliseum",
-        "link": "https://dailybaro.orangemedianetwork.com/33976/daily-barometer-sports/daily-barometer-sports-womens-volleyball/no-amount-of-ac-can-cool-gill-coliseum/",
-        "link_kind": "item",
-        "date": "2026-11-24T01:44:19+00:00",
-        "summary": "For the first time in Pac-12 history, the Women’s Volleyball Player of the Year is a Beaver, one of two major awards that Oregon State won via the Pac-12. AC Froehlich, the fourth-year transfer from Louisiana State University flourished in her first year in the orange and black. Froehlich played in all 27 games, and...",
-        "author": "Aiden Kiichle, Sports Writer",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Barometer",
-        "id": "4f7eb2b1121f3a98",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Oregon State Looks To Clinch a Bowl Spot With Two Games Left",
         "link": "https://traffic.megaphone.fm/TDSPT3287788972.mp3",
         "link_kind": "enclosure",
@@ -4662,6 +4663,34 @@
       }
     ],
     "San Diego State": [
+      {
+        "title": "Men's Hoops Host Montana State Friday Evening",
+        "link": "https://goaztecs.com/news/2026/12/10/mens-hoops-host-montana-state-friday-evening",
+        "link_kind": "item",
+        "date": "2026-12-10T21:39:16+00:00",
+        "summary": "The Aztecs and Bobcats meet for the first time as SDSU looks to remain undefeated at home this year. The game is scheduled to tip at 7 p.m. PT and will be broadcast on the Pac-12 YouTube channel.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "fdc5a8d907ca23de",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Hot Shooting Leads Aztecs Past Saint Mary's 87-59",
+        "link": "https://goaztecs.com/news/2026/12/09/hot-shooting-leads-aztecs-past-saint-marys-87-59",
+        "link_kind": "item",
+        "date": "2026-12-10T00:47:55+00:00",
+        "summary": "SDSU’s season-high 87 points came on 60% shooting from the field, their highest since Nov. 14, 2014, Stacie Terry-Hutson’s first game as the Aztec head coach. The Aztecs also had assists on 28 of their 33 field goals.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "0452afdbde583e26",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Men's Basketball Press Conference",
         "link": "https://goaztecs.com/news/2026/12/09/mens-basketball-press-conference-120926",
@@ -6411,37 +6440,23 @@
         "extent": "59 min",
         "sport": "all",
         "medium": "audio"
-      },
-      {
-        "title": "Monday, Oct. 26 Press Conference",
-        "link": "https://goaztecs.com/news/2026/10/26/monday-oct-26-press-conference",
-        "link_kind": "item",
-        "date": "2026-10-27T00:20:21+00:00",
-        "summary": "Head football coach Sean Lewis, along with Stone Saunders and Josh Hunter, took a look back at the Aztec's matchup against Colorado State and look ahead to their game against Washington State.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "1ff03655a3f5141d",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Halloween Festivities Announced for SDSU’s Football Game vs. Washington State",
-        "link": "https://goaztecs.com/news/2026/10/26/halloween-festivities-announced-for-sdsus-football-game-vs-washington-state",
-        "link_kind": "item",
-        "date": "2026-10-26T18:33:05+00:00",
-        "summary": "Fans are encouraged to wear costumes and attend pre-game parade",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "38759f62b624c346",
-        "sport": "football",
-        "medium": "text"
       }
     ],
     "Texas State": [
+      {
+        "title": "Jackson Named Earl Campbell Tyler Rose Award Semifinalist",
+        "link": "https://txst.com/news/2026/12/10/football-jackson-named-earl-campbell-tyler-rose-award-semifinalist.aspx",
+        "link_kind": "item",
+        "date": "2026-12-10T17:00:00+00:00",
+        "summary": "<img alt=\"Brad Jackson vs Oregon State\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/8/MRR-01932.jpg\" /><br /><br />TYLER, Texas – Texas State quarterback Brad Jackson has been named a semifinalist for the Earl Campbell Tyler Rose Award, as announced by the Tyler Area Chamber of Commerce and SPORTyler. Jackson earns the recognition for the second consecutive season after another standout campaign leading the Bobcat offense.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "3305a504ef05cb29",
+        "sport": "football",
+        "medium": "text"
+      },
       {
         "title": "Bobcats Battle Past Vaqueros, Coach Johnson Ties Kaspar for Third on the All-Time Wins List",
         "link": "https://txst.com/news/2026/12/8/mens-basketball-bobcats-battle-past-vaqueros-coach-johnson-ties-kaspar-for-third-on-the-all-time-wins-list.aspx",
@@ -6987,23 +7002,23 @@
         "id": "b518712317f984e4",
         "sport": "wbb",
         "medium": "text"
-      },
-      {
-        "title": "Texas State Athletics Names Fieldhouse and Softball Stadium in Recognition of Transformational Hays Electrical Services Commitment",
-        "link": "https://txst.com/news/2026/11/23/texas-state-athletics-names-fieldhouse-and-softball-stadium-in-recognition-of-transformational-hays-electrical-services-commitment.aspx",
-        "link_kind": "item",
-        "date": "2026-11-23T20:55:00+00:00",
-        "summary": "<img alt=\"Hays Family Fieldhouse Rendering\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/Hays_Family_Fieldhouse_Render.png\" /><br /><br />SAN MARCOS, Texas — Texas State Athletics and Hays Electrical Services announced the next chapter of Hays' support for Bobcat Athletics with the naming of two Texas State Athletics facilities: the Hays Family Fieldhouse, a new indoor facility to be constructed adjacent to UFCU Stadium, and Hays Electrical Softball Stadium, formerly Bobcat Softball Stadium.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "fceb98e4c1cf8af4",
-        "sport": "football",
-        "medium": "text"
       }
     ],
     "Utah State": [
+      {
+        "title": "Women’s Basketball Set for Home Showdown Versus Weber State",
+        "link": "https://utahstateaggies.com/news/2026/12/10/womens-basketball-womens-basketball-set-for-home-showdown-versus-weber-state.aspx",
+        "link_kind": "item",
+        "date": "2026-12-10T23:27:00+00:00",
+        "summary": "<img alt=\"Aaliyah Gayles dribbles the ball up the court during a recent Utah State women's basketball home game\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/PAN08612.jpg\" /><br /><br />TIP-OFF",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Utah State Athletics",
+        "id": "74ebb674610b9fb2",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Falslev, Aggies make statement with double-digit win over BYU",
         "link": "https://usustatesman.com/falslev-aggies-make-statement-with-double-digit-win-over-byu/",
@@ -7454,20 +7469,6 @@
         "medium": "text"
       },
       {
-        "title": "Women’s Basketball To Play in ZotGiving Classic This Weekend",
-        "link": "https://utahstateaggies.com/news/2026/11/24/womens-basketball-womens-basketball-to-play-in-zotgiving-classic-this-weekend.aspx",
-        "link_kind": "item",
-        "date": "2026-11-24T22:34:00+00:00",
-        "summary": "<img alt=\"Utah State women's basketball guard Lisa Thompson rises up for a layup during the team's win over Bethune-Cookman\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/PAN08296.jpg\" /><br /><br />TIP-OFF",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Utah State Athletics",
-        "id": "c55129545bf3df31",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Utah State Football’s Nick Howell Nominated for Broyles Award",
         "link": "https://utahstateaggies.com/news/2026/11/24/utah-state-footballs-nick-howell-nominated-for-broyles-award.aspx",
         "link_kind": "item",
@@ -7626,6 +7627,20 @@
       }
     ],
     "Washington State": [
+      {
+        "title": "From WSU to Wake Forest to Michigan, Jake Dickert’s climb comes at a cost",
+        "link": "https://www.seattletimes.com/sports/wsu-cougar-football/from-wsu-to-wake-forest-to-michigan-jake-dickerts-climb-comes-at-a-cost/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
+        "link_kind": "item",
+        "date": "2026-12-10T22:56:34+00:00",
+        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/12/12102026_tzr_tzr_134725.jpg?d=1200x630\"><br/>From Washington State to Wake Forest, and now Michigan, coach Jake Dickert keeps climbing. But the cost isn’t just time. It’s reputation.",
+        "author": "Mike Vorel",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Seattle Times",
+        "id": "fee41e45e8f7b06a",
+        "sport": "football",
+        "medium": "text"
+      },
       {
         "title": "Cougar Basketball Replay (WSU vs. Weber State) 12-9-26",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b65b91cf-79e9-40dc-87bf-f85f709b0818.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
@@ -11360,20 +11375,6 @@
         "channel_url": "",
         "source": "The Seattle Times",
         "id": "60b87e991f6a63a3",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Washington State Cougars’ Kirby Moore to ‘explore’ offensive-line changes",
-        "link": "https://www.seattletimes.com/sports/wsu-cougar-football/washington-state-cougars-kirby-moore-to-explore-offensive-line-changes/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
-        "link_kind": "item",
-        "date": "2026-10-26T23:39:15+00:00",
-        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/10/10262026_tzr_tzr_163250.jpg?d=1200x630\"><br/>Coach Kirby Moore said WSU is “going to explore” shuffling its offensive line after it allowed 16 pressures and two sacks on QB Owen Eshelman vs. Boise State.",
-        "author": "Greg Woods",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Seattle Times",
-        "id": "9aa5c8bf5abfa061",
         "sport": "football",
         "medium": "text"
       }
