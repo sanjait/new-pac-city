@@ -1,11 +1,11 @@
 {
-  "started_at": "2026-12-12T02:03:03.068295+00:00",
-  "finished_at": "2026-12-12T02:03:13.373206+00:00",
+  "started_at": "2026-12-12T14:03:08.219559+00:00",
+  "finished_at": "2026-12-12T14:03:18.642541+00:00",
   "outcome": "published",
   "detail": null,
-  "feeds_ok": 59,
+  "feeds_ok": 60,
   "feeds_total": 60,
-  "items": 796,
-  "content": "c40d47d5df42f427",
-  "previous_content": "87c5180a41314fd2"
+  "items": 807,
+  "content": "ae9fe37a98b39eb0",
+  "previous_content": "c40d47d5df42f427"
 }
