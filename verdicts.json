@@ -38796,6 +38796,226 @@
       ],
       "extent": "9 min read",
       "run": "run_2026-12-11-1441"
+    },
+    "378d3707460f6c4f": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The story previews Saturday's Gonzaga-Creighton rematch and reviews what went wrong for Gonzaga in the first meeting.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-12-0242"
+    },
+    "3c4c6d6767c26f52": {
+      "subjects": {
+        "san-diego-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews San Diego State football's Hawai'i Bowl matchup against UNLV, breaking down keys to a win.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Viviana Ruiz"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-12-0242"
+    },
+    "4005eb11759074e7": {
+      "subjects": {},
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The piece is a national history of Heisman mis-votes since 2000; Oregon State's Jesse Legree appears only in one passing aside about this year's snub.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-12-0242"
+    },
+    "41a32f71d28b5c76": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The commentary is built around former WSU head coach Jake Dickert's tenure, record and departure at Washington State, set against his later career.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Vorel"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-12-0242"
+    },
+    "6a9b01963e039ac6": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The story reports that WSU football safety Jaylen Thomas plans to enter the transfer portal.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-12-0242"
+    },
+    "877dee90c9fd74e2": {
+      "subjects": {
+        "washington-state": "about",
+        "oregon-state": "about",
+        "boise-state": "involves",
+        "conference": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The mailbag's lead answer is devoted to whether WSU and Oregon State should have joined the Mountain West instead, and a later answer directly judges the Pac-12's inaugural season.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jon Wilner"
+      ],
+      "extent": "10 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-12-0242"
+    },
+    "8a86362fef699a50": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece is a running tracker of Washington State football players entering or joining via the transfer portal.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-12-0242"
+    },
+    "8e0f3643f4386490": {
+      "subjects": {
+        "utah-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The story reports on Utah State football's national signing day class and coach Bronco Mendenhall's comments on it.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Rory McNeill"
+      ],
+      "extent": "18 min read",
+      "run": "run_2026-12-12-0242"
+    },
+    "8ec1329f308fde29": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The story reports that WSU football quarterback Owen Eshelman signed to return for the 2027 season after his ACL tear.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-12-0242"
+    },
+    "bf6a0dd5b6e86029": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Title and summary identify this as a how-to-watch guide for tonight's Oregon State vs. SMU College Cup soccer semifinal.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "Neither title nor summary says whether this is the men's or women's soccer team, so I used the department key rather than guessing.",
+      "unrecognized": [],
+      "byline": [
+        "John Holland"
+      ],
+      "run": "run_2026-12-12-0242"
+    },
+    "d9b3f93fff749f50": {
+      "subjects": {
+        "san-diego-state/football": "involves",
+        "utah-state/mens-basketball": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "This weekly roundup gives dedicated lines to San Diego State football's transfer-portal exodus and Utah State basketball's win over BYU.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The page's own full-text fetch returned mostly site navigation and ad boilerplate rather than article prose; the real content came only from the feed summary's brief lines, so each program's depth is judged from a single sentence.",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-12-0242"
+    },
+    "dea4feee690fff80": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Title and summary identify Sunday's Oregon-Oregon State women's basketball rivalry game, with scoring stats confirming the sport.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-12-0242"
+    },
+    "e7595bbd42f93488": {
+      "subjects": {
+        "gonzaga": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The whole piece discusses how the Gonzaga team and roster look two months into the season.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The text never names a sport explicitly, so I used the department key rather than guessing men's or women's basketball from the source's usual beat.",
+      "unrecognized": [],
+      "byline": [
+        "Tuck Clarry"
+      ],
+      "extent": "1 min read",
+      "lock": "free",
+      "run": "run_2026-12-12-0242"
+    },
+    "eb6c7ac7374bd90d": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The story previews Saturday's Gonzaga-Creighton rematch, focused on how Gonzaga's guards must handle Creighton's backcourt duo.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-12-0242"
     }
   },
   "runs": {
@@ -45308,6 +45528,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 23.57315090019256,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-12-0242": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-12T02:39:17.296948+00:00",
+      "items": 14,
+      "verdict_counts": {
+        "publish": 13,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Press Break": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 32.02600700035691,
       "tokens": null,
       "tokens_source": null
     }
