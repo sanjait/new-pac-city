@@ -39016,6 +39016,210 @@
       "extent": "3 min read",
       "lock": "paywall",
       "run": "run_2026-12-12-0242"
+    },
+    "086c7264cc27e915": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Oregon State's Jesse Legree named a Walter Camp All-American, a football honor.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-12-1441"
+    },
+    "1f9245f354ef123d": {
+      "subjects": {
+        "oregon-state/mens-soccer": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Summary reports Oregon State men's soccer's penalty-shootout win over SMU to reach its first NCAA final.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Scott Sepich"
+      ],
+      "run": "run_2026-12-12-1441"
+    },
+    "2e495694b1bb05d3": {
+      "subjects": {
+        "utah-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "involves"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Utah State's win over BYU is the subject, with Gonzaga's rival resume compared at length throughout as the conference's other top team.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-12-1441"
+    },
+    "300293621dc76dd5": {
+      "subjects": {
+        "utah-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "about",
+        "oregon-state/mens-basketball": "about",
+        "texas-state/mens-basketball": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Wyoming",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Grand Canyon",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Five of the nine covered schools each get a full bracketology writeup of their NCAA tournament resume.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-12-1441"
+    },
+    "374be997fc452dc8": {
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The title and body both frame this as the Mountain West's own top-10 list, a separate conference from the Pac-12 schools this site covers, and no covered program is named in the text given.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [
+        {
+          "phrase": "Mountain West",
+          "kind": "not-ours"
+        }
+      ],
+      "subjects": {},
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-12-1441"
+    },
+    "3fe04456b57acfae": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline reports an Oregon State program scoring record set against Lamar; the summary adds nothing, so the specific men's/women's program is left unnamed.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-12-1441"
+    },
+    "5f31d58f1a848903": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "A position-by-position letter-grade assessment of Fresno State football's just-finished season, including its bowl assignment.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jacob Velasco"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-12-1441"
+    },
+    "63cdfbc113383b8c": {
+      "subjects": {
+        "oregon-state/mens-soccer": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of Oregon State men's soccer's penalty-shootout win over SMU, advancing to the College Cup final.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Cuauhtemoc Newburg"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-12-1441"
+    },
+    "85fe64d83fb096f1": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about",
+        "oregon-state/mens-soccer": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Oregon State men's basketball's record-setting win and gives real weight to the men's soccer team reaching the title game the same night.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ryland Bickley"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-12-1441"
+    },
+    "a9515a18edbebe4b": {
+      "subjects": {
+        "fresno-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The tailgating and pregame tractor tradition is tied specifically to Fresno State football games, with the athletics marketing staff quoted on it.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The piece centers on fan tailgating culture rather than the team's play, though it is tied specifically to football games and the athletics department itself.",
+      "unrecognized": [],
+      "byline": [
+        "Juan Muratalla"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-12-1441"
+    },
+    "db992d81aca42fbc": {
+      "subjects": {
+        "conference": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The piece is explicitly a staff-voted top-10 list of players across the Pac-12 conference's season.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The body given is only the boilerplate intro and outro, not the actual list of named players or schools, so the call rests on the title and conference framing alone.",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-12-1441"
+    },
+    "ee29c845ab71278c": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Summary reports Fresno State women's basketball's win over Southern Mississippi with the score and the team's new record.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-12-1441"
     }
   },
   "runs": {
@@ -45555,6 +45759,67 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 32.02600700035691,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-12-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-12T14:39:11.711041+00:00",
+      "items": 12,
+      "verdict_counts": {
+        "publish": 11,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 3
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "300293621dc76dd5",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        },
+        {
+          "id": "300293621dc76dd5",
+          "source": "Mountain West Connection",
+          "phrase": "Wyoming",
+          "kind": "not-ours"
+        },
+        {
+          "id": "300293621dc76dd5",
+          "source": "Mountain West Connection",
+          "phrase": "Grand Canyon",
+          "kind": "not-ours"
+        },
+        {
+          "id": "300293621dc76dd5",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "id": "374be997fc452dc8",
+          "source": "Mountain West Connection",
+          "phrase": "Mountain West",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 24.300647899974138,
       "tokens": null,
       "tokens_source": null
     }
