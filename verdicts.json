@@ -39323,6 +39323,154 @@
       "extent": "1 min read",
       "lock": "paywall",
       "run": "run_2026-12-13-0239"
+    },
+    "1505046f65a3af8e": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews Fresno State men's basketball hosting San Francisco.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-13-1440"
+    },
+    "2e56732e8bb339a1": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece breaks down Gonzaga's loss to Creighton through each team's standout performers.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Colton Clark"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-13-1440"
+    },
+    "4b245f02e7abeb20": {
+      "subjects": {
+        "utah-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps Utah State men's basketball's blowout win over Winthrop led by Mason Falslev.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Rory McNeill"
+      ],
+      "extent": "23 min read",
+      "run": "run_2026-12-13-1440"
+    },
+    "658f7c37bc063ae4": {
+      "subjects": {
+        "san-diego-state/football": "about",
+        "san-diego-state/mens-basketball": "involves",
+        "oregon-state/mens-basketball": "involves",
+        "texas-state/mens-basketball": "involves",
+        "utah-state/mens-basketball": "involves",
+        "fresno-state/mens-basketball": "involves",
+        "boise-state/mens-basketball": "involves",
+        "gonzaga/mens-basketball": "involves",
+        "colorado-state/mens-basketball": "involves",
+        "washington-state/mens-basketball": "involves",
+        "conference": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "SDSU's Hawaii Bowl prep and transfer-portal departures lead the piece, and a basketball briefing gives record-and-next-game treatment to nearly every conference team.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The basketball briefing gives each school only one sentence of record-and-schedule; whether that rises to involves or is mere table-style mention is a close call.",
+      "unrecognized": [],
+      "byline": [
+        "Jeffrey Carter"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-13-1440"
+    },
+    "6915533992826c9d": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece reports a fan poll on whether Boise State deserved its College Football Playoff bid.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-13-1440"
+    },
+    "6a241710bdd84fe1": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews Fresno State women's basketball hosting Grambling State to extend its winning streak.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-13-1440"
+    },
+    "b12327967b2bb939": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps Fresno State women's basketball's comeback win over Southern Miss.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-13-1440"
+    },
+    "b71933f60b93f5f9": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece gives three takeaways from Gonzaga's loss to Creighton.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-13-1440"
+    },
+    "f3a91765ddb0e2de": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece is a full game account of Gonzaga's loss to Creighton, including coach and player quotes.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-13-1440"
     }
   },
   "runs": {
@@ -45943,6 +46091,26 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 15.972341499757022,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-13-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-13T14:39:18.771807+00:00",
+      "items": 9,
+      "verdict_counts": {
+        "publish": 9
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {},
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 19.030915400013328,
       "tokens": null,
       "tokens_source": null
     }
