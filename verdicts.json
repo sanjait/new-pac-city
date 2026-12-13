@@ -39220,6 +39220,109 @@
         "Angelique Martinez"
       ],
       "run": "run_2026-12-12-1441"
+    },
+    "054f7124e2ed308d": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full text recaps Fresno State's 64-52 home loss to San Francisco in detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Sam Quintero"
+      ],
+      "extent": "10 min read",
+      "run": "run_2026-12-13-0239"
+    },
+    "4bbd76168c6eda11": {
+      "subjects": {
+        "utah-state/womens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Utah State's women's basketball head coach being placed on leave amid a 3-9 start.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Rory McNeill"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-13-0239"
+    },
+    "7173d401377b3fd4": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps WSU men's basketball's 76-75 loss at Weber State with stats and a coach quote.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ibrahim Daniel"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-13-0239"
+    },
+    "a11aa1ab842444e8": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps WSU women's basketball's 73-57 loss to Arizona State with box-score detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-13-0239"
+    },
+    "e5d20db3dcaf28ab": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps WSU men's basketball's 72-66 win over UNLV in detail with player quotes.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-13-0239"
+    },
+    "ed0903fc3c5a1db7": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports WSU lineman Ashton Tripp re-signing to return for the 2027 season, with stats and quotes.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-13-0239"
+    },
+    "f33a8a0d665a49f9": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Previews Gonzaga's road rematch with Creighton, with quotes and matchup details.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-13-0239"
     }
   },
   "runs": {
@@ -45820,6 +45923,26 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 24.300647899974138,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-13-0239": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-13T02:39:08.623635+00:00",
+      "items": 7,
+      "verdict_counts": {
+        "publish": 7
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {},
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 15.972341499757022,
       "tokens": null,
       "tokens_source": null
     }
