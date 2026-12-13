@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:03:18.624871+00:00",
+  "generated_at": "2026-12-13T02:03:27.420576+00:00",
   "teams": {
     "conference": [
       {
@@ -533,23 +533,23 @@
         "id": "1efcd9f973b5f036",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "Call The Exorcist for The Northwestern State Demons Nation-Long Losing Streak",
-        "link": "https://pressbreak.substack.com/p/call-the-exorcist-for-the-northwestern",
-        "link_kind": "item",
-        "date": "2026-10-28T19:42:36+00:00",
-        "summary": "A pair of one-score SLC losses send Northwestern State into Halloween on an 18-game skid that&#8217;s more gut-wrenching than the record suggests.",
-        "author": "Kyle Kensing",
-        "duration": null,
-        "channel_url": "",
-        "source": "Press Break",
-        "id": "879adf10456a9b7c",
-        "sport": "all",
-        "medium": "text"
       }
     ],
     "Boise State": [
+      {
+        "title": "Broncos Down Islanders",
+        "link": "https://broncosports.com/news/2026/12/12/mens-basketball-broncos-down-islanders",
+        "link_kind": "item",
+        "date": "2026-12-12T23:07:00+00:00",
+        "summary": "<img alt=\"AG Neto vs. Texas A&M-Corpus Christi\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/20261212_Neto.jpg\" /><br /><br />Collecting its eighth double-digit victory of the season, Boise State defeated Texas A&M-Corpus Christi, 94-62, on Saturday afternoon at ExtraMile Arena.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "263f07df4da94965",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Broncos Defeated by Hornets",
         "link": "https://broncosports.com/news/2026/12/11/womens-basketball-broncos-defeated-by-hornets",
@@ -1101,20 +1101,6 @@
         "medium": "text"
       },
       {
-        "title": "Strong Second Half Propels Boise State Past Drake",
-        "link": "https://broncosports.com/news/2026/11/27/mens-basketball-strong-second-half-propels-boise-state-past-drake",
-        "link_kind": "item",
-        "date": "2026-11-28T02:06:00+00:00",
-        "summary": "<img alt=\"Team Celebration vs. Drake\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/Team.jpg\" /><br /><br />Career highs from Spencer Ahrens and Julian Bowie propelled Boise State past Drake, 88-71, on Friday afternoon at Mountain America Center.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "ba42ffa97faa734f",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Broncos Outlast Hatters",
         "link": "https://broncosports.com/news/2026/11/27/womens-basketball-broncos-outlast-hatters",
         "link_kind": "item",
@@ -1332,6 +1318,20 @@
       }
     ],
     "Colorado State": [
+      {
+        "title": "Rams Roll to Sixth-Straight Win in San Diego",
+        "link": "https://csurams.com/news/2026/12/12/womens-basketball-rams-roll-to-sixth-straight-win-in-san-diego",
+        "link_kind": "item",
+        "date": "2026-12-12T23:28:00+00:00",
+        "summary": "<img alt=\"Colorado State's No. 5 goes up for a layup over two Troy defenders\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/2N8A0329.jpg\" /><br /><br />Five starters reach double figures in victory over Troy",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Colorado State Athletics",
+        "id": "6a3a07847706383d",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Extra Work Makes Win Extra Sweet",
         "link": "https://csurams.com/news/2026/12/11/mens-basketball-extra-work-makes-win-extra-sweet",
@@ -1859,20 +1859,6 @@
         "medium": "audio"
       },
       {
-        "title": "Cold-Shooting Rams Fall to Cowgirls",
-        "link": "https://csurams.com/news/2026/11/13/womens-basketball-cold-shooting-rams-fall-to-cowgirls",
-        "link_kind": "item",
-        "date": "2026-11-14T04:17:00+00:00",
-        "summary": "<img alt=\"McKenna Murphy\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/13/Murphy2.jpg\" /><br /><br />Murphy has career night in loss",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Colorado State Athletics",
-        "id": "d067f89903367b0d",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "CSU Insider | Ryun Williams Interview & Washington State Preview | November 11, 2026",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a6e18c3b-191b-4a71-a71b-c0fdcdd706dc.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
         "link_kind": "enclosure",
@@ -1934,6 +1920,51 @@
       }
     ],
     "Fresno State": [
+      {
+        "title": "Bulldogs fall to San Francisco at home",
+        "link": "https://gobulldogs.com/news/2026/12/12/mens-basketball-bulldogs-fall-to-san-francisco-at-home",
+        "link_kind": "item",
+        "date": "2026-12-13T00:26:00+00:00",
+        "summary": "<img alt=\"Bradey Henige Jump Shot\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/2026-12-12-NC-MBB-vs-USF-24.jpg\" /><br /><br />FRESNO, Calif. – Fresno State pulled within two points on multiple occasions in the second half but was unable to overcome San Francisco, falling 64-52 on Saturday afternoon at the Save Mart Center.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "bfb933da3f7627d2",
+        "sport": "mbb",
+        "medium": "text",
+        "also": [
+          "The Collegian"
+        ]
+      },
+      {
+        "title": "Bulldogs set sights on Grambling State for Sunday afternoon",
+        "link": "https://gobulldogs.com/news/2026/12/12/womens-basketball-bulldogs-set-sights-on-Grambling-state-for-sunday-afternoon",
+        "link_kind": "item",
+        "date": "2026-12-12T23:19:00+00:00",
+        "summary": "<img alt=\"Ivy Brown \" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/2026-11-12-NC-WBB-vs-Southern-Miss-13.jpg\" /><br /><br />GAME 11: Fresno State (9-1, 0-0 Pac-12) vs Grambling State (2-9, 0-0 SWAC)",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "8fe0988b9437a1f2",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Game Recap: San Francisco Dons end Bulldogs’ six game win streak at home",
+        "link": "https://fscollegian.com/2026/12/live-updates-mens-basketball-looks-to-remain-hot-against-san-francisco-dons/",
+        "link_kind": "item",
+        "date": "2026-12-12T21:21:26+00:00",
+        "summary": "The Fresno State men’s basketball team (8-3) looks to remain undefeated at home as it hosts the University of San Francisco Dons on Saturday, Dec. 12, at the Save Mart Center. Tipoff is scheduled for 1:30 p.m. The Bulldogs enter the matchup riding a two-game winning streak after securing back-to-back double-digit victories over Southern and...",
+        "author": "Sam Quintero, Sports Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "054f7124e2ed308d",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Fresno State women's hoops beats Southern Mississippi",
         "link": "https://www.yourcentralvalley.com/bulldog-sports/fresno-state-womens-hoops-beats-southern-mississippi/",
@@ -2151,20 +2182,6 @@
         "medium": "text"
       },
       {
-        "title": "Live Updates: Fresno State football’s transfer portal activity continues",
-        "link": "https://fscollegian.com/2026/12/live-updates-fresno-state-footballs-transfer-portal-activity-continues/",
-        "link_kind": "item",
-        "date": "2026-12-08T22:57:05+00:00",
-        "summary": "The NCAA transfer portal is a database that allows college athletes to leave their current programs in search of an opportunity to join another school&#8217;s program. Once athletes notify their current programs of their intention to enter the transfer portal, coaches at other NCAA schools can contact them. In the ever-changing landscape of college sports,...",
-        "author": "Sam Quintero, Sports Reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "5f89ffe6e917dc24",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "2026 Bulldogs in the NFL: Week 13",
         "link": "https://gobulldogs.com/news/2026/12/8/football-2026-bulldogs-in-the-nfl-week-13",
         "link_kind": "item",
@@ -2176,20 +2193,6 @@
         "source": "Fresno State Athletics",
         "id": "7e6c48c0f0d15481",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Freeman, Hampsten headline 12 Bulldogs earning All-Pac-12 honors",
-        "link": "https://fscollegian.com/2026/12/freeman-hampsten-headline-12-bulldogs-earning-all-pac-12-honors/",
-        "link_kind": "item",
-        "date": "2026-12-08T21:59:23+00:00",
-        "summary": "Twelve Fresno State football players earned All-Pac-12 recognition as the conference announced its postseason awards on Tuesday, Dec. 8.  Senior wide receiver Josiah Freeman and defensive end Dylan Hampsten headlined the Bulldogs&#8217; selection, earning first-team honors on their respective side of the ball. The conference media made the final selections  following nominations from the league&#8217;s...",
-        "author": "Paloma Schuller, Enterprise Sports Editor",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "09fddf8b8b26aece",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -2505,20 +2508,6 @@
         "medium": "text"
       },
       {
-        "title": "Bulldogs hold off Jackrabbits to sweep New Orleans trip",
-        "link": "https://gobulldogs.com/news/2026/11/29/mens-basketball-bulldogs-hold-off-jackrabbits-to-sweep-new-orleans-trip",
-        "link_kind": "item",
-        "date": "2026-11-30T02:56:00+00:00",
-        "summary": "<img alt=\"Roger Fabrega Urpina\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/IMG_1548.JPG\" /><br /><br />NEW ORLEANS – Fresno State capped off an undefeated weekend in New Orleans with a thrilling 81-79 victory over South Dakota State on Sunday evening, extending its winning streak to three games.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "51eeb18daa6edab5",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Bulldogs fall to Oregon State in regular-season finale",
         "link": "https://gobulldogs.com/news/2026/11/28/football-bulldogs-fall-to-oregon-state-in-regular-season-finale",
         "link_kind": "item",
@@ -2557,20 +2546,6 @@
         "channel_url": "",
         "source": "Fresno State Athletics",
         "id": "92e1489c847d6b9f",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Fresno State tops FGCU in matinee matchup",
-        "link": "https://gobulldogs.com/news/2026/11/24/womens-basketball-fresno-state-tops-fgcu-in-matinee-matchup",
-        "link_kind": "item",
-        "date": "2026-11-24T21:52:00+00:00",
-        "summary": "<img alt=\"Ava Marr - FGCU\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/24/26-11-24-JC-WBB-vs-FGCU-2.JPG\" /><br /><br />FORT MYERS, Fla. – Fresno State women's basketball built an early double-digit lead and held off a second-half push from Florida Gulf Coast to earn a 77-67 victory Tuesday afternoon  at Alico Arena. The Bulldogs improved to 4-1 and won their third-straight after forcing 24 turnovers and winning the rebounding battle, 44-24.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "9fc050eaab97612c",
         "sport": "wbb",
         "medium": "text"
       },
@@ -2816,6 +2791,20 @@
         "channel_url": "",
         "source": "House of Krause",
         "id": "e7595bbd42f93488",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Gonzaga travels for rematch with Creighton | Live updates",
+        "link": "http://www.spokesman.com/stories/2026/dec/12/gonzaga-travels-for-rematch-with-creighton-live-up/",
+        "link_kind": "item",
+        "date": "2026-12-12T00:00:00+00:00",
+        "summary": "<h3>Pregame</h3><p>Gonzaga already had this game circled, with it being the only true nonconference road game this season. But after an overtime loss in the bracket final of the Players Era 16 in November, <a href=\"https://www.spokesman.com/stories/2026/dec/11/gonzagas-rematch-with-creighton-has-been-circled-s/\" target=\"_blank\">the Zags are ready for another crack at Creighton.</a></p><p>After a string of late tipoffs during the Vegas tournament, there should be significantly more fanfare and interest when the Bulldogs (7-3) and Bluejays (7-3) take the court for <a href=\"https://www.spokesman.com/stories/2026/dec/10/guard-play-3-point-shooting-key-in-gonzaga-creight/\" target=\"_blank\">Saturday’s rematch</a>, which could bring 17,000-18,000 fans to the CHI Health Center for a blue and white “stripe out” in downtown Omaha.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/10/braden-huff-flips-a-switch-gonzagas-ft-shooting-ta/\" target=\"_blank\">Braden Huff will try and bounce back</a> from a 6-of-18 performance against Creighton in Las Vegas.</p><p>“Personally, I was really disappointed with how I played,” Huff said. “I didn’t feel like that was me at all. I wasn’t happy with that.&#8221;</p><p>On the other end, the Zags will contend with <a href=\"https://www.spokesman.com/stories/2026/dec/11/neutralizing-guards-wes-enis-bj-davis-at-the-top-o/\" target=\"_blank\">potent guard duo Wes Enis and BJ Davis.</a></p><p>The game is scheduled to tipoff at 7 p.m. on Fox 28.</p><h3>Game preview</h3><!--[teaser id=1367962]--><!--[teaser id=1368016]--><!--[teaser id=1367916]--><h3>More on the Zags</h3><!--[teaser id=1367910]--><!--[teaser id=1367875]--><!--[teaser id=1367876]-->",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "f33a8a0d665a49f9",
         "sport": "all",
         "medium": "text"
       },
@@ -3422,20 +3411,6 @@
         "medium": "text"
       },
       {
-        "title": "Recapping Players Era, previewing UCLA | Zags Basketball Insiders Podcast",
-        "link": "http://www.spokesman.com/stories/2026/dec/01/recapping-players-era-previewing-ucla-zags-basketb/",
-        "link_kind": "item",
-        "date": "2026-12-01T00:00:00+00:00",
-        "summary": "<p>Another interesting week for Gonzaga in the books with a 2-1 record at the Players Era 16 in Las Vegas. Another interesting week ahead with Saturday’s showdown against No. 14 UCLA.</p><p>Former Gonzaga center Richard Fox and yours truly discussed wins over Kansas State and Baylor and a tough overtime loss to Creighton before sizing up the UCLA matchup in the latest Zags Insiders Podcast.</p><p>Find the near hour-long podcast at <a href=\"https://www.spokesman.com/podcasts/zags-basketball-insiders\">https://www.spokesman.com/podcasts/zags-basketball-insiders/</a> or <a href=\"https://www.youtube.com/@TheSpokesmanReview\">https://www.youtube.com/@TheSpokesmanReview</a>. Here are a few excerpts, edited for space considerations.</p><h3>Costly closing stretch vs. Creighton</h3><p><strong>Fox:</strong> This is a guards’ game and ultimately Creighton has better guards, and they have more of them than GU. They got 65 points from their backcourt. For GU, (Xaivian) Lee had four points, (Nathan) De Sousa was exceptional with 11, (Isiah) Harwell only four. They had multiple players that can play in a pick-and-roll, create their own shot.</p><p>It feels like Gonzaga doesn’t have a good plan down the stretch offensively. It’s very basic, a lot of 1-on-1. Hey, (Davis) Fogle’s talented, go get yours and if you get doubled make the right read and we have other good players that hopefully will make the shot, or we’re going to do a high pick-and-roll with (Braden) Huff and Fogle. But I don’t think anybody is afraid of Davis coming off that screen and hitting a 3.</p><p>Their offense completely changed when (De Sousa fouled out). They felt in real control of the game, both in pace and they were getting good shots. Once he went out, you saw that lack of leadership on the offensive end, that organization. You keep that door open for a team like Creighton, that’s a tough-minded group. They clearly have an identity, really good guards, all their bigs are solid.</p><p>There’s a hierarchy to (Creighton’s) roster that I think Gonzaga is still searching for. When I watch GU, it feels like you’ve got four or five guys who think they’re the alpha, who think that they are the guy or should be the guy or can be the guy. (With) Creighton, it’s a pretty clear delineation who’s 1A, 1B and then everybody falls into line. These opportunities, you only have so many of these that build up your resume. It’s just a bad loss because you should have won the game.</p><p><strong>Meehan:</strong> The Zags go on top 79-71. De Sousa’s terrific, (Chauncey) Wiggins is terrific, they’re the reason they’re up. I’m writing away, I have to send something at the buzzer. Those last 3 minutes of regulation and in overtime I’m re-writing like crazy. I said this against LSU: It felt like the Zags did about 85-90% of the work and did everything but finish it.</p><p>The Zags commit a couple turnovers, one they couldn’t get the ball inbounds against pressure, the other one Wiggins and Fogle not connecting on a pass out front, (leads to a) bucket at the other end. When they did get a shot, they weren’t good looks. Fogle couldn’t really shake the defender and the shot clock got down. He can hit tough shots, but not ideal. They went eight minutes (end of regulation and most of OT) without a field goal.</p><p>Creighton kept putting the ball in the hands of (Wes) Enis, (BJ) Davis, Austin Swartz – all capable of getting to the rim and hitting a 3, and you saw that. Gonzaga hit a wall at both ends, offensively and defensively. They gave up a big rebound basket or two. It just didn’t look the same as the first 37 minutes.</p><p>It was a little bit like Baylor (late), but they had a lot larger lead to weather the storm.</p><h3>Another GU-UCLA classic?</h3><p><strong>Meehan:</strong> UCLA opened the year beating Arizona in Vegas, the nightcap after Gonzaga beat Purdue. I watched most of the second half. UCLA was extremely impressive. Arizona might have been top 5-ish at that time. UCLA wins it, looks great doing it. They were tough-minded, hit big shot after big shot, got stops. They really did a good job on (Arizona center Mo) Krivas, who has been going crazy ever since.</p><p>Then I saw them play against Saint Mary’s and they got taken apart defensively. The Gaels, who are very good, shot the lights out, hit a bunch of 3s. UCLA had no answers defensively.</p><p>It seems like whoever is the better version of themselves is going to win. If the Zags are like they were against Baylor and most of the game vs. Creighton, they’ll be fine. If UCLA is like they were against Arizona, the Zags are going to be in trouble. If UCLA is like they were against Saint Mary’s, UCLA is going to be in trouble.</p><p><strong>Fox:</strong> UCLA has been scoring the ball better this year, at least it feels at that way. They’re really good with the ball, second in the country in assist-to-turnover ratio at 2.1. They really don’t beat themselves, Gaels game aside. They’re just solid everywhere. I don’t think they’re great at one thing. Five guys average more than 10 points per game.</p><p>(Head coach Mick) Cronin, love him or hate him, he can coach and they play hard and they’re going to guard Gonzaga. And these (Gonzaga-UCLA) games always seem to be epic. They are always memorable and I expect this game to be that way, too.</p><p>If Gonzaga can get out in transition, get some easy baskets that way, that’s going to be obviously advantageous. On paper, it feels like a (Massamba) Diop type of game. UCLA has real size and good athletes around the basket. I would say they’re a more offensively gifted version of Baylor.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "815849e1bf4e8848",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "MBB Hosts Eastern Oregon Wednesday",
         "link": "https://gozags.com/news/2026/11/30/mens-basketball-mbb-hosts-eastern-oregon-wednesday",
         "link_kind": "item",
@@ -3798,23 +3773,23 @@
         "id": "30c928391acd6c65",
         "sport": "wbb",
         "medium": "text"
-      },
-      {
-        "title": "Gonzaga women picked to win new Pac-12; WSU selected sixth | Notebook",
-        "link": "http://www.spokesman.com/stories/2026/oct/29/gonzaga-women-picked-to-win-new-pac-12-wsu-selecte/",
-        "link_kind": "item",
-        "date": "2026-10-29T00:00:00+00:00",
-        "summary": "<p>With five starters and five other returners, it is no surprise that the Gonzaga women’s basketball team was tapped to win the Pac-12 Conference championship in a media poll released Thursday.</p><p>The Bulldogs’ top seven scorers return from a team that finished 24-10 and won the West Coast Conference title in its final season in the league.</p><p>Oregon State was picked to finish second in the remodeled conference. The Beavers may have been picked second based on their reputation and penchant for postseason success. In the final year of the original Pac-12 (2023-24), they advanced to the Elite Eight.</p><p>San Diego State, which won the Mountain West championship last year, was picked third followed by Colorado State, Boise State, Washington State, Fresno State, Texas State and Utah State.</p><p>Gonzaga received 16 of 19 first-place votes. Oregon State received one and San Diego State received two.</p><p>Colorado State won the MWC Tournament last year and advanced to the NCAA Tournament.</p><p>WSU returns six players who started at various times. The Cougars have much to prove after stumbling to a 9-25 record last year.</p><p>ESPN released its preseason bracketology compiled by Charlie Creme on Monday. Gonzaga is picked as the automatic qualifier from the Pac-12 as a 10 seed. Oregon State and San Diego State are picked in the new 76-team field to play play-in games.</p><h3>Players to watch</h3><p>The Pac-12 also released its Preseason Impact List.</p><p>Gonzaga junior forward Lauren Whittaker, the WCC Player and Freshman of the Year last season, and junior guard Allie Turner, an All-WCC first-team selection a year ago, were two of 18 players named. Each school was allowed to nominate two players.</p><p>Named from WSU are seniors Alex Covill (post) and Eleonora Villa (guard), an All-WCC second-team pick last year.</p><p>Former WSU guard Jenna Villa and point guard Kennedie Shuler were selected from Oregon State. Shuler was the WCC Defensive Player of the Year and Villa was a first-team selection.</p><h3>Add to the list</h3><p>Gonzaga’s Whittaker was named to two more watch lists.</p><p>Whittaker, from Christchurch, New Zealand, is on the Naismith Trophy Women’s College Player of the Year preseason list along with the Katrina McClain Award preseason list. On Tuesday she was named to the Becky Hammon Mid-Major Player of the Year preseason list.</p><p>She is one of two Pac-12 players on the Hammon list.</p><p>In her first season playing for the Zags a year ago, Whittaker averaged 19.1 points and 10.2 rebounds per game with 649 points and a school-record 348 rebounds.</p><h3>Coach list</h3><p>Lisa Fortier, who is entering her 13th season as head coach at Gonzaga, has been named to the Kathy Delaney-Smith Coach of the Year preseason watch list.</p><p>Fortier is one of 20 coaches nationally selected to the preseason list. The award is in its fourth season.</p><p>She enters the season four wins away from becoming the all-time winningest Gonzaga coach with a 313-84 overall record. That’s a .788 winning percentage. The winningest coach is Kelly Graves (316-136, .699), who is beginning his 13th season at Oregon.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "fa9de271c4700434",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Oregon State": [
+      {
+        "title": "Beavers to Host Sun Devils in Monday Tilt",
+        "link": "https://osubeavers.com/news/2026/12/12/mens-basketball-beavers-to-host-sun-devils-in-monday-tilt",
+        "link_kind": "item",
+        "date": "2026-12-12T23:09:00+00:00",
+        "summary": "<img alt=\"Josiah Lake II\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC_6715.jpeg\" /><br /><br />THE GAME: Oregon State will take on Arizona State Monday at Gill Coliseum",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "ae95fcf0fa4f1043",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Beavers set men’s basketball scoring record vs. Lamar on ‘special’ night for OSU athletics",
         "link": "https://dailybaro.orangemedianetwork.com/34041/daily-barometer-sports/daily-barometer-sports-mens-basketball/beavers-set-mens-basketball-scoring-record-vs-lamar-on-special-night-for-osu-athletics/",
@@ -4395,20 +4370,6 @@
         "medium": "text"
       },
       {
-        "title": "Jenna Villa's buzzer-beater lifts Oregon State past BYU",
-        "link": "https://www.oregonlive.com/beavers/2026/12/beavers-survive-byu-after-jenna-villas-clutch-three-with-09-seconds-left.html",
-        "link_kind": "item",
-        "date": "2026-12-06T01:31:27+00:00",
-        "summary": "With two Cougars defenders contesting, the Beavers senior forward pulled up from the left wing and drilled the game-winning three-pointer with 0.9 seconds to go that caused the 3,231 at Gill Coliseum to erupt.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "89bf2132b5cea932",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Jenna Villa Hits Game-Winner to Complete Comeback over BYU",
         "link": "https://osubeavers.com/news/2026/12/5/womens-basketball-jenna-villa-hits-game-winner-to-complete-comeback-over-byu",
         "link_kind": "item",
@@ -4603,20 +4564,6 @@
         "channel_url": "",
         "source": "Oregon State Athletics",
         "id": "271b52fdec2b3977",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Sunday’s Game Moved to 11:30 a.m.",
-        "link": "https://osubeavers.com/news/2026/11/27/mens-basketball-sundays-game-moved-to-11-30-am",
-        "link_kind": "item",
-        "date": "2026-11-27T18:12:00+00:00",
-        "summary": "<img alt=\"Men's Basketball\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2022/4/13/22MBB_Nicholls_Ball_029.jpg\" /><br /><br />CORVALLIS – Sunday's men's basketball game between Oregon State and Milwaukee has been moved to 11:30 a.m. The game was originally scheduled for 11 a.m.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "cf31caa527529e2d",
         "sport": "mbb",
         "medium": "text"
       },
@@ -6504,6 +6451,34 @@
     ],
     "Texas State": [
       {
+        "title": "Texas State, North Texas Clash in Fort Worth",
+        "link": "https://txst.com/news/2026/12/12/mens-basketball-texas-state-north-texas-clash-in-fort-worth.aspx",
+        "link_kind": "item",
+        "date": "2026-12-12T22:02:00+00:00",
+        "summary": "<img alt=\"Robert Fields\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/26125_MBB_UH_AC_INGAME-046.jpg\" /><br /><br />FORT WORTH, Texas – Texas State (12-1) travels to take on North Texas (7-3) on Sunday afternoon as part of the USLBM Coast to Coast Challenge. The Mean Green bring in a three-game winning streak and meet the Bobcats for the first time since 2022.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "ee4d54423edcc5d2",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Texas State Faces Prairie View A&M on Sunday Afternoon",
+        "link": "https://txst.com/news/2026/12/12/womens-basketball-texas-state-faces-prairie-view-am-on-sunday-afternoon.aspx",
+        "link_kind": "item",
+        "date": "2026-12-12T20:17:00+00:00",
+        "summary": "<img alt=\"Kyra Anderson\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/261206_wBB_vsNEVADA_ingame_KH-06329.jpg\" /><br /><br />",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "84e9ddc18d22f2d5",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
         "title": "Jackson Named Earl Campbell Tyler Rose Award Semifinalist",
         "link": "https://txst.com/news/2026/12/10/football-jackson-named-earl-campbell-tyler-rose-award-semifinalist.aspx",
         "link_kind": "item",
@@ -6994,20 +6969,6 @@
         "medium": "text"
       },
       {
-        "title": "Texas State Faces Louisiana Tech on Friday Afternoon",
-        "link": "https://txst.com/news/2026/11/26/mens-basketball-texas-state-faces-louisiana-tech-on-friday-afternoon.aspx",
-        "link_kind": "item",
-        "date": "2026-11-26T21:33:00+00:00",
-        "summary": "<img alt=\"Quel'Ron House\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/DSC09274__2_.jpg\" /><br /><br />RUSTON, La. – Texas State (8-0) closes its Ruston trip taking on Louisiana Tech (5-2) on Friday afternoon at the Thomas Assembly Center. Tipoff is scheduled for 2 p.m. on ESPN+.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "28babaa75770b9f4",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Fantroy Posts Career Night in 75-63 Win Against Pacific",
         "link": "https://txst.com/news/2026/11/25/womens-basketball-lay-fantroy-posts-career-night-in-75-63-win-against-pacific.aspx",
         "link_kind": "item",
@@ -7048,23 +7009,51 @@
         "id": "cc6e5f30bfbdaeb4",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "Burks Earns Second Straight Pac-12 Offensive Player of the Week",
-        "link": "https://txst.com/news/2026/11/23/womens-basketball-burks-earns-second-straight-pac-12-offensive-player-of-the-week.aspx",
-        "link_kind": "item",
-        "date": "2026-11-23T22:31:00+00:00",
-        "summary": "<img alt=\"Saniya Burks POTW Take 2\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/potw_16x9.png\" /><br /><br />SAN RAMON, Calif. -- Texas State Women's Basketball's junior Saniya Burks earned her second straight Pac-12 Offensive Player of the Week award, the league announced on Monday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "b518712317f984e4",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Utah State": [
+      {
+        "title": "Comeback Falls Short as Women’s Basketball Loses to Weber State 81-76",
+        "link": "https://utahstateaggies.com/news/2026/12/12/womens-basketball-comeback-falls-short-as-womens-basketball-loses-to-weber-state-81-76.aspx",
+        "link_kind": "item",
+        "date": "2026-12-12T22:13:00+00:00",
+        "summary": "<img alt=\"Utah State women's basketball team huddle\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/PAN_USUWBBvsWeberState0541.jpg\" /><br /><br />LOGAN, Utah – Utah State women's basketball fought back from a double-digit deficit in the second half but ultimately fell to Weber State 81-76 on Saturday afternoon at the Dee Glen Smith Spectrum.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Utah State Athletics",
+        "id": "30c8206b80463d9b",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "USU women’s basketball coach placed on leave amid 3-9 start",
+        "link": "https://usustatesman.com/usu-womens-basketball-coach-placed-on-leave-amid-3-9-start/",
+        "link_kind": "item",
+        "date": "2026-12-12T18:16:09+00:00",
+        "summary": "<p>Utah State Athletics announced in a press release Saturday morning that women&#8217;s basketball head coach Wesley Brooks has been placed&#8230;</p>\n<p>The post <a href=\"https://usustatesman.com/usu-womens-basketball-coach-placed-on-leave-amid-3-9-start/\">USU women&#8217;s basketball coach placed on leave amid 3-9 start</a> appeared first on <a href=\"https://usustatesman.com\">The Utah Statesman</a>.</p>",
+        "author": "Rory McNeill",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Utah Statesman",
+        "id": "4bbd76168c6eda11",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Utah State Athletics Announces Women’s Basketball Staff Update",
+        "link": "https://utahstateaggies.com/news/2026/12/12/womens-basketball-utah-state-athletics-announces-womens-basketball-staff-update.aspx",
+        "link_kind": "item",
+        "date": "2026-12-12T15:45:00+00:00",
+        "summary": "<img alt=\"Basketball\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2024/3/10/Generic_Ball_On_Court.jpg\" /><br /><br />LOGAN, Utah – Utah State head women's basketball coach Wesley Brooks was placed on leave, effective immediately, Utah State Vice President and Director of Athletics Cameron Walker announced on Saturday, Dec. 12.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Utah State Athletics",
+        "id": "d88e1d2227cb2887",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "No. 25 Aggies Welcome Winthrop to Logan on Saturday",
         "link": "https://utahstateaggies.com/news/2026/12/11/mens-basketball-no-25-aggies-welcome-winthrop-to-logan-on-saturday.aspx",
@@ -7473,34 +7462,6 @@
         "medium": "text"
       },
       {
-        "title": "Women’s Basketball Falls at UC Irvine 74-62",
-        "link": "https://utahstateaggies.com/news/2026/11/28/womens-basketball-womens-basketball-falls-at-uc-irvine-74-62.aspx",
-        "link_kind": "item",
-        "date": "2026-11-29T04:13:00+00:00",
-        "summary": "<img alt=\"Utah State women's basketball's Acacia Hayes drives against the defense against UC Irvine\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/28/THOM1600.jpg\" /><br /><br />IRVINE, California – Senior guard Kylani Rookstool scored a career-high 20 points while senior guard Lisa Thompson and freshman forward Nicole Ogun both scored in double figures but Utah State women's basketball was unable to come away with the victory in a 74-62 loss at UC Irvine on Saturday at the Bren Events Center.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Utah State Athletics",
-        "id": "0753bd5d36e77232",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Aggies Come Through in the Clutch for 59-51 Win Over Wyoming",
-        "link": "https://utahstateaggies.com/news/2026/11/27/womens-basketball-aggies-come-through-in-the-clutch-for-59-51-win-over-wyoming.aspx",
-        "link_kind": "item",
-        "date": "2026-11-28T03:38:00+00:00",
-        "summary": "<img alt=\"Players on the bench for Utah State women's basketball celebrate after a play during the team's 59-51 neutral-site win over Wyoming\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/ZotGiving_Classic_Wyoming_vs_Utah_State-089_BmDe0.jpg\" /><br /><br />IRVINE, California – Whenever they needed it, Utah State women's basketball came through with a run.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Utah State Athletics",
-        "id": "96cb4fb06c901092",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Aggies Travel to Albuquerque for Road Test Against New Mexico",
         "link": "https://utahstateaggies.com/news/2026/11/27/mens-basketball-aggies-travel-to-albuquerque-for-road-test-against-new-mexico.aspx",
         "link_kind": "item",
@@ -7613,20 +7574,6 @@
         "medium": "text"
       },
       {
-        "title": "Aggies rally to take down UVU in first round of the NCAA Tournament",
-        "link": "https://usustatesman.com/aggies-rally-to-take-down-uvu-in-first-round-of-the-ncaa-tournament/",
-        "link_kind": "item",
-        "date": "2026-11-21T05:07:22+00:00",
-        "summary": "<p>The Aggies took down the Utah Valley University Wolverines in the first round of the NCAA Tournament. The Wolverines would&#8230;</p>\n<p>The post <a href=\"https://usustatesman.com/aggies-rally-to-take-down-uvu-in-first-round-of-the-ncaa-tournament/\">Aggies rally to take down UVU in first round of the NCAA Tournament</a> appeared first on <a href=\"https://usustatesman.com\">The Utah Statesman</a>.</p>",
-        "author": "Rory McNeill",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Utah Statesman",
-        "id": "32e01b58e0b096d2",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Utah State Football Continues Road Swing at Oregon State on Saturday",
         "link": "https://utahstateaggies.com/news/2026/11/16/utah-state-football-continues-road-swing-at-oregon-state-on-saturday.aspx",
         "link_kind": "item",
@@ -7707,6 +7654,48 @@
         ]
       },
       {
+        "title": "WSU offensive lineman Ashton Tripp re-signs with Cougars for 2027 season",
+        "link": "http://www.spokesman.com/stories/2026/dec/12/wsu-offensive-lineman-ashton-tripp-re-signs-with-c/",
+        "link_kind": "item",
+        "date": "2026-12-12T00:00:00+00:00",
+        "summary": "<p>PULLMAN – Next fall, Washington State offensive lineman Ashton Tripp will become part of a rare crop.</p><p>Tripp has re-signed a new NIL revenue-sharing agreement to return to WSU next season, the program announced Saturday, good for the Cougars’ second re-signing of the offseason. It will be the fifth and final season of eligibility for Tripp, who will start and finish his career with WSU, an infrequent development in today’s college football ecosystem.</p><p>Tripp joins <a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-qb-owen-eshelman-to-return-to-program-for-2027\" target=\"_blank\">quarterback Owen Eshelman as Cougars to ink their returns to the program next fall.</a></p><p>A native of Kennewick, Tripp has started each of the past two seasons at left tackle, becoming a staple in the Cougars’ front five beginning with the 2025 season. He missed one game with an injury this season, but overall, he’s started 24 of the team’s past 25 games at left tackle.</p><p>“Having the opportunity to represent WSU and my home state of Washington is something I take tremendous pride in,” Tripp said in a statement attached to the announcement. “I’m grateful for the opportunity to continue building something special here and can’t wait to get back to work.”</p><p>Listed at 6-foot-7 and 307 pounds, Tripp posted an overall Pro Football Focus offensive grade of 62.2, the third-best mark on the Cougars’ offensive line. He earned a pass-blocking grade of 66.0, also the third-best figure on the offensive line, and he recorded a run-blocking grade of 58.1, which is the lowest of the front five.</p><p>On the year, Tripp yielded three sacks on 18 pressures, both of which rank around the middle ground on WSU’s offensive line. He didn’t have a stellar year, but he didn’t have a terrible one, either.</p><p>Tripp and the Cougs’ offensive linemen had a rollercoaster year, often shouldering the blame of an offense that ranked as one of the nation’s worst in quarterback Caden Pinnick’s six starts to open the season. Pinnick ran himself into a large portion of those sacks, but the big men up front had troubles doing their parts, too.</p><p>Originally a class of 2023 prospect, Tripp has played for three different coaching staffs: He was recruited by the Jake Dickert staff, stayed when former coach Jimmy Rogers took over in 2025, and is now staying for a second season under Kirby Moore.</p><p>Next season, Tripp will be part of a WSU offensive line that may look markedly different. One change will be the absence of left guard Jonny Lester, who exhausted his eligibility this season, playing his entire career with WSU. Right tackle Jaylin Caldwell is listed as a redshirt senior this fall, but he could be up for another year of eligibility because of a knee injury he suffered last season.</p><p>Center Noah Dunham and right guard Nick Bakken each have eligibility remaining, but their futures are unclear at the moment.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "ed0903fc3c5a1db7",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Washington State fades after halftime, loses to unbeaten Arizona State",
+        "link": "http://www.spokesman.com/stories/2026/dec/12/washington-state-fades-after-halftime-loses-to-unb/",
+        "link_kind": "item",
+        "date": "2026-12-12T00:00:00+00:00",
+        "summary": "<p>SAN DIEGO – The Washington State women&#8217;s basketball team, missing its leading scorer, played a spirited first half against an undefeated opponent, but faded in the third quarter and fell 73-57 to Arizona State in the Maggie Dixon Classic at Jenny Craig Pavilion.</p><p>WSU (3-8) trimmed a double-digit in the first quarter to four points at halftime, but ASU (12-0) separated with a 23-7 third quarter.</p><p>Four players scored in double figures for WSU, which was without star guard Eleonora Villa for the second straight game. Guards Charlotte Abraham and Malvina Haziri had 11 points apiece for the Cougs, who shot 43% from the field and 9 of 27 on 3s. Forward Malia Ruud recorded 10 points and seven rebounds, and freshman guard Aicha Bah totaled nine points and six assists.</p><p>ASU shot 56% from the floor and 2 of 5 on 3s, and was led by guard Madison Morson&#8217;s 18 points.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "a11aa1ab842444e8",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "WSU ends road losing streak, four-game skid with 72-66 win over UNLV",
+        "link": "http://www.spokesman.com/stories/2026/dec/12/wsu-ends-road-losing-streak-four-game-skid-with-72/",
+        "link_kind": "item",
+        "date": "2026-12-12T00:00:00+00:00",
+        "summary": "<p>PULLMAN — Across the past couple weeks, Washington State was mired in a pile of bad vibes.</p><p>The Cougars lost four straight games, including setbacks to North Dakota State and Weber State. Both registered as two of the worst defeats in program history. Coach David Riley used the term &#8220;soul-searching&#8221; after both. </p><p>Could he pull his team out of that mess?</p><p>At least for one afternoon, WSU answered with a resounding yes, turning in a 72-66 win over UNLV on Saturday afternoon in the Las Vegas area. With this win, their first outside the state of Washington since last December, the Cougs ended a four-game skid and topped a Rebel team ranked No. 102 in the new NET rankings.</p><p>&#8220;Our defense carried us,&#8221; said Riley, whose group held UNLV to under 28% shooting in the first half. &#8220;We were looking at the stats with our team. Offensively, it&#8217;s about the same in wins versus losses. Our offensive efficiency is about the same. Our defense is what was a big difference. It was a significant difference in our wins versus losses. So I thought we did a great job sticking together.&#8221;</p><p>It&#8217;s by far the best win of the season for WSU (5-8), which got a career-high 23 points from guard Jamari Phillips, who also added 11 rebounds for his first career double-double. The Cougs led by as many as 12, which came midway through the second half, and even when the Rebels threatened — they pulled within four with about 3 1/2 minutes left — the visitors always had an answer.</p><p>WSU pulled that off in large part in the rebounding department, pulling down a remarkable 24 offensive rebounds and turning them into 21 second-chance points. The Cougars did it without sophomore big man Dominik Robinson, who missed his second straight game with an ankle injury, getting eight boards apiece from wing Ronnie Harrison and freshman forward Mohamed Sankhe — the latter of whom also chipped in 10 points.</p><p>The Cougs also did it without guard Sebastian Akins, who was limited to just five minutes before exiting early with what looked like an ankle injury. He&#8217;s been a key cog for Riley&#8217;s team most of the season, coming off three straight games scoring in double figures, so WSU needed to find offense elsewhere.</p><p>Much of it came from Phillips. A transfer from Oregon, he&#8217;s had an up-and-down season: He&#8217;s a microwave scorer and a pesky on-ball defender, but his minutes had shifted in recent weeks. He played just 17 minutes in WSU&#8217;s second of four straight losses, and just 18 in the game before that. Could he secure a consistent sixth-man role?</p><p>He is more than on his way to doing so. In Saturday&#8217;s game, he provided timely basket after timely basket: Early in the second half, after UNLV trimmed WSU&#8217;s lead to five, Phillips answered with a triple, one of his two on the game. He submitted back-to-back baskets to push the Cougs&#8217; lead to 12. And late in the game, after the Rebels pulled to within five, Phillips followed with another trey.</p><p>Plus, Phillips&#8217; rebounding didn&#8217;t just come in handy for WSU. He&#8217;s also starting to show a new dimension to his game. In his two seasons at Oregon, where he averaged less than 10 minutes per game, he never grabbed more than three boards in a game. He&#8217;s now pulled down that many in three straight games: Three against NDSU, five against Weber State and now 11 against UNLV.</p><p>&#8220;I&#8217;m really proud of Jamari,&#8221; Riley said. &#8220;I think he&#8217;s continued to mature and and stay focused on what makes him good all year. I think he&#8217;s had to earn that that that spot back, and and he&#8217;s done it with the with the right mindset, and when he&#8217;s when he&#8217;s locked in, he&#8217;s playing the right way like that, he&#8217;s a really, really good player. Just excited for him to keep building on that, and it starts with his approach.&#8221;</p><p>WSU now gets a week off before traveling to across the state to take on Seattle U. It will be a welcome reprieve for the Cougars, who have played a grueling stretch lately, including road games in three of their last four outings.</p><p>More is on the way for WSU. The Cougars won&#8217;t play another home game until Jan. 6, when they host new Pac-12 member Gonzaga at home. But if they play the way they did on Saturday — securing stops, grabbing rebounds, especially on the offensive end — they could put the past couple weeks&#8217; ghosts behind them.</p><p>&#8220;We had a come-to-Jesus film session when we got out of that Weber State game,&#8221; Riley said, &#8220;and I think sometimes you gotta get broken all the way down before you can come together. I think that was a hopefully a turning point for us. We&#8217;ve got some work to do. We haven&#8217;t had a real practice in a really long time, and so we&#8217;ve got a nice seven days off right now.&#8221;</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "e5d20db3dcaf28ab",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Academic Services Names December Student-Athletes of the Month",
         "link": "https://wsucougars.com/news/2026/12/11/academic-services-names-december-student-athletes-of-the-month",
         "link_kind": "item",
@@ -7754,7 +7743,7 @@
         "link": "http://www.spokesman.com/stories/2026/dec/11/tracking-which-washington-state-players-are-coming/",
         "link_kind": "item",
         "date": "2026-12-11T00:00:00+00:00",
-        "summary": "<p>PULLMAN — At Washington State and across the college football landscape, it’s transfer portal season.</p><p>The portal doesn&#8217;t open until Jan. 4, but with regular seasons over across the country, players are beginning to announce their plans to enter.</p><p>Below is a live tracker of Cougs in the portal. First is a list of the names, and further down are capsules on each player and their backgrounds. It’s being updated to reflect each player who enters the portal and each player who commits to the program.</p><p>It’s important to keep this in mind: Players can choose to withdraw their names from the portal. It&#8217;s likely that the players listed below have played their final snaps at WSU, but it’s no guarantee.</p><p><strong>Outgoing (5)</strong></p><p>Jaylen Thomas, safety, rs-so.</p><p>DJ Warner, LB, junior</p><p>Sone Falealo, OL, rs-so.</p><p>Jorden Cunningham, OL, rs-fr.</p><p>Josh Lijesen, P, rs-so.</p><p><strong>Incoming (0)</strong></p><h2><strong style=\"font-size: 1.17em;\">Outgoing</strong></h2><h3><strong>Dec. 11</strong></h3><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>Jaylen Thomas, safety</strong></a></p><p>A former transfer from San Jose State, Thomas started all 12 games and totaled five interceptions, becoming the first Cougar defender to reach that single-season total in 13 years. Thomas was named an All Pac-12 First Team selection at both safety and punt returner, where he returned one punt for a touchdown against FCS Duquesne in September, underscoring the versatility and reliability he brought to coach Kirby Moore’s team.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>DJ Warner, LB</strong></a></p><p>Warner started 11 of 12 games in his one season at WSU, totaling 41 tackles (2 for loss) and 0.5 sacks. After starting his career at Kansas, transferring to SMU and taking his talents to WSU last winter, Warner enjoyed a big role in the first several weeks of the season. He played as many as 67 snaps in two games each. He regularly cleared the 50 snaps mark, a remarkable turn for an edge rusher turned linebacker.</p><p>But in the season’s last quarter or so, Warner’s playing time began to dip. He didn’t reach 40 snaps in any of the Cougars’ final three games of the season, including a season-low 20 snaps in the season finale against San Diego State.</p><p><strong>Dec. 9</strong></p><p><strong>Josh Lijesen, punter</strong></p><p>A former transfer from Diablo Valley College and Laney College, Lijesen did not record any punts in his one season at WSU. He posted just one snap this season.</p><p><strong>Dec. 8</strong></p><p><strong>Sone Falealo, OL</strong></p><p>A former transfer from nearby Idaho, Falealo played only 23 total snaps of offense in his two seasons at WSU, underscoring the fact that he was a little ways away from playing time. Listed at 6-foot-6 and 290 pounds, Falealo has the tools and potential, but it didn&#8217;t come together for him at WSU.</p><p><strong>Dec. 7</strong></p><p><strong>Jorden Cunningam, OL</strong></p><p>In two seasons at WSU, Cunningham never saw the field.</p>",
+        "summary": "<p>PULLMAN — At Washington State and across the college football landscape, it’s transfer portal season.</p><p>The portal doesn&#8217;t open until Jan. 4, but with regular seasons over across the country, players are beginning to announce their plans to enter.</p><p>Below is a live tracker of Cougs in the portal. First is a list of the names, and further down are capsules on each player and their backgrounds. It’s being updated to reflect each player who enters the portal and each player who commits to the program.</p><p>It’s important to keep this in mind: Players can choose to withdraw their names from the portal. It&#8217;s likely that the players listed below have played their final snaps at WSU, but it’s no guarantee.</p><p><strong>Outgoing (9)</strong></p><p>Jaylen Thomas, safety, rs-so.</p><p>DJ Warner, LB, junior</p><p>Sone Falealo, OL, rs-so.</p><p>Jorden Cunningham, OL, rs-fr.</p><p>Josh Lijesen, P, rs-so.</p><p>Erimus Wright, LB, rs-fr.</p><p>Jeremy Sousa, LS, jr.</p><p>Tank Hawkins, WR, rs-so.</p><p>Ryan McKendry, WR, so.</p><p><strong>Incoming (0)</strong></p><h2><strong style=\"font-size: 1.17em;\">Outgoing</strong></h2><h3><strong>Dec. 12</strong></h3><p><strong>Tank Hawkins Jr., WR</strong></p><p>After transferring from the SEC&#8217;s Florida last winter, Hawkins amounted to one of WSU&#8217;s splashiest acquisitions of the offseason, but for a variety of reasons, his production didn&#8217;t quite add up to the hype. Hawkins played in all 12 games and started three, hauling in 34 catches for 190 yards this season.</p><p>Hawkins also returned three punts for 71 yards and one touchdown, which came in a blowout win over FCS Duquesne in September. With WSU veteran receiver Tony Freeman sidelined almost the entire year with a torn ACL, Hawkins had a chance to expand his role, but it became clear he wasn&#8217;t as polished a receiver as his counterpart.</p><p><strong>Ryan McKendry, WR</strong></p><p>McKendry, a former junior college transfer, never got on the field in his one season at WSU. He sustained an injury early in fall camp, and he was never healthy enough to make an impact in the Cougars&#8217; receiver corps.</p><h3><strong>Dec. 11</strong></h3><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>Jaylen Thomas, safety</strong></a></p><p>A former transfer from San Jose State, Thomas started all 12 games and totaled five interceptions, becoming the first Cougar defender to reach that single-season total in 13 years. Thomas was named an All Pac-12 First Team selection at both safety and punt returner, where he returned one punt for a touchdown against FCS Duquesne in September, underscoring the versatility and reliability he brought to coach Kirby Moore’s team.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>DJ Warner, LB</strong></a></p><p>Warner started 11 of 12 games in his one season at WSU, totaling 41 tackles (2 for loss) and 0.5 sacks. After starting his career at Kansas, transferring to SMU and taking his talents to WSU last winter, Warner enjoyed a big role in the first several weeks of the season. He played as many as 67 snaps in two games each. He regularly cleared the 50 snaps mark, a remarkable turn for an edge rusher turned linebacker.</p><p>But in the season’s last quarter or so, Warner’s playing time began to dip. He didn’t reach 40 snaps in any of the Cougars’ final three games of the season, including a season-low 20 snaps in the season finale against San Diego State.</p><p><strong>Erimus Wright, LB</strong></p><p>A class of 2025 prospect, Wright played 37 snaps on special teams this season, but he never got on the field as a linebacker in his two years at WSU. He had a bright future with the Cougars, but because of the team&#8217;s LB depth chart this fall, he was a bit away from playing time.</p><p><strong>Jeremy Sousa, LS</strong></p><p>A former JUCO transfer, Sousa never saw the field in his one season at WSU.</p><p><strong>Dec. 9</strong></p><p><strong>Josh Lijesen, punter</strong></p><p>A former transfer from Diablo Valley College and Laney College, Lijesen did not record any punts in his one season at WSU. He posted just one snap this season.</p><p><strong>Dec. 8</strong></p><p><strong>Sone Falealo, OL</strong></p><p>A former transfer from nearby Idaho, Falealo played only 23 total snaps of offense in his two seasons at WSU, underscoring the fact that he was a little ways away from playing time. Listed at 6-foot-6 and 290 pounds, Falealo has the tools and potential, but it didn&#8217;t come together for him at WSU.</p><p><strong>Dec. 7</strong></p><p><strong>Jorden Cunningam, OL</strong></p><p>In two seasons at WSU, Cunningham never saw the field.</p>",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -7803,6 +7792,20 @@
         "source": "The Seattle Times",
         "id": "fee41e45e8f7b06a",
         "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Cougars go cold from deep, fall 76-75 at Weber State",
+        "link": "https://dailyevergreen.com/202432/sports/cougars-go-cold-from-deep-fall-76-75-at-weber-state/",
+        "link_kind": "item",
+        "date": "2026-12-10T16:00:20+00:00",
+        "summary": "Washington State had Weber State within one possession several times, but never got over the hump, falling 76-75 Wednesday to a team ranked No. 314 in KenPom. The Cougars (4-8) have now lost four straight, and a familiar problem sank them again: a dreadful start. WSU went just 3-for-12 from the field early while Weber...",
+        "author": "Ibrahim Daniel, Evergreen reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Evergreen",
+        "id": "7173d401377b3fd4",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -8141,20 +8144,6 @@
         "source": "Washington State Athletics",
         "id": "5ef4713c33b0c273",
         "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Nevada chases down the Cougs 57-56",
-        "link": "https://dailyevergreen.com/202326/sports/nevada-chases-down-the-cougs-57-56/",
-        "link_kind": "item",
-        "date": "2026-12-06T15:30:36+00:00",
-        "summary": "Washington State University women&#8217;s basketball came up short by one point 57-56 when they faced off against the University of Nevada at Lawlor Events Center on Dec. 1. Right off the bat the Cougs won the jump ball and followed it up with an assist from Eleonora Villa to Alex Covill, earning the Cougs a...",
-        "author": "Talyn Bell",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Evergreen",
-        "id": "0b78331d489c0c34",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -9650,10 +9639,7 @@
         "source": "The Seattle Times",
         "id": "73e4391c8a862972",
         "sport": "football",
-        "medium": "text",
-        "also": [
-          "The Spokesman-Review"
-        ]
+        "medium": "text"
       },
       {
         "title": "WSU RB rotations tilting, Kirby Moore clarifies 'good luck with that' comment and more | Notebook",
@@ -11325,34 +11311,6 @@
         "medium": "text"
       },
       {
-        "title": "David Riley, Washington State enter rebuilt Pac-12 with immense roster turnover",
-        "link": "http://www.spokesman.com/stories/2026/oct/31/david-riley-washington-state-enter-rebuilt-pac-12-/",
-        "link_kind": "item",
-        "date": "2026-10-31T00:00:00+00:00",
-        "summary": "<p>PULLMAN – When he looks back, David Riley realizes that in his first pair of years as Washington State’s head coach, he hasn’t let his players scrimmage each other in practice as much as he should have.</p><p>In those days, he ran his guys through all kinds of drills, all manner of concepts. That approach may have helped in its own right, but as Riley prepares for his third season with the Cougars, he wants to put players in more live situations. He wants to learn what makes each one tick, create more pressure situations.</p><p>After all, Riley figures, what happens if the first adversity WSU faces comes in its Nov. 2 season opener against Davidson?</p><p>“That’s a problem,” Riley said.</p><p>In their first season of the rebuilt Pac-12, the Cougars will try to avoid the ones that plagued them in their previous two years under Riley, whose teams couldn’t avoid turnovers or guard well enough. This year, with 14 newcomers and nine from the transfer portal, WSU has a chance to turn those around in a convincing way.</p><p>The Cougars opened the season with two exhibition matchups, a road loss to New Mexico and a road win over rival Washington, the latter of which can provide a window into how this team might operate. The key cogs in this group will involve East Texas A&amp;M transfer wing Ronnie Harrison, whose two-way acumen figures to make him a weapon on both ends of the court, as well as Oregon transfer guard Jamari Phillips and Central Missouri (D-II) transfer guard Lazerek Houston, all of whom scored in double figures in their team’s win over UW.</p><p>This WSU team features only two returners, forward Dominik Robinson and walk-on guard Dio Blakely, which means most of the minutes will belong to transfers. Coaches had to hit the transfer portal to replace key players from last year’s team, including guard Ace Glass (Vanderbilt), forward ND Okafor (Mississippi State) and wing Ri Vavers (Memphis), plus guards Jerone Morton (Kentucky) and Tomas Thrastarson (Seattle U), forward Eemeli Yalaho (NC State) and key reserve Parker Gerrits (Wyoming).</p><p>So how will the Cougars’ new group mesh? That much will depend on Harrison, Phillips and Houston, as well as Providence transfer wing Jaylen Harrell, Northwestern transfer big man Tyler Kropp, Wake Forest transfer guard Sebastian Akins and UNLV transfer forward Ladji Dembele. Former Eastern Washington wing Casey Jones, who spent the last two years on a church mission, is also back playing for Riley.</p><p>“There definitely is some differences when you have guys that have played in your system before and you know what’s returning, how to build around that,” Riley said. “For us, I think that’s the beauty of how we play. We’re pretty versatile. We’ve had teams that have been really good with guards, with bigs, with wings. I think being multidimensional is really important for us, and getting that physicality was something that we really wanted to embrace. I think we did that. Now it’s time to figure out how it all gels.”</p><p>The Cougars won’t get much of an easy on-ramp into the season. Including its season opener, a Nov. 2 home matchup with Davidson, WSU plays only four Division-I nonconference home games, the program’s fewest since the 1973-74 seasons. It highlights the way coaches like Riley have to keep the team budget in mind when building schedules, trying to generate revenue via buy games that can be used in a multitude of ways.</p><p>Here’s a sample of WSU’s nonconference schedule: at High Point on Nov. 7, at Duquesne on Nov. 10, against Duke in California on Nov. 21, at Murray State on Nov. 30, at Weber State on Dec. 9 and at LSU on Dec. 28. The Cougs will be away from Pullman more than this program ever has been since the ’70s. Couple that with the team’s new-look roster and you understand the challenges facing the Cougars.</p><p>And that’s to make no mention of the reimagined Pac-12, whose best sport might be men’s hoops. The Cougs will host No. 15 Gonzaga in early January, during their university’s winter break, and a February road stretch against Gonzaga and San Diego State will prove tough. WSU also has a road date with Utah State set up for late January. If it’s not a gauntlet, it’s something close.</p><p>It’s not easy for any team, let alone one like WSU, which has turned over its entire starting five each of the last two seasons.</p><p>“I’d say that was probably the biggest thing for us in the off-season – we had so many new guys,” Kropp said. “We just saw what a team like New Mexico with so many returners, how valuable it is and how valuable that chemistry is. That was just a big focus for us in the off-season. As soon as we got on campus, we made sure, as often as we could, whenever we had an off-day, we were together.”</p><p>To turn things around from last season, when the Cougars went 12-20 overall and 7-11 in their second and final season as West Coast Conference affiliate members, they will have to shore up two things most of all: Defense and turnovers. A year ago, WSU turned it over on about 18% of its possessions, which ranked No. 292 nationally. That group also allowed opponents to register an effective field goal percentage of 53%, which was No. 248 in the country.</p><p>So what’s the key to reversing those fortunes? Riley likes to say it involves identifying selfless players.</p><p>“I think that starts in the recruiting process, is getting guys who want to play this kind of basketball, who want to play a team style offensively and defensively, want to be physical and disruptive, and I think we did a good job of that,” Riley said. “We’re getting guys that understand the importance of that, and like I said earlier, I think once you really understand how we play, it’s impossible to do it alone.”</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "8860f24b86728488",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Pac-12 preview: New-look conference should provide stiff challenges, hostile road arenas",
-        "link": "http://www.spokesman.com/stories/2026/oct/31/pac-12-preview-new-look-conference-should-provide-/",
-        "link_kind": "item",
-        "date": "2026-10-31T00:00:00+00:00",
-        "summary": "<p>On Sept. 16, Utah State announced the school had sold out tickets for Gonzaga’s inaugural trip to Dee Glen Smith Spectrum. That wouldn’t necessarily be news – certainly not Gonzaga’s first time drawing a standing room-only crowd on the road – but the announcement arrived two full weeks before the Pac-12 Conference released its schedule, meaning more than 10,000 fans purchased tickets without knowing a concrete date for the Jan. 21 matchup.</p><p>Gonzaga can expect bigger crowds and more robust challenges in the new conference, which should test the Bulldogs top-to-bottom in a way the West Coast Conference didn’t and help Mark Few’s avoid the resume dings that were often inevitable in January and February.</p><p>The reimagined Pac-12 may not be ready to compete with the SEC, Big Ten, Big 12, ACC and Big East on Selection Sunday, but this new group of nine isn’t lacking credentials.</p><p>Gonzaga and San Diego State bring three combined national championship appearances over the last nine years with 31 combined NCAA Tournament victories sprinkled in during that span. Utah State is in the middle of the school’s best run, punching six NCAA tickets over the last eight seasons, including each of the last four. Boise State made three straight March Madness trips before recent misses and Colorado State has been exceptional in its own right, qualifying in 2022, 2024 and 2025. Oregon State and Washington State both made semirecent NCAA appearances under the Pac-12’s old flag.</p><p>This new-look Pac-12 might have been a candidate to get three teams into the previous NCAA Tournament, but the expanded 76-team bracket provides a pathway to one or two additional bids.</p><p>Regardless, college hoops fans out West should have plenty of dates to circle on the new Pac-12 calendar – not just the one taking place Jan. 21 in Logan, Utah.</p><h3>1. Gonzaga</h3><p><strong>Coach:</strong> Mark Few (772-156), 28th year at Gonzaga</p><p><strong>2025-26 record:</strong> 31-4. WCC: 16-2, tied-first</p><p><strong>Key newcomers:</strong> C Massamba Diop (7-1, 230), G Isiah Harwell (6-6, 220), G Nathan De Sousa (6-2, 192), F Izan Almansa (6-10, 200/eligibility pending), G Xaivian Lee (6-4, 185), F Chauncey Wiggins (6-11, 225/eligibility pending), G Javon Bennett (5-10, 165/eligibility pending)</p><p><strong>Key losses:</strong> F Graham Ike, G Tyon Grant-Foster, G Jalen Warley, F Emmanuel Innocenti, G Mario Saint-Supery, G Adam Miller, G Braeden Smith, C Ismaila Diagne</p><p><strong>Outlook:</strong> Despite the various curveballs this offseason has tossed their way, the Zags are still the favorites – considerable favorites, maybe – to capture a Pac-12 crown next spring. They’ve assembled one of the country’s top frontcourts, blending Braden Huff’s offensive touch with Massamba Diop’s rim protection. This should be a second-weekend team with a Final Four ceiling if Xaivian Lee, Javon Bennett and Chauncey Wiggins stay/become eligible.</p><h3>2. Utah State</h3><p><strong>Coach:</strong> Ben Jacobson (397-259), 1st year at Utah State</p><p><strong>2025-26 record:</strong> 29-7. Mountain West: 15-5, first</p><p><strong>Key newcomers:</strong> Dallin Hall (6-4, 200/eligibility pending), Connor Turnbull (6-11, 225), AJ Bates (6-4, 200), Solomon Callaghan (6-2, 195), Will Hornseth (6-9, 235), Collin Mulholland (6-11, 240)</p><p><strong>Key losses:</strong> G MJ Collins Jr., G Drake Allen, G Kolby King, F Garry Clark, F Adlan Elamin, G Elijah Perryman</p><p><strong>Outlook:</strong> Constant coaching turnover hasn’t impacted the Aggies, who’ve been to four consecutive NCAA Tournaments under three different coaches. Utah State has a solid chance to get there again under Ben Jacobson, who made five NCAA appearances over 20 seasons at Northern Iowa. The Aggies will lean heavily on veteran forward Mason Falslev, the favorite to earn Pac-12 MVP honors if the award doesn’t go to a Gonzaga player. Frontcourt mate and reigning Mountain West Sixth Man of the Year Karson Templin is another solid all-conference candidate.</p><h3>3. San Diego State</h3><p><strong>Coach:</strong> Brian Dutcher (220-79), 10th year at San Diego State</p><p><strong>2025-26 record:</strong> 22-11. Mountain West: 13-6, second</p><p><strong>Key newcomers:</strong> G Chance Gladden (6-4, 192), G Isaiah Sy (6-6, 200), F Bear Cherry (6-10, 270), G David Torresani (6-2, 168), G Zach White (6-5, 208), F Luca Vincini (6-10, 242)</p><p><strong>Key losses:</strong> F Magoon Gwath, F Pharaoh Compton, G Miles Byrd, G BJ Davis, G Taj DeGourville, G Reese Dixon-Waters, F Miles Heide</p><p><strong>Outlook:</strong> This won’t be Brian Dutcher’s strongest roster on paper, but we’ll give the benefit of the doubt to a coach who’s been part of four Mountain West regular-season or tournament championships and six NCAA Tournament appearances since taking over for Steve Fisher. Elzie Harrington, the team’s only returning starter, is a proficient 3-point shooter, but the Aztecs may also require a lot from transfers Chance Gladden (Boston U), Bear Cherry (Sacramento State) and Isaiah Sy (Oregon State), especially in the wake of Nick Anderson’s offseason knee injury.</p><h3>4. Oregon State</h3><p><strong>Coach:</strong> Justin Joyner (0-0), 1st season at Oregon State</p><p><strong>2025-26 record:</strong> 17-16. WCC: 9-9, tie-fourth</p><p><strong>Key newcomers:</strong> F Jackson Rasmussen (6-9, 211), G Legend Smiley (6-5, 188), G Daniel Freitag (6-2, 192), F DeShawn Gory (6-6, 169), C Xavion Staton (7-1, 224), G Chris Johnson (6-5, 189), C Dennis Evans (7-2, 231)</p><p><strong>Key losses:</strong> F Isaiah Sy, G Dez White, F Johan Munch, C Yaak Yaak, F Jorge Diaz Graham, F Olavi Suutela</p><p><strong>Outlook:</strong> Justin Joyner, a national title-winning assistant with years of experience building scouting reports for Gonzaga, takes over Oregon State’s program after Wayne Tinkle’s tenure ended. Joyner lacks head-coaching experience, but he’s assembled a roster that looks talented enough on paper to compete with the top half of the Pac-12. Program veteran Josiah Lake II brings leadership and ball-handling, while transfers DeShawn Gory (Fresno State) and Daniel Freitag (Buffalo) have a chance to lead the Beavers in scoring. Similar to the Michigan team Joyner worked for last season, OSU should be massive up front with three 7-footers on this roster.</p><h3>5. Colorado State</h3><p><strong>Coach:</strong> Ali Farokhmanesh (21-13), second season at Colorado State</p><p><strong>2025-26 record:</strong> 21-13. Mountain West: 11-9, seventh</p><p><strong>Key newcomers:</strong> G Justin Menard (6-3, 185), F Jaden Ghoreishi (6-9, 215), Amondo Miller Jr. (6-7, 195)</p><p><strong>Key losses:</strong> F Brandon Rechsteiner, G Jevin Muniz, F Augustinas Kiudulas</p><p><strong>Outlook:</strong> The Rams lose their top scorer from a year ago, but return players who ranked second, third, fourth, sixth and seventh in points per game. It’s a level of retention that’s hard to come by in the current college basketball climate and one of the primary reasons Ali Farokhmanesh’s group might be a step ahead of others in the Pac-12 when the regular season begins. Marist transfer Justin Menard slides into the starting lineup next to a quartet of returners that includes three double-digit scorers in Kyle Jorgensen (11.5 ppg), Carey Booth (10.7 ppg) and Josh Pascarelli (10.2 ppg). Spokane’s Jaden Ghoreishi could see minutes off the bench as a freshman.</p><h3>6. Boise State</h3><p><strong>Coach:</strong> Leon Rice (336-189), 17th season at Boise State</p><p><strong>2025-26 record:</strong> 20-12. Mountain West: 12-8, tie-fifth</p><p><strong>Key newcomers:</strong> F Dovydas Butka (6-9, 225), G Ty Rodgers (6-6, 205), G Lamar Washington (6-4, 210/eligibility pending), G Damari Wheeler-Thomas (6-0, 190).</p><p><strong>Key losses:</strong> F Javan Buchanan, F Drew Fielder, G Dylan Andrews, F Andrew Meadow, F Dominic Parolin</p><p><strong>Outlook:</strong> Former Gonzaga assistant Leon Rice faces a tall task replacing Boise State’s four double-digit scorers from a year ago, especially after an offseason injury to Ty Rodgers sidelined the Illinois transfer indefinitely. Campbell’s Dovydas Butka is a nightly double-double threat while North Dakota State transfer Damari Wheeler-Thomas is expected to take on primary ball-handling duties. Returning reserves Julian Bowie and Aginaldo Neto both had 20-plus point performances in recent exhibitions against Idaho and Washington. If eligible, 5-in-5 Georgia Tech transfer Lamar Washington has a chance to be one of Boise State’s top scorers, rebounders and facilitators.</p><h3>7. Texas State</h3><p><strong>Coach:</strong> Terrence Johnson (107-81), seventh season at Texas State</p><p><strong>2025-26 record:</strong> 19-13. Sun Belt: 11-7, tie-second</p><p><strong>Key newcomers:</strong> G Quel’Ron House (6-0, 180), G KJ Younger (6-4, 218), F Ronald Jessamy (6-8, 220), G Caleb Steger (6-5, 180)</p><p><strong>Key losses:</strong> G Franck Emmou, G Jaelyn Lee, C Tay Knox, G Deke Thompson, F Isaiah Barganier, G Cameron Simpson</p><p><strong>Outlook:</strong> DJ Hall is one of the best-kept secrets in midmajor basketball and should be at the top of every Texas State scouting report this season after averaging 15.6 points, 7.7 rebounds and 1.4 steals as a freshman. The Bobcats have continuity beyond Hall, though, and managed to bring back second-leading scorer Mark Drone (14.2 ppg), assists/steals leader Kaden Gumbs (3.0 apg, 1.9 spg) and guard Dimp Pernell, who made 40.6% of his 3-pointers before a season-ending injury. Southern Illinois transfer Quel’Ron House will have a chance to be one of Texas State’s top two-way players.</p><h3>8. Washington State</h3><p><strong>Coach:</strong> David Riley (93-73), third season at Washington State</p><p><strong>2025-26 record:</strong> 12-20. WCC: 7-11, eighth</p><p><strong>Key newcomers:</strong> G Lazerek Houston (6-0, 155), F Ronnie Harrison (6-8, 210), F Fraser Roxburgh (6-7, 215), G Sebastian Akins (6-2, 175), F Ladji Dembele (6-8, 255), G Jaylen Harrell (6-5, 210), F Tyler Kropp (6-9, 230), G Jamari Phillips (6-4, 190), G R.J. Jones, 6-2, 189 (2.6 ppg, 0.4 rpg).</p><p><strong>Key losses:</strong> G Ace Glass, G Rihards Vavers, F ND Okafor, F Eeemeli Yalaho, G Tomas Thrastarson, G Jerone Morton, F Emmanuel Ugbo, G Kase Wynott, G Adria Rodriguez, G Parker Gerrits.</p><p><strong>Outlook:</strong> The Cougars lost 98.9% of their scoring from 2025-26 – only Dio Blakely’s 0.8 points per game return – and are easily the most challenging team to handicap a year later. With an all-new starting lineup and rotation, it’s wise not to read too deeply into WSU’s 92-64 exhibition loss at New Mexico, but also means David Riley’s squad could face growing pains through a challenging nonconference schedule that sends the Cougs outside of Pullman 11 times in November and December. Division II standout Lazerek Houston and East Texas A&amp;M Ronnie Harrison both hit double digits on efficient shooting in the exhibition loss, with Harrison scoring 23 in Sunday’s 84-80 exhibition win at Washington.</p><h3>9. Fresno State</h3><p><strong>Coach:</strong> Vance Walberg (33-80), third season at Fresno State</p><p><strong>2025-26 record:</strong> 13-19. Mountain West: 7-13, 10th</p><p><strong>Key newcomers:</strong> G Dragos Lungu (6-6, 180), G Ross Candelino (6-5, 198), F Bradey Henige (7-0, 240), G Brian Amuneke (6-5, 184), C Baye Fall (6-11, 205), G Quentin Rhymes (6-6, 195), G KJ Perry (6-3, 180)</p><p><strong>Key losses:</strong> G Jake Heidbreder, F Deshawn Gory, F Jac Mani, G David Douglas Jr., C Wilson Jacques, G Zaon Collins, G Cameron Faas, C Gasper Kocevar, G Bastien Rieber</p><p><strong>Outlook:</strong> Washington State and Fresno State face the biggest rebuilds and not surprisingly are the teams occupying the final two spots in our predictions. But there could be a sizable gap between the Cougars and Bulldogs, who are separated by 60 spots in Ken Pomeroy’s preseason ratings. Fresno State lost every contributor from last year and could rely heavily on guards Dragos Lungu, a 13.8 ppg scorer at UT Martin, and Ross Candelino, who averaged 11.2 ppg at Libscomb to lead them in the scoring column. The Bulldogs will have to turn things around after settling for a 19-45 record over Vance Walberg’s first two seasons.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "4b80e081e176613b",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "What WSU football needs to happen to beat San Diego State",
         "link": "https://www.seattletimes.com/sports/wsu-cougar-football/what-wsu-football-needs-to-happen-to-beat-san-diego-state/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
         "link_kind": "item",
@@ -11422,34 +11380,6 @@
         "extent": "59 min",
         "sport": "football",
         "medium": "audio"
-      },
-      {
-        "title": "Why WSU football’s defense isn’t as bad as 1-7 record suggests",
-        "link": "https://www.seattletimes.com/sports/wsu-cougar-football/why-wsu-footballs-defense-isnt-as-bad-as-1-7-record-suggests/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
-        "link_kind": "item",
-        "date": "2026-10-28T23:55:32+00:00",
-        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/10/10282026_tzr_tzr_163401.jpg?d=1200x630\"><br/>From dropped interceptions to whiffed sacks, WSU has had chances to make big plays on defense. Here's why the Cougars aren't as bad as the numbers suggest.",
-        "author": "Greg Woods",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Seattle Times",
-        "id": "3326375d9b3750e0",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "WSU WBB: Kamie Ethridge | Preseason Press Conference | 10/28/26",
-        "link": "https://wsucougars.com/news/2026/10/28/wsu-wbb-kamie-ethridge-preseason-press-conference-102826",
-        "link_kind": "item",
-        "date": "2026-10-28T17:08:48+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "f7e3e478c839f7a1",
-        "sport": "wbb",
-        "medium": "text"
       }
     ]
   }
