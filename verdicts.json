@@ -39640,6 +39640,126 @@
       ],
       "extent": "4 min read",
       "run": "run_2026-12-14-0240"
+    },
+    "0507f974c85b93b0": {
+      "subjects": {
+        "utah-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The full text profiles Utah State women's basketball starter Nicole Ogun's background and role on the team.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cambria Thurgood"
+      ],
+      "extent": "56 min read",
+      "run": "run_2026-12-14-1440"
+    },
+    "1329159a4ddf4915": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary identifies Fresno State women's basketball's 10-1 start as the subject of McCarthy's remarks.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Dylan Morgan"
+      ],
+      "run": "run_2026-12-14-1440"
+    },
+    "2c89d203ff8e44c7": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The summary describes Oregon State's win over Oregon in overtime, led by its point guard.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-14-1440"
+    },
+    "99afcf63a92a7ad6": {
+      "subjects": {
+        "washington-state": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The text previews Washington State's upcoming game against UNLV but never states which basketball program it is.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Owen Sullivan"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-14-1440"
+    },
+    "b68b1be96e585931": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "San Jose State football",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The whole piece is about Jeff Garcia and San Jose State football, a program outside the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "9 min read",
+      "run": "run_2026-12-14-1440"
+    },
+    "d5d9d6483649947d": {
+      "subjects": {
+        "texas-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The full text recaps Texas State women's basketball's win over Prairie View A&M that extended their record win streak.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cash Arenas"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-14-1440"
+    },
+    "d7b058294591fecb": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary names Fresno State's Bulldog football program as the subject of the segment discussing the San Juan Bowl and the Carr brothers.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-14-1440"
+    },
+    "f5e57562943fd386": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The full text recaps Washington State women's basketball's home loss to Eastern Washington in the 509 Classic.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Talyn Bell"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-14-1440"
     }
   },
   "runs": {
@@ -46315,6 +46435,43 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 26.502965799998492,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-14-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-14T14:39:34.115140+00:00",
+      "items": 8,
+      "verdict_counts": {
+        "publish": 7,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 2
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "b68b1be96e585931",
+          "source": "Mountain West Connection",
+          "phrase": "San Jose State football",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 20.780368799809366,
       "tokens": null,
       "tokens_source": null
     }
