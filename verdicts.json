@@ -39471,6 +39471,175 @@
       ],
       "extent": "4 min read",
       "run": "run_2026-12-13-1440"
+    },
+    "10a475ffb9b82f3c": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The column is an NFL playoff and betting-picks piece; its aside on the 'Go Cougs' trademark is about fan branding, not Washington State athletics.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The WSU trademark aside names the program's fanbase at some length, but it concerns a phrase dispute rather than any athletics activity, so whether it rises above mentions is a close call.",
+      "byline": [
+        "Jim Moore"
+      ],
+      "extent": "4 min read",
+      "lock": "free",
+      "run": "run_2026-12-14-0240"
+    },
+    "10e981c406353e5a": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Title and summary identify a Beavers-hosting-Ducks women's basketball live blog, which is enough to key the program and its athletics.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-14-0240"
+    },
+    "1ad2418846594d0b": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The story is a full recap of Fresno State men's basketball losing to San Francisco.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-14-0240"
+    },
+    "272274dc58a0698d": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece is a full breakdown of Gonzaga men's basketball's loss to Creighton.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "6 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-14-0240"
+    },
+    "2b5f94d763178bca": {
+      "subjects": {
+        "texas-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The story recaps Texas State men's basketball holding off North Texas.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cody Dotson"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-14-0240"
+    },
+    "3b11b3691b1b51f0": {
+      "subjects": {
+        "oregon-state/mens-soccer": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews Oregon State men's soccer's first national championship game against Marshall.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Ryland Bickley"
+      ],
+      "extent": "6 min read",
+      "run": "run_2026-12-14-0240"
+    },
+    "7fa389f342b8e4db": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A second, shorter recap of the same Oregon State women's basketball overtime win over Oregon.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Aiden Kiichle"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-14-0240"
+    },
+    "88a534410f7ddb4b": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Nevada Wolf Pack men's basketball",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "The story is about Nevada's win over Sam Houston, neither a covered school's program.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-14-0240"
+    },
+    "cc2c146347446295": {
+      "subjects": {
+        "washington-state": "about",
+        "oregon-state": "about",
+        "boise-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The mailbag's lead item is a substantive examination of Washington State and Oregon State's choice to help rebuild the Pac-12 instead of joining the Mountain West, and it later discusses Boise State's Playoff berth.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jon Wilner"
+      ],
+      "extent": "10 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-14-0240"
+    },
+    "cca51bf5a2c7c4e0": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The story recaps Washington State women's basketball's third-quarter rally to beat San Diego.",
+      "evidence_basis": "title+full-text",
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-14-0240"
+    },
+    "cd390084490e8b8e": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The story recaps Oregon State women's basketball's overtime upset of Oregon.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Aiden Kiichle"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-14-0240"
     }
   },
   "runs": {
@@ -46111,6 +46280,41 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 19.030915400013328,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-14-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-14T02:39:31.932563+00:00",
+      "items": 11,
+      "verdict_counts": {
+        "drop": 2,
+        "publish": 9
+      },
+      "hidden_per_source": {
+        "Jim Moore's Substack": 1,
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "88a534410f7ddb4b",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada Wolf Pack men's basketball",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 26.502965799998492,
       "tokens": null,
       "tokens_source": null
     }
