@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:03:53.710224+00:00",
+  "generated_at": "2026-12-15T14:04:01.231811+00:00",
   "teams": {
     "conference": [
       {
@@ -27,6 +27,20 @@
         "channel_url": "",
         "source": "Mountain West Connection",
         "id": "714690c0f46fa242",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Marquez's Moment of Magic Lifts Oregon State to Program's First-Ever National Title",
+        "link": "http://pac-12.com/news/2026/12/15/mens-soccer-marquezs-moment-of-magic-lifts-oregon-state-to-programs-first-ever-national-title.aspx",
+        "link_kind": "item",
+        "date": "2026-12-14T18:22:57+00:00",
+        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/Oregon_State_National_Champs.png\" /><br /><br />One moment of brilliance was all it took. One moment the difference Monday night on a rain-soaked pitch at First Horizon Stadium at WakeMed Soccer Park as Aidan Marquez provided some magic for the Oregon State Beavers, who captured the program's first-ever national championship in men's soccer. The 1-0 win over Marshall also marked the first national championship for the new Pac-12.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Pac-12 Conference",
+        "id": "75b60664365971eb",
         "sport": "all",
         "medium": "text"
       },
@@ -338,20 +352,6 @@
         "channel_url": "",
         "source": "Press Break",
         "id": "1e28be25b995e444",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Beavers Punch Ticket to College Cup with 2-0 Win at Indiana",
-        "link": "http://pac-12.com/news/2026/12/5/mens-soccer-beavers-punch-ticket-to-college-cup-with-2-0-win-at-indiana.aspx",
-        "link_kind": "item",
-        "date": "2026-12-04T18:28:30+00:00",
-        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/Oregon_State_PK_Celebration_Sweet_16.png\" /><br /><br />Oregon State kept it's season rolling with a 2-0 win at top-seed Indiana to punch the Beavers' ticket to the College Cup in Cary, North Carolina, for the NCAA Semifinals, kicking off on Dec. 11. This marks the second time in program history that the Beavers have reached the College Cup (2023).",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Pac-12 Conference",
-        "id": "956df89d9539d048",
         "sport": "all",
         "medium": "text"
       },
@@ -1265,6 +1265,21 @@
         "medium": "text"
       },
       {
+        "title": "Modelo CSU Basketball Show 12-14-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/7a3115b3-7451-4df4-96eb-d5c7311f5750.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-12-14T06:00:00+00:00",
+        "summary": "<p>Modelo CSU Basketball Show 12-14-26</p><p>See Privacy Policy at <a href=\"https://art19.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy</a> and California Privacy Notice at <a href=\"https://art19.com/privacy#do-not-sell-my-info\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy#do-not-sell-my-info</a>.</p>",
+        "author": "",
+        "duration": 3524,
+        "channel_url": "https://art19.com/shows/the-colorado-state-insider",
+        "source": "The Colorado State Insider",
+        "id": "f862195ef104551e",
+        "extent": "59 min",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
         "title": "Rams Fall to Arizona State in Road Matchup",
         "link": "https://csurams.com/news/2026/12/13/womens-basketball-rams-fall-to-arizona-state-in-road-matchup",
         "link_kind": "item",
@@ -1853,6 +1868,35 @@
     ],
     "Fresno State": [
       {
+        "title": "Fresno State Goes Bowling in Puerto Rico",
+        "link": "https://redwavereport.podbean.com/e/fresno-state-goes-bowling-in-puerto-rico/",
+        "link_kind": "item",
+        "date": "2026-12-15T02:49:33+00:00",
+        "summary": "<p>The boys are back just in time for the Bowl Game. Lucio Ourique and Jackson Moore take a look at the matchup and break it down for you. They also take a look at the Transfer Portal and what it means for the Bulldogs. Thank you for listening and enjoy the show. </p>",
+        "author": "",
+        "duration": 3362,
+        "channel_url": "",
+        "source": "The Red Wave Report",
+        "id": "ffdab69475fcad2b",
+        "extent": "56 min",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
+        "title": "Fresno State’s 2026 football season in pictures",
+        "link": "https://fscollegian.com/2026/12/fresno-states-2026-football-season-in-pictures/",
+        "link_kind": "item",
+        "date": "2026-12-15T02:14:30+00:00",
+        "summary": "The Fresno State football season will come to an end this Wednesday as the team will travel to Puerto Rico and battle the South Alabama Jaguars in the inaugural TransPerfect San Juan Bowl. The Bulldogs ended the regular season going 6-6 on the season and 3-4 in conference play in their inaugural season as part...",
+        "author": "Juan Cebreiros Jr, Rian Diener, Abigail Acevedo, Christian Beas, and Paloma Schu",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "93da351659b523fe",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
         "title": "Fall, Fabrega Urpina collect Pac-12 weekly honors",
         "link": "https://gobulldogs.com/news/2026/12/14/mens-basketball-fall-fabrega-urpina-collect-pac-12-weekly-honors",
         "link_kind": "item",
@@ -2166,20 +2210,6 @@
         "channel_url": "",
         "source": "The Collegian",
         "id": "a9515a18edbebe4b",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Bulldogs sink Matadors, overcome slow start",
-        "link": "https://fscollegian.com/2026/12/bulldogs-sink-matadors-overcome-slow-start/",
-        "link_kind": "item",
-        "date": "2026-12-10T21:25:48+00:00",
-        "summary": "After trailing by eight points early in the first half, the Fresno State men’s basketball team found its rhythm from beyond the arc to defeat Cal State Northridge (CSUN) 89-75 on Wednesday, Dec. 9, at the Save Mart Center. The Bulldogs improved to 8-3 on the season behind five double-digit scoring performances and a dominant...",
-        "author": "Paloma Schuller, Enterprise Sports Editor",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "3df6c14dee882645",
         "sport": "all",
         "medium": "text"
       },
@@ -3691,6 +3721,62 @@
     ],
     "Oregon State": [
       {
+        "title": "Last-second layup puts Beavers over the edge vs. Arizona State",
+        "link": "https://www.oregonlive.com/beavers/2026/12/josiah-lake-iis-last-second-layup-sends-oregon-state-past-arizona-state.html",
+        "link_kind": "item",
+        "date": "2026-12-15T07:20:44+00:00",
+        "summary": "A highly competitive game, played mostly within two scores, came down to Josiah Lake II making a game-winning layup with 2.2 seconds to go.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "25e1595554b0bd23",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Lake's Late Layup Lifts Beavers Past Arizona State, 83-81",
+        "link": "https://osubeavers.com/news/2026/12/14/mens-basketball-lakes-late-layup-lifts-beavers-past-arizona-state-83-81",
+        "link_kind": "item",
+        "date": "2026-12-15T05:28:00+00:00",
+        "summary": "<img alt=\"Josiah Lake II\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/14/2nd-7.jpg\" /><br /><br />CORVALLIS, Ore. – Josiah Lake II scored on a layup with two seconds remaining to lift Oregon State to an 83-81 win over Arizona State on Monday at Gill Coliseum.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "08d0f226e7d97113",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Oregon State men’s soccer wins first-ever national championship",
+        "link": "https://dailybaro.orangemedianetwork.com/34061/daily-barometer-sports/daily-barometer-sports-mens-soccer/oregon-state-mens-soccer-wins-first-ever-national-championship/",
+        "link_kind": "item",
+        "date": "2026-12-15T03:35:11+00:00",
+        "summary": "It came down to Aidan Marquez versus four defenders. And Marquez won. With less than five minutes remaining in Monday’s men’s soccer national championship game and the score still tied 0-0, the Oregon State forward stole the ball on the Beavers’ side of the field. He raced toward the opposing goal on a slick field...",
+        "author": "Ryland Bickley, Sports Writer",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "2ba891f7f46003c5",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Beavers capture Oregon State's first national soccer title",
+        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-wins-its-first-national-soccer-title.html",
+        "link_kind": "item",
+        "date": "2026-12-15T02:17:09+00:00",
+        "summary": "The Oregon State men's soccer team took home the program's first national title against Marshall.",
+        "author": "Scott Sepich",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "4a16e07ac937afbc",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Protege takes on mentor as Justin Joyner, Oregon State welcome Randy Bennett’s Arizona State",
         "link": "https://www.oregonlive.com/beavers/2026/12/protege-takes-on-mentor-as-justin-joyner-oregon-state-welcome-randy-bennetts-arizona-state.html",
         "link_kind": "item",
@@ -4171,20 +4257,6 @@
         "medium": "text"
       },
       {
-        "title": "Oregon State heads to San Diego for revived Poinsettia Bowl",
-        "link": "https://www.oregonlive.com/beavers/2026/12/poinsettia-bowl-returns-with-oregon-state-facing-stanford-after-10-year-break.html",
-        "link_kind": "item",
-        "date": "2026-12-08T13:03:26+00:00",
-        "summary": "The San Diego-based bowl game’s hiatus lasted 10 years, but with the LA Bowl among the games that elected to cease operations after last season, the Poinsettia filled a void for the Pac-12",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "0c3593294741920b",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Power of the Unit Episode 2: Piece By Piece",
         "link": "https://osubeavers.com/news/2026/12/7/mens-basketball-power-of-the-unit-episode-2-piece-by-piece",
         "link_kind": "item",
@@ -4253,20 +4325,6 @@
         "source": "Oregon State Athletics",
         "id": "391de6b77e13a8df",
         "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Jenna Villa puts on showcase, Beavers upset BYU",
-        "link": "https://dailybaro.orangemedianetwork.com/34013/daily-barometer-sports/daily-barometer-sports-womens-basketball/jenna-villa-showcases-beavers-upset-over-byu/",
-        "link_kind": "item",
-        "date": "2026-12-07T06:18:47+00:00",
-        "summary": "Every great game needs a villain, and for Brigham Young University, her name was Jenna Villa. Fans, players, and coaches knew it would be a tough game. Bookmakers placed Oregon State at +200 underdogs. BYU came in with a 9-1 record to the Dec. 5 matchup. But against all the odds, the Oregon State women’s...",
-        "author": "Cuauhtemoc Newburg, Sports Writer",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Barometer",
-        "id": "fdeb4897dcf8dc8e",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -4466,20 +4524,6 @@
         "extent": "58 min",
         "sport": "football",
         "medium": "audio"
-      },
-      {
-        "title": "Beavers Return Home to Take on Panthers",
-        "link": "https://osubeavers.com/news/2026/11/27/mens-basketball-beavers-return-home-to-take-on-panthers",
-        "link_kind": "item",
-        "date": "2026-11-27T20:34:00+00:00",
-        "summary": "<img alt=\"Team\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/27MBB_vsEast_Texas__Team_02284.jpg\" /><br /><br />THE GAME: Oregon State will return to Gill Coliseum to take on Milwaukee Sunday morning at 11:30 a.m.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "271b52fdec2b3977",
-        "sport": "mbb",
-        "medium": "text"
       },
       {
         "title": "Oregon State Looks To Clinch a Bowl Spot With Two Games Left",
@@ -7449,6 +7493,23 @@
     ],
     "Washington State": [
       {
+        "title": "WSU football scores big recruiting win, re-signing Isaiah Hung for 2027",
+        "link": "https://www.seattletimes.com/sports/wsu-cougar-football/wsu-football-scores-big-recruiting-win-re-signing-isaiah-hung-for-2027/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
+        "link_kind": "item",
+        "date": "2026-12-15T02:45:54+00:00",
+        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/12/12142026_tzr_tzr_183909.jpg?d=1200x630\"><br/>One of WSU football's burgeoning stars has agreed to return for the 2027 season, a major recruiting win for coach Kirby Moore and the Cougars.",
+        "author": "Greg Woods",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Seattle Times",
+        "id": "8d89b7250a2b55d5",
+        "sport": "football",
+        "medium": "text",
+        "also": [
+          "The Spokesman-Review"
+        ]
+      },
+      {
         "title": "Cougar Basketball Replay (WSU vs. UNLV) 12-12-26",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/25b3ba1a-4b8c-4053-8ef3-e46c4b678afb.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
         "link_kind": "enclosure",
@@ -7462,6 +7523,62 @@
         "extent": "3h 7m",
         "sport": "all",
         "medium": "audio"
+      },
+      {
+        "title": "WSU WBB: Highlights at San Diego | 12/13/26",
+        "link": "https://wsucougars.com/news/2026/12/13/wsu-wbb-highlights-at-san-diego-121326-1",
+        "link_kind": "item",
+        "date": "2026-12-14T00:49:53+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "2fb0d493e7dbde72",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Dominant Second Half Lifts Cougars Over San Diego, 58-40",
+        "link": "https://wsucougars.com/news/2026/12/13/dominant-second-half-lifts-cougars-over-san-diego-58-40",
+        "link_kind": "item",
+        "date": "2026-12-14T00:20:08+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "e4ca25eaafd9ad2c",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "WSU WBB: Highlights at San Diego | 12/13/26",
+        "link": "https://wsucougars.com/news/2026/12/13/wsu-wbb-highlights-at-san-diego-121326",
+        "link_kind": "item",
+        "date": "2026-12-13T23:46:59+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "6ef3771d0e9fa886",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "WSU WBB: Kamie Ethridge | San Diego Postgame | 12/13/26",
+        "link": "https://wsucougars.com/news/2026/12/13/wsu-wbb-kamie-ethridge-san-diego-postgame-121326",
+        "link_kind": "item",
+        "date": "2026-12-13T23:20:11+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "a2f66beb298a29da",
+        "sport": "wbb",
+        "medium": "text"
       },
       {
         "title": "Cougs drop the 509 Classic at home",
@@ -7727,7 +7844,7 @@
         "link": "http://www.spokesman.com/stories/2026/dec/11/tracking-which-washington-state-players-are-coming/",
         "link_kind": "item",
         "date": "2026-12-11T00:00:00+00:00",
-        "summary": "<p>PULLMAN — At Washington State and across the college football landscape, it’s transfer portal season.</p><p>The portal doesn&#8217;t open until Jan. 4, but with regular seasons over across the country, players are beginning to announce their plans to enter.</p><p>Below is a live tracker of Cougs in the portal. First is a list of the names, and further down are capsules on each player and their backgrounds. It’s being updated to reflect each player who enters the portal and each player who commits to the program.</p><p>It’s important to keep this in mind: Players can choose to withdraw their names from the portal. It&#8217;s likely that the players listed below have played their final snaps at WSU, but it’s no guarantee.</p><p><strong>Outgoing (13)</strong></p><p>Jaylen Thomas, safety, rs-so.</p><p>DJ Warner, LB, junior</p><p>Sone Falealo, OL, rs-so.</p><p>Jshawn Frausto-Ramos, safety, rs-jr.</p><p>Jay Porter, WR, jr.</p><p>CJ Solis-Lumar, CB, so.</p><p>Jevon Walker, WR, jr.</p><p>Jorden Cunningham, OL, rs-fr.</p><p>Josh Lijesen, P, rs-so.</p><p>Erimus Wright, LB, rs-fr.</p><p>Jeremy Sousa, LS, jr.</p><p>Tank Hawkins, WR, rs-so.</p><p>Ryan McKendry, WR, so.</p><p><strong>Incoming (0)</strong></p><h2><strong style=\"font-size: 1.17em;\">Outgoing</strong></h2><h3><strong>Dec. 14</strong></h3><p><strong>CJ Solis-Lumar, CB</strong></p><p>A former transfer from FCS Cal Poly, Solis-Lumar made some noise at the beginning of the season, playing as many as 31 snaps, which came at Kansas State. He enjoyed something of a middling role in the second half of the season, though, and he totaled 15 tackles (one for loss) to pair with three pass breakups in one season with the Cougars.</p><h3><strong>Dec. 13</strong></h3><p><strong>Jshawn Frausto-Ramos, safety</strong></p><p>Last winter, Frausto-Ramos&#8217; acquisition was met with some noise considering he had previously played at Stanford and Arizona, but he didn&#8217;t make the same kind of impact at WSU. He played just 10 snaps in two games on defense in his one season at Washington State.</p><h3><strong>Dec. 12</strong></h3><p><strong>Tank Hawkins Jr., WR</strong></p><p>After transferring from the SEC&#8217;s Florida last winter, Hawkins amounted to one of WSU&#8217;s splashiest acquisitions of the offseason, but for a variety of reasons, his production didn&#8217;t quite add up to the hype. Hawkins played in all 12 games and started three, hauling in 34 catches for 190 yards this season.</p><p>Hawkins also returned three punts for 71 yards and one touchdown, which came in a blowout win over FCS Duquesne in September. With WSU veteran receiver Tony Freeman sidelined almost the entire year with a torn ACL, Hawkins had a chance to expand his role, but it became clear he wasn&#8217;t as polished a receiver as his counterpart.</p><p><strong>Ryan McKendry, WR</strong></p><p>McKendry, a former junior college transfer, never got on the field in his one season at WSU. He sustained an injury early in fall camp, and he was never healthy enough to make an impact in the Cougars&#8217; receiver corps.</p><p><strong>Jay Porter, WR</strong></p><p>A junior walk-on, Porter played only eight snaps of offense in his one season at WSU.</p><p><strong>Jevon Walker, WR</strong></p><p>Also a junior walk-on, Walker never saw the field in his one season on the Palouse.</p><h3><strong>Dec. 11</strong></h3><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>Jaylen Thomas, safety</strong></a></p><p>A former transfer from San Jose State, Thomas started all 12 games and totaled five interceptions, becoming the first Cougar defender to reach that single-season total in 13 years. Thomas was named an All Pac-12 First Team selection at both safety and punt returner, where he returned one punt for a touchdown against FCS Duquesne in September, underscoring the versatility and reliability he brought to coach Kirby Moore’s team.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>DJ Warner, LB</strong></a></p><p>Warner started 11 of 12 games in his one season at WSU, totaling 41 tackles (2 for loss) and 0.5 sacks. After starting his career at Kansas, transferring to SMU and taking his talents to WSU last winter, Warner enjoyed a big role in the first several weeks of the season. He played as many as 67 snaps in two games each. He regularly cleared the 50 snaps mark, a remarkable turn for an edge rusher turned linebacker.</p><p>But in the season’s last quarter or so, Warner’s playing time began to dip. He didn’t reach 40 snaps in any of the Cougars’ final three games of the season, including a season-low 20 snaps in the season finale against San Diego State.</p><p><strong>Erimus Wright, LB</strong></p><p>A class of 2025 prospect, Wright played 37 snaps on special teams this season, but he never got on the field as a linebacker in his two years at WSU. He had a bright future with the Cougars, but because of the team&#8217;s LB depth chart this fall, he was a bit away from playing time.</p><p><strong>Jeremy Sousa, LS</strong></p><p>A former JUCO transfer, Sousa never saw the field in his one season at WSU.</p><h3><strong>Dec. 9</strong></h3><p><strong>Josh Lijesen, punter</strong></p><p>A former transfer from Diablo Valley College and Laney College, Lijesen did not record any punts in his one season at WSU. He posted just one snap this season.</p><h3><strong>Dec. 8</strong></h3><p><strong>Sone Falealo, OL</strong></p><p>A former transfer from nearby Idaho, Falealo played only 23 total snaps of offense in his two seasons at WSU, underscoring the fact that he was a little ways away from playing time. Listed at 6-foot-6 and 290 pounds, Falealo has the tools and potential, but it didn&#8217;t come together for him at WSU.</p><h3><strong>Dec. 7</strong></h3><p><strong>Jorden Cunningam, OL</strong></p><p>In two seasons at WSU, Cunningham never saw the field.</p>",
+        "summary": "<p>PULLMAN — At Washington State and across the college football landscape, it’s transfer portal season.</p><p>The portal doesn&#8217;t open until Jan. 4, but with regular seasons over across the country, players are beginning to announce their plans to enter.</p><p>Below is a live tracker of Cougs in the portal. First is a list of the names, and further down are capsules on each player and their backgrounds. It’s being updated to reflect each player who enters the portal and each player who commits to the program.</p><p>It’s important to keep this in mind: Players can choose to withdraw their names from the portal. It&#8217;s likely that the players listed below have played their final snaps at WSU, but it’s no guarantee.</p><p><strong>Outgoing (16)</strong></p><p>Jaylen Thomas, safety, rs-so.</p><p>DJ Warner, LB, junior</p><p>Sone Falealo, OL, rs-so.</p><p>Jshawn Frausto-Ramos, safety, rs-jr.</p><p>Jay Porter, WR, jr.</p><p>CJ Solis-Lumar, CB, so.</p><p>Jevon Walker, WR, jr.</p><p>Cash Landau, TE, rs-fr.</p><p>Jorden Cunningham, OL, rs-fr.</p><p>Josh Lijesen, P, rs-so.</p><p>Erimus Wright, LB, rs-fr.</p><p>Jeremy Sousa, LS, jr.</p><p>Tank Hawkins, WR, rs-so.</p><p>Ryan McKendry, WR, so.</p><p>Gaylon McNeal, safety, rs-fr.</p><p>Malijah Tucker, DE, rs-fr.</p><p><strong>Incoming (0)</strong></p><h2><strong style=\"font-size: 1.17em;\">Outgoing</strong></h2><h3><strong>Dec. 14</strong></h3><p><strong>CJ Solis-Lumar, CB</strong></p><p>A former transfer from FCS Cal Poly, Solis-Lumar made some noise at the beginning of the season, playing as many as 31 snaps, which came at Kansas State. He enjoyed something of a middling role in the second half of the season, though, and he totaled 15 tackles (one for loss) to pair with three pass breakups in one season with the Cougars.</p><p><strong>Cash Landau, TE</strong></p><p>In two seasons at WSU, Landau made some nice plays in spring ball and fall camp, but he never saw the field in a game setting.</p><p><strong>Malijah Tucker, DE</strong></p><p>In two seasons at WSU, Tucker saw the field on just two occasions, both of which came in 2025.</p><p><strong>Gaylon McNeal, safety</strong></p><p>In his two seasons as a Cougar, McNeal played just one snap of special teams, which came in 2025.</p><h3><strong>Dec. 13</strong></h3><p><strong>Jshawn Frausto-Ramos, safety</strong></p><p>Last winter, Frausto-Ramos&#8217; acquisition was met with some noise considering he had previously played at Stanford and Arizona, but he didn&#8217;t make the same kind of impact at WSU. He played just 10 snaps in two games on defense in his one season at Washington State.</p><h3><strong>Dec. 12</strong></h3><p><strong>Tank Hawkins Jr., WR</strong></p><p>After transferring from the SEC&#8217;s Florida last winter, Hawkins amounted to one of WSU&#8217;s splashiest acquisitions of the offseason, but for a variety of reasons, his production didn&#8217;t quite add up to the hype. Hawkins played in all 12 games and started three, hauling in 34 catches for 190 yards this season.</p><p>Hawkins also returned three punts for 71 yards and one touchdown, which came in a blowout win over FCS Duquesne in September. With WSU veteran receiver Tony Freeman sidelined almost the entire year with a torn ACL, Hawkins had a chance to expand his role, but it became clear he wasn&#8217;t as polished a receiver as his counterpart.</p><p><strong>Ryan McKendry, WR</strong></p><p>McKendry, a former junior college transfer, never got on the field in his one season at WSU. He sustained an injury early in fall camp, and he was never healthy enough to make an impact in the Cougars&#8217; receiver corps.</p><p><strong>Jay Porter, WR</strong></p><p>A junior walk-on, Porter played only eight snaps of offense in his one season at WSU.</p><p><strong>Jevon Walker, WR</strong></p><p>Also a junior walk-on, Walker never saw the field in his one season on the Palouse.</p><h3><strong>Dec. 11</strong></h3><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>Jaylen Thomas, safety</strong></a></p><p>A former transfer from San Jose State, Thomas started all 12 games and totaled five interceptions, becoming the first Cougar defender to reach that single-season total in 13 years. Thomas was named an All Pac-12 First Team selection at both safety and punt returner, where he returned one punt for a touchdown against FCS Duquesne in September, underscoring the versatility and reliability he brought to coach Kirby Moore’s team.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>DJ Warner, LB</strong></a></p><p>Warner started 11 of 12 games in his one season at WSU, totaling 41 tackles (2 for loss) and 0.5 sacks. After starting his career at Kansas, transferring to SMU and taking his talents to WSU last winter, Warner enjoyed a big role in the first several weeks of the season. He played as many as 67 snaps in two games each. He regularly cleared the 50 snaps mark, a remarkable turn for an edge rusher turned linebacker.</p><p>But in the season’s last quarter or so, Warner’s playing time began to dip. He didn’t reach 40 snaps in any of the Cougars’ final three games of the season, including a season-low 20 snaps in the season finale against San Diego State.</p><p><strong>Erimus Wright, LB</strong></p><p>A class of 2025 prospect, Wright played 37 snaps on special teams this season, but he never got on the field as a linebacker in his two years at WSU. He had a bright future with the Cougars, but because of the team&#8217;s LB depth chart this fall, he was a bit away from playing time.</p><p><strong>Jeremy Sousa, LS</strong></p><p>A former JUCO transfer, Sousa never saw the field in his one season at WSU.</p><h3><strong>Dec. 9</strong></h3><p><strong>Josh Lijesen, punter</strong></p><p>A former transfer from Diablo Valley College and Laney College, Lijesen did not record any punts in his one season at WSU. He posted just one snap this season.</p><h3><strong>Dec. 8</strong></h3><p><strong>Sone Falealo, OL</strong></p><p>A former transfer from nearby Idaho, Falealo played only 23 total snaps of offense in his two seasons at WSU, underscoring the fact that he was a little ways away from playing time. Listed at 6-foot-6 and 290 pounds, Falealo has the tools and potential, but it didn&#8217;t come together for him at WSU.</p><h3><strong>Dec. 7</strong></h3><p><strong>Jorden Cunningam, OL</strong></p><p>In two seasons at WSU, Cunningham never saw the field.</p>",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -9580,20 +9697,6 @@
         "channel_url": "",
         "source": "The Seattle Times",
         "id": "73e4391c8a862972",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "WSU RB rotations tilting, Kirby Moore clarifies 'good luck with that' comment and more | Notebook",
-        "link": "http://www.spokesman.com/stories/2026/nov/24/rb-rotations-tilting-kirby-moore-clarifies-good-lu/",
-        "link_kind": "item",
-        "date": "2026-11-24T00:00:00+00:00",
-        "summary": "<p>PULLMAN – As Washington State barrels toward the end of coach Kirby Moore’s debut season, preparing to host San Diego State this weekend for the season finale, a few patterns are cementing themselves in the Cougars’ offense.</p><p> That includes  the running back position where things are tilting in the direction of Kirby Vorhees, who has earned 30-plus offensive snaps each of the last six games. Meanwhile, redshirt sophomore Maxwell Woods has seen his tally hover in the teens in the same span.</p><p>In the Cougs’ last outing, a 42-14 defeat to Texas State last weekend, Vorhees was on the field for 44 snaps, Woods for just 19. Vorhees turned in 55 yards on 12 carries, while Woods turned four carries into 24 yards.</p><p>“I think sometimes when you’re playing with tempo, the same guy at times can be on the field there for a few more snaps. I do think we’d probably want a little bit better balance there,” Moore said. “Sometimes things are happening fast with personnels. Both of those guys made plays on Saturday, and they’re both gonna make more plays here this week and be a part of the offensive plan.”</p><p>It’s been a topic worth monitoring in recent weeks because the Cougars’ rushing attack is showing signs of life. Earlier this month, WSU set a program record with 535 rushing yards in a historic win over Colorado State. In that one, Vorhees and Woods each cleared the 100-yard mark, an equally monumental milestone for the tailbacks – whose rushing offense had otherwise left a lot to be desired.</p><p>Plus, in Saturday’s game, both looked sharp. Vorhees ripped off two rushes of 10-plus yards, and Woods covered 16 yards combined on his first two rushes. But as the game wore on, the Cougs’ offense was mired in mistakes and penalties, taking away opportunities for Woods and Vorhees to make their mark on the game.</p><!--[embed id=12537]--><h3>Moore clarifies ‘good luck with that’ remark</h3><p>After WSU’s loss to Texas State, Moore was making his opening statement when he delivered this comment: “Second drive, we get a first down. We get a penalty, first-and-20. Good luck with that.”</p><p>On the play in question, WSU left tackle Jaylin Caldwell was whistled for holding on a second-down play, wiping away a 17-yard completion from quarterback Owen Eshelman to receiver Branden Ganashamoorthy. That set the Cougars back to second-and-20, and three plays later, punter Max Dean’s kick was blocked.</p><p>The comment made waves among WSU fans, who were concerned that Moore didn’t appear to have confidence in his team digging itself out of a hole.</p><p>“I think I misspoke on that,” Moore said on Monday. “It was second-and-10, and I think we had the completion there on  the bigger intermediate, so it was second-and-20. I think anywhere in college football, second-and-20, the percentages are in the defense’s favor, and so there’s just naturally some challenges with that in terms of creating chunk plays.</p><p>“I’ve got a ton of confidence in our guys, their energy and effort. Obviously, there was execution flaws there on Saturday. Some of those, you gotta give Texas State credit, and then some of those were self-inflicted for sure, whether it was earlier, when it was when we’re crossing the 50 and we shot ourselves in the foot, and then you get behind the sticks.”</p><!--[embed id=12538]--><h3>Moore finding his groove in game management</h3><p>As he wraps up his first year as a head coach, Moore is still finding his footing in the game management department, still trying to find a balance between going for it at the end of halves or playing it safe.</p><p>“I think naturally, when the head coach is involved in one side of the ball a little bit more, the coordinators are naturally able to call timeouts,” Moore said. “So if there’s something specifically that Coach (Trent) Bray or Coach (Derek) Sage need a certain look, they’re able to call timeouts. That’s been a change.</p><p>“From a clock standpoint, there’s the book, and we have some people within the football program who are upstairs, keeping track of when we should be calling timeouts. When we might have two downs from an offensive standpoint, or being ready defensively for someone to have two downs. So there’s a lot of communication, whether it’s the people upstairs or with the coordinators on the field.”</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "4f64e0e31b64e083",
         "sport": "football",
         "medium": "text"
       },
