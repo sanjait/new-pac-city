@@ -39760,6 +39760,257 @@
       ],
       "extent": "3 min read",
       "run": "run_2026-12-14-1440"
+    },
+    "08dc602efca7b75e": {
+      "subjects": {
+        "utah-state/mens-basketball": "about",
+        "colorado-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Weekly Pac-12 basketball honors go to a named Utah State player, a named Colorado State player, and a third from 'the Bulldogs.'",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The third honoree's team is given only as 'the Bulldogs,' which fits Gonzaga or Fresno State; inferred Gonzaga since it, not Fresno State, was named among the season's leading teams in the intro.",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-15-0243"
+    },
+    "248fd24daad5dc1c": {
+      "subjects": {
+        "conference": "about",
+        "utah-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "about",
+        "oregon-state/mens-basketball": "about",
+        "texas-state/mens-basketball": "about",
+        "colorado-state/mens-basketball": "about",
+        "boise-state/mens-basketball": "about",
+        "washington-state/mens-basketball": "about",
+        "fresno-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The Wilner Hotline power-rankings column assesses all nine Pac-12 basketball teams, framed around the conference's overall depth.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jon Wilner"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-15-0243"
+    },
+    "3561ba12f1fe947d": {
+      "subjects": {
+        "gonzaga/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "In-depth feature on the Gonzaga women's basketball team's season, rotation, and metrics, built on coach and player interviews.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Lee"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-15-0243"
+    },
+    "4d42b26f47988fb0": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Headline and summary establish an Oregon State soccer team playing tonight's College Cup championship, though the gender isn't stated.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-15-0243"
+    },
+    "5b1b10b8c98badc8": {
+      "subjects": {
+        "colorado-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A dedicated paragraph covers Colorado State's hire of Brent Vigen as football head coach.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-15-0243"
+    },
+    "65f07dd85195b332": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Full report on Gonzaga's shrinking AP Top 25 vote total after its loss to Creighton.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-15-0243"
+    },
+    "714690c0f46fa242": {
+      "subjects": {
+        "conference": "about",
+        "oregon-state/football": "about",
+        "boise-state/football": "about",
+        "san-diego-state/football": "about",
+        "washington-state/football": "about",
+        "fresno-state/football": "about",
+        "colorado-state/football": "about",
+        "texas-state/football": "about",
+        "utah-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Pac-12 December football recruiting-class rankings list and tier eight of the nine conference schools individually.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-15-0243"
+    },
+    "745908de11b3c4c2": {
+      "subjects": {
+        "conference": "about",
+        "utah-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "about",
+        "oregon-state/mens-basketball": "about",
+        "boise-state/mens-basketball": "about",
+        "texas-state/mens-basketball": "about",
+        "colorado-state/mens-basketball": "about",
+        "fresno-state/mens-basketball": "about",
+        "washington-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Power rankings give each of the nine Pac-12 men's basketball teams its own dedicated write-up.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-15-0243"
+    },
+    "84d2eb15b7c5c02f": {
+      "subjects": {
+        "fresno-state": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish a Fresno State athletics figure's Ring of Honor induction, though the sport isn't stated.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-15-0243"
+    },
+    "8c21a01a12b3cb82": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of the Fresno State women's basketball team's 102-54 win over Grambling State.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-15-0243"
+    },
+    "96fa854d4474d9ee": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Title and summary establish Oregon State football player Jesse Legree's AP All-American honor.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-15-0243"
+    },
+    "9a9a7c2022c9d959": {
+      "subjects": {
+        "utah-state/womens-volleyball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Season recap of Utah State volleyball's turnaround from an 0-8 start to a near miss at the Pac-12 tournament.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mark Greenwood"
+      ],
+      "extent": "54 min read",
+      "run": "run_2026-12-15-0243"
+    },
+    "df923aba7c09be30": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Washington State's win over UNLV gets a dedicated paragraph in this Mountain West basketball power-rankings roundup.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-15-0243"
+    },
+    "e2970da13f05b0a0": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Headline and summary establish an Oregon State basketball matchup preview, via coach Justin Joyner's basketball background, though the gender isn't stated.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-15-0243"
+    },
+    "fdafd9adb6578c67": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "All three honored players, and the other teams mentioned, belong to Mountain West schools outside the nine covered programs.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-15-0243"
     }
   },
   "runs": {
@@ -46472,6 +46723,36 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 20.780368799809366,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-15-0243": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-15T02:39:47.468048+00:00",
+      "items": 15,
+      "verdict_counts": {
+        "publish": 14,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 3
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 30.890879900194705,
       "tokens": null,
       "tokens_source": null
     }
