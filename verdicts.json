@@ -40301,6 +40301,105 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-16-0241"
+    },
+    "2be506185b77b06d": {
+      "subjects": {
+        "boise-state/football": "about",
+        "colorado-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The podcast's description names Boise State's CFP matchup preview and Colorado State's new head coaching hire as two of its substantive segments.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-16-1440"
+    },
+    "310d7992daa097da": {
+      "subjects": {},
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "A column arguing whether bowl season still matters, naming only non-covered teams (New Mexico, Notre Dame, Ohio State, North Dakota State) with no covered program as subject or substantial figure.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Dan Allison"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-16-1440"
+    },
+    "9f0c301f8370a087": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Fresno State's San Juan Bowl matchup against South Alabama is previewed in depth, with rosters, stats, and a final score prediction.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Chase Dulude",
+        "Mike Wittmann"
+      ],
+      "extent": "7 min read",
+      "run": "run_2026-12-16-1440"
+    },
+    "cce97ec4dc21c8c3": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The survey question is entirely about whether Boise State covers the spread in its CFP game against Texas.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Could also be read as a preview rather than news, since it looks forward to the CFP game, but it is a one-question fan poll rather than analysis.",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-16-1440"
+    },
+    "eb6c938d42de5575": {
+      "subjects": {
+        "boise-state/football": "about",
+        "texas-state/football": "about",
+        "oregon-state/football": "about",
+        "san-diego-state/football": "about",
+        "fresno-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The round-up previews each Mountain West and Pac-12 bowl game, giving Boise State, Texas State, Oregon State, San Diego State and Fresno State each their own rated matchup section.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Five of the nine covered schools appear, each with substantial individual treatment; whether that counts as 'most' for also tagging conference is a close call, resolved here as not quite most.",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-16-1440"
+    },
+    "f3672303f642fb37": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The profile is about New Mexico's new head football coach; New Mexico is not one of the nine covered schools and no covered program figures substantively.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Roger A Holien"
+      ],
+      "extent": "10 min read",
+      "run": "run_2026-12-16-1440"
     }
   },
   "runs": {
@@ -47091,6 +47190,36 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 30.534025199711323,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-16-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-16T14:39:14.134754+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "publish": 4,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [
+        {
+          "id": "f3672303f642fb37",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 9.749541299883276,
       "tokens": null,
       "tokens_source": null
     }
