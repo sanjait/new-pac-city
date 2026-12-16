@@ -40086,6 +40086,221 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-15-1440"
+    },
+    "21be2fcc8a7e3a94": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The full text previews Fresno State's Transperfect San Juan Bowl matchup against South Alabama.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jacob Velasco"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-16-0241"
+    },
+    "42769960c4328f86": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The byline column's summary frames Oregon State's across-sports momentum this week as its subject, without naming a single program.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Bill Oram"
+      ],
+      "run": "run_2026-12-16-0241"
+    },
+    "4e2415a7c0bf6aeb": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The full text reports WSU quarterback Caden Pinnick's expected entry into the transfer portal.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-16-0241"
+    },
+    "79f766b50570f863": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The full text is an analysts' opinion-driven breakdown of Gonzaga's loss to Creighton and the matchup ahead against Michigan State.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The piece mixes recap of the Creighton loss with a preview of Michigan State, but its opinion-heavy podcast-excerpt format reads more as commentary than straight reporting.",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-16-0241"
+    },
+    "8182a473a2545cc4": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The full text reports Fresno State center Baye Fall's Pac-12 Defensive Player of the Week honor with supporting stats.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-16-0241"
+    },
+    "8289de19804e0b79": {
+      "subjects": {
+        "oregon-state/mens-soccer": "about",
+        "utah-state": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full text confirms Oregon State's soccer national title win over Marshall and the summary treats Utah State basketball's near-perfect run as the other headline subject.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Utah State's basketball results are given full-subject treatment in the summary but the body text available does not state men's or women's, so the key is left at the department level.",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-16-0241"
+    },
+    "837aadf5611b5b6c": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary establish a bobblehead commemorating Oregon State's first NCAA soccer national championship, though they do not state men's or women's.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-16-0241"
+    },
+    "8d687517cdc42537": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The headline and summary name both Beaver quarterbacks planned to play in the Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-16-0241"
+    },
+    "8eee0cfb6b202b91": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about",
+        "oregon-state/mens-soccer": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The full text recaps Oregon State men's basketball's game-winning layup over Arizona State and gives a substantive paragraph plus coach quote to the men's soccer title.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The soccer title gets a full paragraph and a coach quote but is secondary to the basketball recap, making involves versus mentions a close call.",
+      "unrecognized": [],
+      "byline": [
+        "Aiden Kiichle"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-16-0241"
+    },
+    "abfd91e392ca2be4": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The full text reports Fresno State guard Roger Fabrega's Pac-12 Freshman of the Week honor with supporting stats.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-16-0241"
+    },
+    "bd99837a6166e7d6": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The headline and summary preview Oregon State's Poinsettia Bowl matchup against Stanford.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-16-0241"
+    },
+    "e9cbb6ad9275793c": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary report Jesse Legree's consensus All-American honor for Oregon State football.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-16-0241"
+    },
+    "fc78765a73497176": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The full text reports WSU hiring Robb Akey as associate head coach and edges coach for its football program.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-16-0241"
+    },
+    "ff8309e9d762928f": {
+      "subjects": {
+        "oregon-state/football": "about",
+        "boise-state/football": "about",
+        "fresno-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The digest gives real treatment to Oregon State's AP All-American honoree and Boise State's playoff preview, with Fresno State's bowl matchup noted as a scheduling item.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-16-0241"
     }
   },
   "runs": {
@@ -46852,6 +47067,30 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 12.685380500275642,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-16-0241": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-16T02:39:30.269270+00:00",
+      "items": 14,
+      "verdict_counts": {
+        "publish": 14
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 5
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 30.534025199711323,
       "tokens": null,
       "tokens_source": null
     }
