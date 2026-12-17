@@ -40400,6 +40400,252 @@
       ],
       "extent": "10 min read",
       "run": "run_2026-12-16-1440"
+    },
+    "0285e7439df0339b": {
+      "subjects": {
+        "boise-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Among dozens of former Mountain West players in the CFP, three entries give real 2026-season performance detail on players now on Boise State's roster.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Each Boise State entry is only a sentence or two within a much longer roundup of players at non-covered schools, so whether that counts as figuring substantively rather than mentions is close.",
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "6 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "111f9881f3c98096": {
+      "subjects": {
+        "san-diego-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps San Diego State men's basketball's win over Montana State in detail.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jason Testa"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "12cf20ace3e2a6d8": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The column argues the transfer portal is unfair to Group of Six conferences generally, with the Aztecs named only once in a subhead and never returned to in the body.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "San Diego State is named in the subhead as suffering transfer losses, but the body gives only conference-wide statistics and never discusses the Aztecs specifically, so whether that one mention rises to involvement is a close call.",
+      "byline": [
+        "Jeffrey Carter"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "35eebf32657c4ca2": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "It is a game-time, TV and odds preview of Fresno State's San Juan Bowl matchup.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "3ee030a75db74ca0": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece reports Washington State football hiring Robb Akey as associate head coach.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "433e8dedbb5ddfe5": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish two named Oregon State football players' medical-clearance status for the Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-17-0242"
+    },
+    "6296becb0251d02a": {
+      "subjects": {
+        "texas-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps Texas State women's basketball beating UTSA to stay undefeated.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Luke Landa"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "677cf52d266962da": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary together establish this is about whether two named Oregon State football players will return for 2027.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-17-0242"
+    },
+    "7bc717c1f437490e": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish that an Oregon State football player accepted an invite to the Shrine Bowl.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-17-0242"
+    },
+    "807058eb1a176627": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The whole piece analyzes Gonzaga men's basketball's 3-point shooting and defense problems this season.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "6 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-17-0242"
+    },
+    "8ec914d100dcd333": {
+      "subjects": {
+        "colorado-state/mens-basketball": "involves",
+        "washington-state": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "This digest reports Jevin Muniz's return to Colorado State basketball and Caden Pinnick's departure from Washington State into the transfer portal.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The Pinnick item names no sport, so keying it at all, even at the department level, is a close call rather than a confident inference.",
+      "byline": [
+        "Adam Evarts"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "903a4ce00866f7b1": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The roundup covers several former Washington State basketball players' current NBA performance, which is in-scope coverage of alumni.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Ibrahim Daniel"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "ba00f792564c59da": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The roundup covers several former Washington State football players' current NFL performance, which is in-scope coverage of alumni.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Ibrahim Daniel"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "c638a8323ebdfb77": {
+      "subjects": {
+        "colorado-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The piece argues a view on whether Colorado State's hire of Brent Vigen as football coach will finally break its coaching-search pattern.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-17-0242"
+    },
+    "d9ac9d783ec0cc03": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish an Oregon State football receiver's fourth All-American honor.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-17-0242"
+    },
+    "da69a4e8816f0de3": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Air Force",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece is entirely about Mike Thiessen leaving Air Force to become San Jose State's offensive coordinator, and neither school is one of the nine.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-17-0242"
     }
   },
   "runs": {
@@ -47220,6 +47466,46 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 9.749541299883276,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-17-0242": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-17T02:39:43.005119+00:00",
+      "items": 16,
+      "verdict_counts": {
+        "publish": 14,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 4
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "da69a4e8816f0de3",
+          "source": "Mountain West Connection",
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        },
+        {
+          "id": "da69a4e8816f0de3",
+          "source": "Mountain West Connection",
+          "phrase": "Air Force",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 34.193558500148356,
       "tokens": null,
       "tokens_source": null
     }
