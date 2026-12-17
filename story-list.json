@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:04:04.109800+00:00",
+  "generated_at": "2026-12-17T14:03:43.126881+00:00",
   "teams": {
     "conference": [
       {
@@ -27,6 +27,20 @@
         "channel_url": "",
         "source": "Mountain West Connection",
         "id": "35eebf32657c4ca2",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Fresno State Kicks Off Pac-12 Bowl Season with Dominant Win in San Juan",
+        "link": "http://pac-12.com/news/2026/12/17/football-pac-12-bowl-season-hub.aspx",
+        "link_kind": "item",
+        "date": "2026-12-16T20:17:51+00:00",
+        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/Khristian_Martin_Celebration_Fresno_State_San_Juan_Bowl.png\" /><br /><br />Five Pac-12 teams are competing in the postseason - four in bowls, and Boise State in the College Football Playoff. This will be the home of the Pac-12 bowl breakdowns throughout the next few weeks.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Pac-12 Conference",
+        "id": "61fc4fd2ae2b3e00",
         "sport": "all",
         "medium": "text"
       },
@@ -339,20 +353,6 @@
         "medium": "text"
       },
       {
-        "title": "Pac-12 Sends Boise State to CFP, Four to Bowl Season",
-        "link": "http://pac-12.com/news/2026/12/6/football-pac-12-sends-five-teams-to-the-postseason.aspx",
-        "link_kind": "item",
-        "date": "2026-12-06T15:30:47+00:00",
-        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/P12_Football_BowlGames_v3_16x9.png\" /><br /><br />The Pac-12 bowl schedule is complete, and the league is set to have five teams competing in the postseason. Boise State will take on Texas in the first round of the College Football Playoff, and four other teams have their bowl matchups set.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Pac-12 Conference",
-        "id": "66567521d9068307",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Boise State Punches Ticket to College Football Playoff, Set to Travel to No. 5 Texas",
         "link": "http://pac-12.com/news/2026/12/6/boise-state-punches-ticket-to-college-football-playoff-set-to-travel-to-no-5-texas.aspx",
         "link_kind": "item",
@@ -536,6 +536,20 @@
       }
     ],
     "Boise State": [
+      {
+        "title": "Broncos Roll Past Utah Valley",
+        "link": "https://broncosports.com/news/2026/12/16/mens-basketball-broncos-roll-past-utah-valley",
+        "link_kind": "item",
+        "date": "2026-12-17T05:31:00+00:00",
+        "summary": "<img alt=\"Damari Wheeler-Thomas vs. Utah Valley\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/20261216_Wheeler-Thomas.jpg\" /><br /><br />Notching its second consecutive win, Boise State defeated Utah Valley, 87-53, on Wednesday night at ExtraMile Arena.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "6005a3e498a58992",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "College Football Playoff First Round Availability Report",
         "link": "https://broncosports.com/news/2026/12/16/college-football-playoff-round-one-availability-report",
@@ -1027,20 +1041,6 @@
         "channel_url": "",
         "source": "Boise State Athletics",
         "id": "d659aa398fc098dc",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Boise State to Play North Dakota State in Snake River Invitational Finale",
-        "link": "https://broncosports.com/news/2026/11/29/mens-basketball-boise-state-to-play-north-dakota-state-in-snake-river-invitational-finale",
-        "link_kind": "item",
-        "date": "2026-11-29T14:58:00+00:00",
-        "summary": "<img alt=\"Spencer Ahrens vs. North Texas\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/Spencer.jpg\" /><br /><br />Wrapping the Snake River Invitational, Boise State will play North Dakota State on Sunday afternoon.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "cd8421063a2d9daf",
         "sport": "mbb",
         "medium": "text"
       },
@@ -1937,6 +1937,34 @@
     ],
     "Fresno State": [
       {
+        "title": "Clovis North considering Derek Carr as next head coach",
+        "link": "https://www.yourcentralvalley.com/sports/local-sports/clovis-north-considering-derek-carr-as-next-head-coach/",
+        "link_kind": "item",
+        "date": "2026-12-17T09:09:03+00:00",
+        "summary": "(KSEE/KGPE) - Several sources have confirmed to yourcentralvalley.com that former Fresno State and NFL quarterback Derek Carr is a strong candidate to be the next head coach of the Clovis North High School football program. An official decision is expected on Friday. Clovis North parted ways with former head coach Colby Hunter earlier this month. [...]",
+        "author": "Scott Bemis",
+        "duration": null,
+        "channel_url": "",
+        "source": "YourCentralValley",
+        "id": "e7ac89038a977cbc",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Bulldogs roll past South Alabama to win TransPerfect San Juan Bowl",
+        "link": "https://gobulldogs.com/news/2026/12/16/football-bulldogs-roll-past-south-alabama-to-win-transperfect-san-juan-bowl",
+        "link_kind": "item",
+        "date": "2026-12-17T06:12:00+00:00",
+        "summary": "<img alt=\"Hampsten, Martin celebrate bowl win\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/_WLB8755.JPG\" /><br /><br />SAN JUAN, Puerto Rico -  The Fresno State football team made history, winning the first-ever FBS college football game in Puerto Rico on Wednesday night at Hiram Bithorn Stadium. Khristian Martin accounted for three touchdowns and Dylan Hampsten recorded three of Fresno State's five sacks as the Bulldogs defeated South Alabama 38-7 to win the inaugural TransPerfect San Juan Bowl.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "037d7652a6842933",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
         "title": "2026 Bulldogs in the NFL: Week 14",
         "link": "https://gobulldogs.com/news/2026/12/15/football-2026-bulldogs-in-the-nfl-week-14",
         "link_kind": "item",
@@ -2676,20 +2704,6 @@
         "medium": "text"
       },
       {
-        "title": "2026 Bulldogs in the NFL: Week 11",
-        "link": "https://gobulldogs.com/news/2026/11/23/football-2026-bulldogs-in-the-nfl-week-11",
-        "link_kind": "item",
-        "date": "2026-11-24T01:28:00+00:00",
-        "summary": "<img alt=\"NFL: Houston Texans at Cleveland Browns\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/img_tag_reuters.com_2026_newsml_MT1USATODAY30358363_656823929.jpg\" /><br /><br />Looking ahead to the Thanksgiving Week match ups, two former Bulldogs are slated to face each other in Ronnie Rivers (Rams) and Evan Williams (Packers) on Wednesday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "e2918fb49169a126",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Bulldog Wrap: 'Dogs bowl-eligible, prep for Oregon State… again",
         "link": "https://www.yourcentralvalley.com/bulldog-sports/bulldog-wrap-dogs-bowl-eligible-prep-for-oregon-state-again/",
         "link_kind": "item",
@@ -2854,7 +2868,7 @@
         "link": "http://www.spokesman.com/stories/2026/dec/16/where-has-it-gone-wrong-for-gonzaga-on-offense-def/",
         "link_kind": "item",
         "date": "2026-12-16T00:00:00+00:00",
-        "summary": "<p>It’s only Dec. 16 and the 3-point line has already come into focus for a Gonzaga team shooting well below program standards and hindering Mark Few’s group in key moments of high-profile nonconference games.</p><p>If that sounds like a recycled line from last season, it’s no wonder why.</p><p>Gonzaga recorded its lowest 3-point shooting percentage of the Few era in 2025-26 at 33.3% and the Bulldogs were only a hair better in 2024-25, posting their second-worst shooting clip (35.4%) since the coach took over in 1999-2000.</p><p>The 3-point line has returned as a primary culprit, and this year it hasn’t been limited to when Gonzaga is the team casting shots from behind the arc.</p><p>Through 11 games, Gonzaga’s 3-point percentage (34.4%) hovers between the two lowest numbers of Few’s tenure. The Bulldogs are coming off their worst showing of the year, making 3 of 22 (15%) against Creighton in Saturday’s 73-69 loss, punctuated by an 0 for 7 showing in the second half as the Bluejays established an eight-point lead and held on late at CHI Health Center.</p><p>If 3-point offense is 1A on the list of current issues facing a four-loss Gonzaga team, 3-point defense might be 1B.</p><p>Unlike the past two years, when Gonzaga ranked No. 18 and 29 nationally limiting opponents to 30.2% (2024-25) and 30.6% (2025-26), the Bulldogs have been relatively loose guarding other teams on the perimeter this season, conceding 32.8% from the 3-point line.</p><p>One or both numbers might have to change, and in a significant way, for Gonzaga to reach its long-term goals of winning the Pac-12 Conference and returning to the second weekend of the NCAA Tournament for the first time since 2024.</p><p>Some context: in 28 seasons under Few, the Zags have never finished outside the top 150 nationally in both 3-point percentage and 3-point percentage defense, but after 11 games this season, they rank 152nd in the first category and 206th in the second. There’s been just one other season, 2009-10, when Gonzaga finished outside the top 100 in both categories.</p><p>Creighton profiled as a high-volume, high-percentage 3-point shooting team that would look to test Gonzaga’s perimeter defense. Even knowing that, the Bulldogs still struggled to prevent the Bluejays from manufacturing quality looks on the catch and off the dribble, allowing Creighton to go 9 for 22 in both matchups for a two-game total of 18 for 44 (40%).</p><p>“We obviously know they’re a good 3-point shooting team,” Gonzaga wing Davis Fogle said, “so just got to do a better job finding their shooters.”</p><p>Fogle’s diagnosis of the team’s 3-point shooting issues after the Zags posted their lowest percentage since a 101-61 loss to Michigan at last year’s Players Era?</p><p>“We’ve just got to hit shots, there’s nothing else to it,” Fogle said. “The ball either goes in and it doesn’t and it didn’t go in for us, so we’ve just got to make shots.”</p><p>It shouldn’t come as a surprise that Gonzaga’s issues shooting the 3, and problems defending it, have been magnified in the team’s four losses.</p><p>The Zags have made just 26 of 100 (26%) in games against LSU (5-17), Creighton (10-32), UCLA (8-29) and Creighton (3-22). On the flipside, those three teams have combined to go 40 of 90 (44%) against Gonzaga. None of them shot below 40% and UCLA finished 10 of 20 (50%) from 3 in an overtime victory, capitalizing on a surprisingly efficient outside shooting night from big man Xavier Booker, who made 4 of 5 (80%) against the Zags after starting 4 of 16 (25%) on the season.</p><p>Wobbly 3-point defense overshadowed an otherwise productive night for Gonzaga on that end of the floor against Creighton. The Bulldogs forced 20 turnovers and matched a program record with 19 steals, but Creighton’s guards and wings, led once again by Wes Enis, made Gonzaga pay whenever defenders gave them even a sliver of space.</p><p>Few was asked for his take on the team’s ongoing issues guarding the 3-point line.</p><p>“It’s multi-faceted, so yeah,” he said Saturday. “It’s multi-faceted.”</p><p>The same might go for what’s happening – or not happening – at the other end of the floor.</p><p>Months after Gonzaga players set McCarthey Athletic Center ablaze with an 18 of 32 showing at Kraziness in the Kennel – not that noteworthy because it happened in a glorified scrimmage, but still notable because it came in just 20 minutes of action – the Bulldogs haven’t been able to put a finger on why the 3-point offense continues to flounder.</p><p>“Not really sure, I know we’ve got a lot of talent, a lot of scorers,” Fogle said. “I think we’re just having a hard time putting it together right now and I think some guys are just going through a slump making shots. But also we can get ourselves some easier looks, I know I can get some easier looks. Maybe get to the paint more, spread out for open 3’s, maybe just better shots. But I think overall just being tougher.”</p><p>It hasn’t helped that Dayton transfer Javon Bennett, Gonzaga’s most accomplished outside shooter in terms of career makes (252), is currently sidelined with a knee sprain. Florida State transfer Chauncey Wiggins, a career 37% shooter who gave Gonzaga’s 3-point offense some life during a three-game stint at Players Era, made 12 of 24 (50%) from behind the arc in Las Vegas but has gone 6 of 25 (24%) in six other games.</p><p>“I think in Chauncey’s case, we kind of let him fly because he’s capable of making some,” Few said. “We’ve seen this year. Tonight, when he misses them, they don’t look like they’re great shots but by and large, he’s been alright. We’ve been able to find him and he can shoot them deep and shoot them quick and it’s actually been one of the better things we’ve probably done this year.”</p><p>The season is young and Gonzaga still has time to correct 3-point issues on both ends of the floor. Making even slight improvements could go a long way for a team that’s had razor-thin margins in its four losses. In regulation of those games, the Zags have been outscored by five total points. Adding one additional 3-pointer in each, or erasing one at the other end, could be the difference between GU’s current record and an unbeaten or one-loss mark.</p><p>“I feel like this is one of the best shooting teams I’ve been on in my college career,” point guard Xaivian Lee said. “Maybe we haven’t been shooting as well as we want to so far, but I’ve got faith in everyone on the floor to make a shot when they’re open. So I think just stay confident. I know what it’s like to go through a shooting slump last year and I just keep telling those guys, keep shooting that (expletive), it looks good.”</p>",
+        "summary": "<p>It’s only Dec. 16 and the 3-point line has already come into focus for a Gonzaga team shooting well below program standards and hindering Mark Few’s group in key moments of high-profile nonconference games.</p><p>If that sounds like a recycled line from last season, it’s no wonder why.</p><p>Gonzaga recorded its lowest 3-point shooting percentage of the Few era in 2025-26 at 33.3% and the Bulldogs were only a hair better in 2024-25, posting their second-worst shooting clip (35.4%) since the coach took over in 1999-2000.</p><p>The 3-point line has returned as a primary culprit, and this year it hasn’t been limited to when Gonzaga is the team casting shots from behind the arc.</p><p>Through 11 games, Gonzaga’s 3-point percentage (34.4%) hovers between the two lowest numbers of Few’s tenure. The Bulldogs are coming off their worst showing of the year, making 3 of 22 (15%) against Creighton in Saturday’s 73-69 loss, punctuated by an 0-for-7 showing in the second half as the Bluejays established an eight-point lead and held on late at CHI Health Center.</p><p>If 3-point offense is 1A on the list of current issues facing a four-loss Gonzaga team, 3-point defense might be 1B.</p><p>Unlike the past two years, when Gonzaga ranked No. 18 and 29 nationally limiting opponents to 30.2% (2024-25) and 30.6% (2025-26), the Bulldogs have been relatively loose guarding other teams on the perimeter this season, conceding 32.8% from the 3-point line.</p><p>One or both numbers might have to change, and in a significant way, for Gonzaga to reach its long-term goals of winning the Pac-12 Conference and returning to the second weekend of the NCAA Tournament for the first time since 2024.</p><p>Some context: In 28 seasons under Few, the Zags have never finished outside the top 150 nationally in 3-point percentage and 3-point percentage defense, but after 11 games this season, they rank 152nd in the first category and 206th in the second. There’s been just one other season, 2009-10, when Gonzaga finished outside the top 100 in both categories.</p><p>Creighton profiled as a high-volume, high-percentage 3-point shooting team that would look to test Gonzaga’s perimeter defense. Even knowing that, the Bulldogs still struggled to prevent the Bluejays from manufacturing quality looks on the catch and off the dribble, allowing Creighton to go 9 for 22 in both matchups for a two-game total of 18 for 44 (40%).</p><p>“We obviously know they’re a good 3-point shooting team,” Gonzaga wing Davis Fogle said, “so just got to do a better job finding their shooters.”</p><p>Fogle’s diagnosis of the team’s 3-point shooting issues after the Zags posted their lowest percentage since a 101-61 loss to Michigan at last year’s Players Era?</p><p>“We’ve just got to hit shots, there’s nothing else to it,” Fogle said. “The ball either goes in or it doesn’t and it didn’t go in for us, so we’ve just got to make shots.”</p><p>It shouldn’t come as a surprise that Gonzaga’s issues shooting the 3, and problems defending it, have been magnified in the team’s four losses.</p><p>The Zags have made just 26 of 100 (26%) in games against LSU (5-17), Creighton (10-32), UCLA (8-29) and Creighton (3-22). On the flipside, those three teams have combined to go 40 of 90 (44%) against Gonzaga. None of them shot below 40% and UCLA finished 10 of 20 (50%) from 3 in an overtime victory, capitalizing on a surprisingly efficient outside shooting night from big man Xavier Booker, who made 4 of 5 (80%) against the Zags after starting 4 of 16 (25%) on the season.</p><p>Wobbly 3-point defense overshadowed an otherwise productive night for Gonzaga on that end of the floor against Creighton. The Bulldogs forced 20 turnovers and matched a program record with 19 steals, but Creighton’s guards and wings, led once again by Wes Enis, made Gonzaga pay whenever defenders gave them even a sliver of space.</p><p>Few was asked for his take on the team’s ongoing issues guarding the 3-point line.</p><p>“It’s multifaceted, so yeah,” he said Saturday. “It’s multifaceted.”</p><p>The same might go for what’s happening – or not happening – at the other end of the floor.</p><p>Months after Gonzaga players set McCarthey Athletic Center ablaze with an 18-of-32 showing at Kraziness in the Kennel – not that noteworthy because it happened in a glorified scrimmage, but still notable because it came in just 20 minutes of action – the Bulldogs haven’t been able to put a finger on why the 3-point offense continues to flounder.</p><p>“Not really sure, I know we’ve got a lot of talent, a lot of scorers,” Fogle said. “I think we’re just having a hard time putting it together right now and I think some guys are just going through a slump making shots. But also we can get ourselves some easier looks. I know I can get some easier looks. Maybe get to the paint more, spread out for open 3s, maybe just better shots. But I think overall just being tougher.”</p><p>It hasn’t helped that Dayton transfer Javon Bennett, Gonzaga’s most accomplished outside shooter in terms of career makes (252), is currently sidelined with a knee sprain. Florida State transfer Chauncey Wiggins, a career 37% shooter who gave Gonzaga’s 3-point offense some life during a three-game stint at Players Era, made 12 of 24 (50%) from behind the arc in Las Vegas but has gone 6 of 25 (24%) in six other games.</p><p>“I think in Chauncey’s case, we kind of let him fly because he’s capable of making some,” Few said. “We’ve seen this year. Tonight, when he misses them, they don’t look like they’re great shots but by and large, he’s been all right. We’ve been able to find him and he can shoot them deep and shoot them quick and it’s actually been one of the better things we’ve probably done this year.”</p><p>The season is young and Gonzaga still has time to correct 3-point issues on both ends of the floor. Making even slight improvements could go a long way for a team that’s had razor-thin margins in its four losses. In regulation of those games, the Zags have been outscored by five total points. Adding one additional 3-pointer in each, or erasing one at the other end, could be the difference between GU’s current record and an unbeaten or one-loss mark.</p><p>“I feel like this is one of the best shooting teams I’ve been on in my college career,” point guard Xaivian Lee said. “Maybe we haven’t been shooting as well as we want to so far, but I’ve got faith in everyone on the floor to make a shot when they’re open. So I think just stay confident. I know what it’s like to go through a shooting slump last year and I just keep telling those guys, keep shooting that (expletive), it looks good.”</p>",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -3716,23 +3730,51 @@
         "id": "784273f6ce09bbbd",
         "sport": "all",
         "medium": "text"
-      },
-      {
-        "title": "BONUS: Schedule Look Ahead",
-        "link": "https://houseofkrause.substack.com/p/bonus-schedule-look-ahead",
-        "link_kind": "item",
-        "date": "2026-11-02T12:02:39+00:00",
-        "summary": "Austin King and Tuck Clarry take a look at Gonzaga&#8217;s schedule as the season begins.",
-        "author": "Tuck Clarry",
-        "duration": null,
-        "channel_url": "",
-        "source": "House of Krause",
-        "id": "c909368e38b63fc1",
-        "sport": "all",
-        "medium": "text"
       }
     ],
     "Oregon State": [
+      {
+        "title": "'Built, not bought': Oregon State celebrates soccer national championship",
+        "link": "https://www.oregonlive.com/beavers/2026/12/this-thing-is-built-not-bought-oregon-state-celebrates-mens-soccer-national-championship.html",
+        "link_kind": "item",
+        "date": "2026-12-17T06:10:31+00:00",
+        "summary": "Oregon State celebrated its newly crowned national championship team Wednesday night at Gill Coliseum.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "9e410719602182b8",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Beavers return to hero’s welcome at Gill Coliseum",
+        "link": "https://dailybaro.orangemedianetwork.com/34072/daily-barometer-news/beavers-return-to-heros-welcome-at-gill-coliseum/",
+        "link_kind": "item",
+        "date": "2026-12-17T04:34:28+00:00",
+        "summary": "Students, parents and fans alike came out to Gill Coliseum to welcome home Oregon State’s men’s soccer team, who brought home the program’s first ever NCAA Division 1 National Championship.  The Beavers defeated Marshall 1-0 on Dec. 14 in Cary, North Carolina, backed by Aidan Marquez’s 86th minute game-winner and goalkeeper John Nicolson’s eighth clean...",
+        "author": "Cuauhtemoc Newburg, Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "934273bd226d6fe7",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Valley Library joins students on winter break",
+        "link": "https://dailybaro.orangemedianetwork.com/34070/daily-barometer-news/valley-library-joins-students-on-winter-break/",
+        "link_kind": "item",
+        "date": "2026-12-17T02:50:35+00:00",
+        "summary": "Oregon State students aren’t the only ones getting time-off after fall term. The Valley Library will be closed for the last two weeks of the year, according to an emailed press release from Anne-Marie Deitering, dean of libraries. According to the press release, the library will be closed from Dec. 18 at 6 p.m. and...",
+        "author": "Shayna Boettner, Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Barometer",
+        "id": "7d47579727aedecd",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Key Oregon State football players may not return for 2027 season. Who?",
         "link": "https://www.oregonlive.com/beavers/2026/12/will-oregon-state-lose-two-of-its-key-starters-in-the-2027-beavers-football-season.html",
@@ -4326,20 +4368,6 @@
         "medium": "text"
       },
       {
-        "title": "University presidents address concerns with proposed UO engineering program",
-        "link": "https://dailybaro.orangemedianetwork.com/34026/daily-barometer-news/university-presidents-address-concerns-with-proposed-uo-engineering-program/",
-        "link_kind": "item",
-        "date": "2026-12-11T01:25:39+00:00",
-        "summary": "Multiple public university presidents opposed the proposed addition of another engineering program to the Oregon higher education system at a meeting on Tuesday. The Higher Education Coordinating Commission invited presidents from Oregon State University, Oregon Institute of Technology, Portland State University and University of Oregon to give their remarks on UO’s proposal for a College...",
-        "author": "Jenna Benson, Editor-in-Chief",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Barometer",
-        "id": "13c11eecab07eefb",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Justin Joyner: Oregon State 'left meat on the bone' in some early games",
         "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-basketball-reaches-10-0-with-ninth-best-scoring-offense-in-the-nation.html",
         "link_kind": "item",
@@ -4683,6 +4711,21 @@
       }
     ],
     "San Diego State": [
+      {
+        "title": "#377: SDSU vs BYU Basketball Preview—Aztecs Football Transfer Portal Tracker",
+        "link": "https://sonsofmontezuma.libsyn.com/377-sdsu-vs-byu-basketball-previewaztecs-football-transfer-portal-tracker",
+        "link_kind": "item",
+        "date": "2026-12-17T07:42:00+00:00",
+        "summary": "<p>It's BYU week for the Aztecs. In this episode we preview SDSU basketball vs BYU in Palm Springs. It's a big game for both programs who badly need a quality out of conference victory. Also we will get into all the transfer portal news with Aztecs and all college football.</p>",
+        "author": "",
+        "duration": 3051,
+        "channel_url": "",
+        "source": "Sons of Montezuma",
+        "id": "e6d67d7cbb83599d",
+        "extent": "51 min",
+        "sport": "football",
+        "medium": "audio"
+      },
       {
         "title": "Wednesday, Dec. 16 Press Conference",
         "link": "https://goaztecs.com/news/2026/12/16/wednesday-dec-16-press-conference",
@@ -6392,6 +6435,48 @@
     ],
     "Texas State": [
       {
+        "title": "Bobcats' 17-Game Home Win Streak Ends in 64-52 Loss to San Francisco",
+        "link": "https://txst.com/news/2026/12/16/mens-basketball-bobcats-17-game-home-win-streak-ends-in-64-52-loss-to-san-francisco.aspx",
+        "link_kind": "item",
+        "date": "2026-12-17T05:18:00+00:00",
+        "summary": "<img alt=\"Dimp Pernell\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/261216_mbB_SanFran_ingame_AL-05205.jpg\" /><br /><br />SAN MARCOS, Texas – Texas State (13-2) fell to San Francisco (9-4) by a 64-52 final score on Wednesday night at Strahan Arena after a back-and-forth battle with several lead changes resulted in the Bobcats' first loss at home since Dec. 20, 2025.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "83643541dae0d4a8",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "‘Cats outplayed by San Francisco in second half",
+        "link": "https://universitystar.com/37398/sports/cats-outplayed-by-san-francisco-in-second-half/",
+        "link_kind": "item",
+        "date": "2026-12-17T04:44:32+00:00",
+        "summary": "Dylan Borden scored 22 points as the Texas State Bobcats suffered their second loss of the season, this time to the San Francisco Dons Wednesday night at Strahan Arena. Sophomore DJ Hall was the leading scorer for the Bobcats (13-2), who dropped 10 points in the first half, finishing the game with 12 points paired...",
+        "author": "Cash Arenas, Sports Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The University Star",
+        "id": "d94b558152bed43a",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Texas State Earns Gritty 58-53 Victory Over UTSA in Battle of I-35",
+        "link": "https://txst.com/news/2026/12/16/womens-basketball-texas-state-earns-gritty-58-53-victory-over-utsa-in-battle-of-i-35.aspx",
+        "link_kind": "item",
+        "date": "2026-12-17T02:08:00+00:00",
+        "summary": "<img alt=\"Lay Fantroy at Tipoff\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/261216_WMBB_UTSA_AL_GAME-17.jpg\" /><br /><br />SAN MARCOS, Texas – In the 74th edition of the Battle of 1-35, Texas State Women's Basketball emerged victorious with a 58-53 win over UTSA on Wednesday.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "9fd12d9839e19965",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
         "title": "Texas State wins I-35 rivalry, remains undefeated at 12-0",
         "link": "https://universitystar.com/37397/sports/texas-state-wins-i-35-rivalry-remains-undefeated-at-12-0/",
         "link_kind": "item",
@@ -6742,20 +6827,6 @@
         "medium": "text"
       },
       {
-        "title": "Bobcats fall to top-ranked Cougars in second half",
-        "link": "https://universitystar.com/37346/sports/bobcats-fall-to-top-ranked-cougars-in-second-half/",
-        "link_kind": "item",
-        "date": "2026-12-06T04:02:35+00:00",
-        "summary": "HOUSTON &#8211; Despite trailing by just one point at halftime, the Texas State Bobcats slipped in the second half, acquiring their first loss of the season against the No. 1 Houston Cougars 73-51, Saturday evening at the Fertitta Center. The Bobcats (11-1) held up in the first half, but a dominant second-half performance from Houston...",
-        "author": "Rhianna Aleman, Sports Reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The University Star",
-        "id": "218a11543cb72b06",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Bobcats Push No. 1 Houston in First Setback of 2026-27",
         "link": "https://txst.com/news/2026/12/5/mens-basketball-bobcats-push-no-1-houston-in-first-setback-of-2026-27.aspx",
         "link_kind": "item",
@@ -6896,20 +6967,6 @@
         "medium": "text"
       },
       {
-        "title": "Bobcats Power Past Colonels in Tenth Consecutive Victory",
-        "link": "https://txst.com/news/2026/11/29/mens-basketball-bobcats-power-past-colonels-in-tenth-consecutive-victory.aspx",
-        "link_kind": "item",
-        "date": "2026-11-30T01:56:00+00:00",
-        "summary": "<img alt=\"Quel'Ron House\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/29/261129_MBB_NICHOLLS_AL_GAME-16.jpg\" /><br /><br />SAN MARCOS, Texas – Texas State is 10-0 for the first time since 1951-52 after an 82-61 win over Nicholls (2-5) on Sunday afternoon at Strahan Arena. The victory was also the Bobcats' 15th straight at home, matching the seventh-longest home win streak in program history.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "170d0af89e6a40c2",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Game Recap: Bobcats Fall at Utah State",
         "link": "https://txst.com/news/2026/11/29/football-game-recap-bobcats-fall-at-utah-state.aspx",
         "link_kind": "item",
@@ -6936,23 +6993,23 @@
         "id": "350e3f1a760ad4d9",
         "sport": "wbb",
         "medium": "text"
-      },
-      {
-        "title": "Texas State Matches Best Start in Program History With 57-49 Win Over Bradley",
-        "link": "https://txst.com/news/2026/11/27/womens-basketball-texas-state-matches-best-start-in-program-history-with-57-49-win-over-bradley.aspx",
-        "link_kind": "item",
-        "date": "2026-11-28T03:58:00+00:00",
-        "summary": "<img alt=\"Saniya Burks Drives to the Basket\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/27/261127_WBB_VS_BRAD_INGAME_AC-14.jpg\" /><br /><br />SAN MARCOS, Texas – Texas State Women's Basketball matched its best start in program history on Friday with a 57-49 win over Bradley inside Strahan Arena.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "c173cd0930c46178",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Utah State": [
+      {
+        "title": "Aggies Battle but Fall at Idaho 78-64",
+        "link": "https://utahstateaggies.com/news/2026/12/16/womens-basketball-aggies-battle-but-fall-at-idaho-78-64.aspx",
+        "link_kind": "item",
+        "date": "2026-12-17T04:20:00+00:00",
+        "summary": "<img alt=\"Utah State women's basketball team huddle\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/MED01676.jpg\" /><br /><br />MOSCOW, Idaho – Utah State women's basketball fought to a draw through the third quarter at Idaho before falling behind late in a 78-64 loss to the Vandals on Wednesday night at ICCU Arena.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Utah State Athletics",
+        "id": "38b411984d701e2f",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "2027 Utah State Football Season Tickets on Sale Now",
         "link": "https://utahstateaggies.com/news/2026/12/16/2027-utah-state-football-season-tickets-on-sale-now.aspx",
@@ -7460,20 +7517,6 @@
         "medium": "text"
       },
       {
-        "title": "Women’s Basketball Returns to the Spectrum to Host San Jose State",
-        "link": "https://utahstateaggies.com/news/2026/12/3/womens-basketball-womens-basketball-returns-to-the-spectrum-to-host-san-jose-state.aspx",
-        "link_kind": "item",
-        "date": "2026-12-03T23:26:00+00:00",
-        "summary": "<img alt=\"Several Utah State women's basketball players celebrate a play during a recent home game\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/PAN08273.jpg\" /><br /><br />TIP-OFF",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Utah State Athletics",
-        "id": "ab1779cc8282483a",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Utah State Football Adds Nine Signees on First Day of Early Signing Period",
         "link": "https://utahstateaggies.com/news/2026/12/2/utah-state-football-adds-nine-signees-on-first-day-of-early-signing-period.aspx",
         "link_kind": "item",
@@ -7576,6 +7619,49 @@
     ],
     "Washington State": [
       {
+        "title": "BECU Inside WSU Athletics with Jon Haarlow | S2, E10 | Guests: Russell Whitaker, Nathan Choate",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/e5bf5182-9f6d-4e35-b969-b6f5195c2be4.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-12-17T05:10:00+00:00",
+        "summary": "<p>Join us for the latest Inside WSU Athletics Podcast presented by BECU with Director of Athletics Jon Haarlow.</p><p>This episode, our guests include:</p><p>Swimming Head Coach | Russell Whitaker</p><p>Baseball Head Coach | Nathan Choate</p>",
+        "author": "",
+        "duration": 1053,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "9f23b8718b8a23d5",
+        "extent": "18 min",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
+        "title": "Cougars Battle UNLV in Two-Point Decision",
+        "link": "https://wsucougars.com/news/2026/12/16/cougars-battle-unlv-in-two-point-decision",
+        "link_kind": "item",
+        "date": "2026-12-17T04:42:43+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "834b377a7fee4a2e",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "WSU WBB: Kamie Ethridge | Mackenzie Chatfield | Alex Covill | UNLV Postgame | 12/16/26",
+        "link": "https://wsucougars.com/news/2026/12/16/wsu-wbb-kamie-ethridge-mackenzie-chatfield-alex-covill-unlv-postgame-121626",
+        "link_kind": "item",
+        "date": "2026-12-17T04:38:39+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "0f17df37290812b6",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
         "title": "WSU football hires Robb Akey as associate head coach in staff shakeup",
         "link": "https://www.seattletimes.com/sports/wsu-cougar-football/wsu-football-hires-robb-akey-as-associate-head-coach-in-staff-shakeup/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
         "link_kind": "item",
@@ -7604,6 +7690,20 @@
         "source": "The Daily Evergreen",
         "id": "903a4ce00866f7b1",
         "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Cougs in the NFL | Week 14",
+        "link": "https://wsucougars.com/news/2026/12/16/cougs-in-the-nfl-or-week-14",
+        "link_kind": "item",
+        "date": "2026-12-16T19:00:35+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "90c40f8c816ad20e",
+        "sport": "football",
         "medium": "text"
       },
       {
@@ -7650,6 +7750,20 @@
         "source": "Washington State Athletics",
         "id": "28d90b57de822c14",
         "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "UNLV closes game on 15-2 run to stun Washington State",
+        "link": "http://www.spokesman.com/stories/2026/dec/16/unlv-closes-game-on-15-2-run-to-stun-washington-st/",
+        "link_kind": "item",
+        "date": "2026-12-16T00:00:00+00:00",
+        "summary": "<p>PULLMAN – The Washington State women&#8217;s basketball team squandered a double-digit lead in the fourth quarter, going cold over the final five minutes as UNLV rallied to beat the Cougars 72-70 in a nonconference game Wednesday at Beasley Coliseum.</p><p>WSU (4-9) led 68-57 at the 5:21 mark of the fourth quarter after Charlotte Abraham&#8217;s layup, but the Cougs only made one more basket the rest of the way.</p><p>The Rebels (6-5) closed the game on a 15-2 run. WSU went 1 of 5 from the field, committing four turnovers and three fouls (one technical) during that stretch while UNLV shot 5 of 6 from the field and 5 of 6 from the foul line.</p><p>WSU guard Eleonora Villa cut the deficit to two points with about a minute left and the Cougs got a stop on the other end to set up a game-winning opportunity, but Malvina Haziri couldn&#8217;t connect on a couple of shot attempts in the final seconds.</p><p>Foul shooting bit the Cougs, who went just 6 of 14 from the stripe compared to a 17-for-20 mark for UNLV. WSU finished shooting 52.7% from the field and 6 of 18 (33.3%) on 3s compared to 40.7% shooting and 7 of 18 (38.9%) from deep for the Rebels.</p><p>Villa returned to the lineup after missing the past three games and led WSU with 12 points. Center Alex Covill had 10 points, nine rebounds and three blocks, and guard Mackenzie Chatfield tallied 11 points, six rebounds and five assists.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "adfd1a2e4cf42a50",
+        "sport": "all",
         "medium": "text"
       },
       {
@@ -7751,20 +7865,6 @@
         "channel_url": "",
         "source": "Washington State Athletics",
         "id": "e4ca25eaafd9ad2c",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "WSU WBB: Highlights at San Diego | 12/13/26",
-        "link": "https://wsucougars.com/news/2026/12/13/wsu-wbb-highlights-at-san-diego-121326",
-        "link_kind": "item",
-        "date": "2026-12-13T23:46:59+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "6ef3771d0e9fa886",
         "sport": "wbb",
         "medium": "text"
       },
@@ -10971,20 +11071,6 @@
         "source": "Washington State Athletics",
         "id": "1bddf84dead67913",
         "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "WSU Football: Kirby Moore | Colorado State Week Press Conference | 11/9/26",
-        "link": "https://wsucougars.com/news/2026/11/10/wsu-football-kirby-moore-colorado-state-week-press-conference-11926",
-        "link_kind": "item",
-        "date": "2026-11-10T10:32:20+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "52274187744da9f7",
-        "sport": "football",
         "medium": "text"
       },
       {
