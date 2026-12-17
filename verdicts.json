@@ -40646,6 +40646,90 @@
       ],
       "extent": "5 min read",
       "run": "run_2026-12-17-0242"
+    },
+    "7d47579727aedecd": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Full text concerns the Valley Library's winter-break closure and construction, with no athletics content.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Shayna Boettner"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-17-1440"
+    },
+    "934273bd226d6fe7": {
+      "subjects": {
+        "oregon-state/mens-soccer": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Full text describes Oregon State's men's soccer team being welcomed home at Gill Coliseum after its national championship.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cuauhtemoc Newburg"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-17-1440"
+    },
+    "9e410719602182b8": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Title and summary report Oregon State's celebration of its soccer national-championship team at Gill Coliseum.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "Neither the title nor the summary states whether the championship team is men's or women's soccer, so the subject is recorded at the department level rather than a specific program.",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-17-1440"
+    },
+    "adfd1a2e4cf42a50": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full text recaps the Washington State women's basketball team blowing a lead and losing to UNLV.",
+      "evidence_basis": "title+full-text",
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-17-1440"
+    },
+    "d94b558152bed43a": {
+      "subjects": {
+        "texas-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full text recaps the Texas State Bobcats men's basketball team's second-half collapse in a loss to San Francisco.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Cash Arenas"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-17-1440"
+    },
+    "e7ac89038a977cbc": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Title and summary concern Clovis North High School's coaching search; Fresno State is named only to identify Derek Carr as its former quarterback, not as the subject.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "Carr's possible next job is a coaching move, not an athletic career event like a draft or retirement, so it only loosely resembles the alum-career exception.",
+      "byline": [
+        "Scott Bemis"
+      ],
+      "run": "run_2026-12-17-1440"
     }
   },
   "runs": {
@@ -47506,6 +47590,37 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 34.193558500148356,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-17-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-17T14:39:30.435119+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "drop": 2,
+        "publish": 4
+      },
+      "hidden_per_source": {
+        "The Daily Barometer": 1,
+        "YourCentralValley": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 15.395427299663424,
       "tokens": null,
       "tokens_source": null
     }
