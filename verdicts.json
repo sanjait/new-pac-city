@@ -40983,6 +40983,50 @@
       "extent": "6 min read",
       "lock": "paywall",
       "run": "run_2026-12-18-0242"
+    },
+    "24f1dd472f6739b7": {
+      "subjects": {
+        "boise-state/mens-basketball": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Boise State is named as New Mexico's upcoming Pac-12 opponent with rivalry commentary, meeting the matchup-preview involves bar even though the piece centers on New Mexico.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Boise State appears only in a two-sentence aside about an upcoming game amid a piece otherwise about New Mexico; the call between mentions and involves for that brief aside is close.",
+      "byline": [
+        "Roger A Holien"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-18-1439"
+    },
+    "45cf13f67bf4f73b": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Title and summary establish Oregon State men's basketball set a team 3-point record, naming the top scorer's makes.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-18-1439"
+    },
+    "f1b84e888f5194df": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "National PCSA legislative analysis; Boise State and Utah State appear only in a parenthetical list of hypothetical realignment targets, not as subject or substantive figures.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Boise State and Utah State are named as examples of schools the power four could poach, which could be read as the programs figuring substantively rather than merely in passing.",
+      "byline": [
+        "Derek Raridon"
+      ],
+      "extent": "7 min read",
+      "run": "run_2026-12-18-1439"
     }
   },
   "runs": {
@@ -47930,6 +47974,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 32.213002500124276,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-18-1439": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-18T14:38:29.871257+00:00",
+      "items": 3,
+      "verdict_counts": {
+        "publish": 2,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 6.256502900272608,
       "tokens": null,
       "tokens_source": null
     }
