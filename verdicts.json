@@ -40730,6 +40730,259 @@
         "Scott Bemis"
       ],
       "run": "run_2026-12-17-1440"
+    },
+    "07449edfa1ef710c": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "GCU men's basketball",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The podcast covers the Protect College Sports Act and GCU men's basketball, with no school the site covers appearing.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Derek Raridon"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-18-0242"
+    },
+    "26c16d1eed6ea31e": {
+      "subjects": {
+        "oregon-state/mens-soccer": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary report Oregon State working to retain its men's soccer coach after a national title.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-18-0242"
+    },
+    "509dc27d26ce6963": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary report an Oregon State football receiver's All-American honor.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-18-0242"
+    },
+    "51bb6cd75d280400": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Cougs ice hockey",
+          "kind": "unlisted-program"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "Washington State ice hockey is a club sport not listed in the registry, so no covered program is about or involves this piece.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "SMITH SLYE"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-18-0242"
+    },
+    "75f8f7365b3f2ba8": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary cover pay talks for Oregon State's football coach tied to the Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-18-0242"
+    },
+    "7d68b70afb5ecc10": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A Q&A previews Saturday's Gonzaga-Michigan State men's basketball matchup.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-18-0242"
+    },
+    "7f9ac1cbd0760d99": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary cover Oregon State football's Poinsettia Bowl ticket sellout and where remaining tickets can be found.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-18-0242"
+    },
+    "892b63c5a9d6db1b": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps Fresno State football's bowl win over South Alabama in detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Cristian Ceballos"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-18-0242"
+    },
+    "8f1017d5724b5c23": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece covers Washington State football's quarterback room, with one player staying and another entering the transfer portal.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "SMITH SLYE"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-18-0242"
+    },
+    "90c9b9db59daf894": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary report Oregon State football's offensive coordinator departing for a new job.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-18-0242"
+    },
+    "a688dea971733d18": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The feature revisits the history of Gonzaga men's basketball's series against Michigan State ahead of Saturday's game.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "6 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-18-0242"
+    },
+    "cc5eea6a54075ec3": {
+      "subjects": {
+        "colorado-state/football": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The piece argues that Colorado State football under Brent Vigen faces a historic turnaround test like Sonny Lubick's.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-18-0242"
+    },
+    "d1017ff354e86167": {
+      "subjects": {
+        "boise-state/football": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Air Force",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Two of this roundup's segments cover a prediction and game details for Boise State's playoff matchup against Texas.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-18-0242"
+    },
+    "e1bdd445d28a5d18": {
+      "subjects": {
+        "san-diego-state/mens-soccer": "about",
+        "oregon-state/mens-soccer": "involves"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The summary recaps SDSU men's soccer's season and its championship-match loss to Oregon State.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Justin Whitehead"
+      ],
+      "run": "run_2026-12-18-0242"
+    },
+    "e8c9184fdcd891d0": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary report Oregon State's football coach signing a one-year extension.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-18-0242"
+    },
+    "ff656ca36d55d980": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The feature covers Washington State men's basketball's turnaround after a candid film session, including its win over UNLV and the coming game against Seattle U.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "6 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-18-0242"
     }
   },
   "runs": {
@@ -47621,6 +47874,62 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 15.395427299663424,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-18-0242": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-18T02:39:52.357931+00:00",
+      "items": 16,
+      "verdict_counts": {
+        "drop": 2,
+        "publish": 14
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1,
+        "The Daily Evergreen": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 6
+        },
+        "The Daily Aztec": {
+          "no HTTP status — robots.txt disallows": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "07449edfa1ef710c",
+          "source": "Mountain West Connection",
+          "phrase": "GCU men's basketball",
+          "kind": "not-ours"
+        },
+        {
+          "id": "51bb6cd75d280400",
+          "source": "The Daily Evergreen",
+          "phrase": "Cougs ice hockey",
+          "kind": "unlisted-program"
+        },
+        {
+          "id": "d1017ff354e86167",
+          "source": "Mountain West Connection",
+          "phrase": "Air Force",
+          "kind": "not-ours"
+        },
+        {
+          "id": "d1017ff354e86167",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 32.213002500124276,
       "tokens": null,
       "tokens_source": null
     }
