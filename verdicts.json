@@ -41203,6 +41203,130 @@
         "James Crepea"
       ],
       "run": "run_2026-12-19-0241"
+    },
+    "0fc6f6e55a711594": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Grand Canyon",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Entirely about Grand Canyon basketball adding a transfer whose prior stops were USC and Utah, none of which are among the nine schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-19-1440"
+    },
+    "43787df02ef4b9ce": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Covers a career night by Gonzaga product Jalen Suggs in the NBA, which counts as athletics-relevant coverage of the program that produced him.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-19-1440"
+    },
+    "45bd965731045960": {
+      "subjects": {
+        "utah-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "about",
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Gives Utah State, Gonzaga, San Diego State and Oregon State their own bracketology sections with NET/KenPom/Lunardi standing, each the subject of its own paragraph.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-19-1440"
+    },
+    "6766323b13322f54": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A fan-site preview of Boise State's playoff game against Texas, covering injuries, personnel notes and a final score prediction for the Broncos.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "HunterFKWG"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-19-1440"
+    },
+    "b747b976848b38b0": {
+      "subjects": {
+        "boise-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A full statistical preview of Boise State's College Football Playoff matchup against Texas, breaking down the Broncos' offense and defense.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zane Woods",
+        "Mike Wittmann"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-19-1440"
+    },
+    "cbcd7ee2d3d2c8f0": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Fresno State's head football coach departing for Wake Forest after two seasons leading the Bulldogs.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-19-1440"
+    },
+    "df6c42a30a77d102": {
+      "subjects": {
+        "oregon-state/womens-gymnastics": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Oregon State gymnastics' intrasquad Orange & Black exhibition meet ahead of the 2027 season.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Cuauhtemoc Newburg"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-19-1440"
+    },
+    "f023b141e447b8e4": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The headline alone reports Oregon State routing Idaho State in a completed game, establishing both the school and that it concerns athletics, though the specific sport isn't stated.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-19-1440"
     }
   },
   "runs": {
@@ -48217,6 +48341,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 25.959954800084233,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-19-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-19T14:39:38.721778+00:00",
+      "items": 8,
+      "verdict_counts": {
+        "drop": 1,
+        "publish": 7
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "0fc6f6e55a711594",
+          "source": "Mountain West Connection",
+          "phrase": "Grand Canyon",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 19.99403110006824,
       "tokens": null,
       "tokens_source": null
     }
