@@ -41650,6 +41650,96 @@
       ],
       "extent": "4 min read",
       "run": "run_2026-12-20-1440"
+    },
+    "8f6bd8e4adb39d93": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of Fresno State men's basketball home loss to Sacramento State, with coach quotes and stat breakdown.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Juan Cebreiros Jr."
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-21-0239"
+    },
+    "a7426263bbc45d16": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "An opinionated, position-by-position letter-grade assessment of the Washington State football team's season.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ibrahim Daniel"
+      ],
+      "extent": "6 min read",
+      "run": "run_2026-12-21-0239"
+    },
+    "b88b3bcacc360a54": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recap of Washington State women's basketball's overtime loss to Liberty at the Hawk Classic.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-21-0239"
+    },
+    "cfcbb0bf710cfcfd": {
+      "subjects": {
+        "texas-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recap of Texas State women's basketball's win over Tulane with box-score detail and tournament result.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Cash Arenas"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-21-0239"
+    },
+    "d1527d20a1ab50f8": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports WSU hiring former Cougar player Parker Henry as special teams coordinator, with his coaching and playing history.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-21-0239"
+    },
+    "dfef274a9a0e1112": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "A post-game 'Rewind' analysis of Gonzaga's loss to Michigan State, focused on point guard rotation and in-game decisions.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "6 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-21-0239"
     }
   },
   "runs": {
@@ -48759,6 +48849,26 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 22.74538190010935,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-21-0239": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-21T02:38:47.962706+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "publish": 6
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {},
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 14.340067300014198,
       "tokens": null,
       "tokens_source": null
     }
