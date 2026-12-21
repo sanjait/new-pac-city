@@ -41740,6 +41740,123 @@
       "extent": "6 min read",
       "lock": "paywall",
       "run": "run_2026-12-21-0239"
+    },
+    "26d78950fc24ff60": {
+      "subjects": {
+        "boise-state/football": "about",
+        "fresno-state/football": "about",
+        "texas-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Covers Boise State's CFP loss, Fresno State's coaching vacancy after Matt Entz's departure, and a Texas State bowl preview in substantive detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-21-1440"
+    },
+    "279d2db44f9020c0": {
+      "subjects": {
+        "texas-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "A full preview of Texas State's Idaho Potato Bowl matchup, with personnel and prediction.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Adam Evarts"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-21-1440"
+    },
+    "49fd4d36e85566a6": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Summary identifies an Oregon State quarterback's uncertain bowl status amid transfer portal plans.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-21-1440"
+    },
+    "a30441f10263d4b4": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Summary describes a player's wavering commitment to return to Oregon State after roster departures, an athletics-eligibility story even though the specific sport isn't named.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "The summary never names the sport, so the subject is keyed at the department level; it reads as athletics (re-signing, departures) but that reading is an inference, not stated.",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-21-1440"
+    },
+    "b9410d8712c50b90": {
+      "subjects": {
+        "boise-state/football": "about",
+        "fresno-state/football": "about",
+        "fresno-state": "about",
+        "texas-state/football": "about",
+        "texas-state": "about",
+        "oregon-state/football": "about",
+        "oregon-state": "involves",
+        "san-diego-state/football": "about",
+        "san-diego-state": "about",
+        "gonzaga": "about",
+        "washington-state": "about",
+        "utah-state": "about",
+        "conference": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A conference-wide roundup of bowl results, bowl previews, and non-conference basketball covering eight of the nine schools.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Several schools are covered only for basketball where the text never states men's or women's, so those are keyed at the department level rather than a specific team.",
+      "unrecognized": [],
+      "byline": [
+        "Jeffrey Carter"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-21-1440"
+    },
+    "e64bf7ac8d53ce33": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Summary establishes the segment discusses Fresno State football's coaching vacancy and the program's needs after Matt Entz's exit.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-21-1440"
+    },
+    "eec32dc330995439": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports an Oregon State football defender's injury status ahead of the Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-21-1440"
     }
   },
   "runs": {
@@ -48869,6 +48986,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 14.340067300014198,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-21-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-21T14:38:57.516042+00:00",
+      "items": 7,
+      "verdict_counts": {
+        "publish": 7
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 3
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 14.254925700370222,
       "tokens": null,
       "tokens_source": null
     }
