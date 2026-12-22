@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:03:08.845764+00:00",
+  "generated_at": "2026-12-22T02:03:19.615052+00:00",
   "teams": {
     "conference": [
       {
@@ -13,6 +13,20 @@
         "channel_url": "",
         "source": "Mountain West Connection",
         "id": "26d78950fc24ff60",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Pac-12 Basketball Players of the Week - Dec. 21, 2026",
+        "link": "http://pac-12.com/news/2026/12/21/mens-basketball-pac-12-basketball-players-of-the-week-dec-21-2026.aspx",
+        "link_kind": "item",
+        "date": "2026-12-21T13:57:21+00:00",
+        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/PlayersOfTheWeek_MBB_16x9_WEB.png\" /><br /><br />The Pac-12 announced its Men's and Women's Basketball Players of the Week Monday following last week's play, as selected by the league's media members. Oregon State saw two players represented on the men's side, with Washington State's Jaylen Harrell bringing home Freshman of the Week honors, while Oregon State again saw two players honored on the women's side, with Texas State's Crystal Henderson taking home Offensive Player of the Week plaudits.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Pac-12 Conference",
+        "id": "ef702d801c37191a",
         "sport": "all",
         "medium": "text"
       },
@@ -213,11 +227,11 @@
         "medium": "text"
       },
       {
-        "title": "Fresno State Kicks Off Pac-12 Bowl Season with Dominant Win in San Juan",
+        "title": "Texas State Mashes Western Michigan in Famous Idaho Potato Bowl",
         "link": "http://pac-12.com/news/2026/12/17/football-pac-12-bowl-season-hub.aspx",
         "link_kind": "item",
         "date": "2026-12-16T20:17:51+00:00",
-        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/16/Khristian_Martin_Celebration_Fresno_State_San_Juan_Bowl.png\" /><br /><br />Five Pac-12 teams are competing in the postseason - four in bowls, and Boise State in the College Football Playoff. This will be the home of the Pac-12 bowl breakdowns throughout the next few weeks.",
+        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/Terrence_Cooks_II_Texas_State_Famous_Idaho_Potato_Bowl.png\" /><br /><br />Five Pac-12 teams are competing in the postseason - four in bowls, and Boise State did so in the College Football Playoff. This will be the home of the Pac-12 bowl breakdowns throughout the next few weeks. The Pac-12, including bowl season thus far, is now 11-4 against non-autonomy conference opponents (.733), which is best among those leagues.",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -364,20 +378,6 @@
         "source": "Press Break",
         "id": "8e508d8bec94bbe3",
         "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "2026 Pac-12 Football Season Awards and All-Pac-12 selections unveiled",
-        "link": "http://pac-12.com/news/2026/12/7/2026-pac-12-football-season-awards-and-all-pac-12-selections-unveiled.aspx",
-        "link_kind": "item",
-        "date": "2026-12-08T11:57:00+00:00",
-        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/8/END_Of_SEASON_Awards_16x9.png\" /><br /><br />The Pac-12 has announced its all-conference and yearly awards for the 2026 football season with selections made by the league’s media with nominations made by the Pac-12’s football head coaches.  The All-Pac-12 team was led by conference champion Boise State and Texas State, who each had a combined 12 student-athletes on the 1st and 2nd teams.  The Broncos had the most players across the 1st team with 7 to edge out their Pac-12 Championship Game opponent San Diego State who had 6 players make the 1st team.  All 8 schools have at least 1 player on the 1st or 2nd team.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Pac-12 Conference",
-        "id": "9e9a0dfa38b1efd5",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -1916,6 +1916,62 @@
     ],
     "Fresno State": [
       {
+        "title": "Bulldogs look to close homestand unbeaten against Hawai‘i",
+        "link": "https://gobulldogs.com/news/2026/12/21/womens-basketball-bulldogs-look-to-close-homestand-unbeaten-against-hawai-i",
+        "link_kind": "item",
+        "date": "2026-12-22T01:29:00+00:00",
+        "summary": "<img alt=\"wbb bench huddle \" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/2026-20-12-NC-WBB-vs-TX-AM-CC-23.jpg\" /><br /><br />Game 13 | Fresno State (11-1, 0-0 Pac-12) vs. Hawai'i (3-8, 0-0 MW)",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "97091900f87d5c5a",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "'Dogs close homestand against UCSB",
+        "link": "https://gobulldogs.com/news/2026/12/21/mens-basketball-dogs-close-homestand-against-ucsb",
+        "link_kind": "item",
+        "date": "2026-12-22T01:06:00+00:00",
+        "summary": "<img alt=\"Brian Amuneke Free throw\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/2026-19-12-NC-MBB-vs-Sac-State-19__1_.jpg\" /><br /><br />GAME 14: FRESNO STATE vs. UC Santa Barbara",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "db220087e5d604b7",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Bulldogs seek third doubleheader sweep of the season",
+        "link": "https://fscollegian.com/2026/12/bulldogs-seek-third-doubleheader-sweep-of-the-season/",
+        "link_kind": "item",
+        "date": "2026-12-21T20:00:44+00:00",
+        "summary": "The Save Mart Center will play host to the third Fresno State basketball double header of the season on Tuesday, Dec. 22, as the Bulldogs’ men’s and women’s basketball teams enter the holiday break on two different trajectories. The women’s basketball team will open the doubleheader against the Hawaii Rainbow Wahine at 1 p.m., followed...",
+        "author": "Paloma Schuller, Deputy Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "6fa972755059422b",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Unstoppable Mayhem: Bulldogs capture 10th straight victory",
+        "link": "https://fscollegian.com/2026/12/unstoppable-mayhem-bulldogs-capture-10th-straight-victory/",
+        "link_kind": "item",
+        "date": "2026-12-21T19:18:28+00:00",
+        "summary": "Ten consecutive victories. An undefeated record at home. A historic start to the season.  Head coach Ryan McCarthy&#8217;s signature brand of basketball, known as “Mayhem,” is taking over Fresno.  The Fresno State women’s basketball team extended its winning streak to 10 games on Sunday, Dec. 20, defeating Texas A&#38;M-Corpus Christi 78-53 at the Save Mart...",
+        "author": "Paloma Schuller, Deputy Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Collegian",
+        "id": "c72c8f0687655659",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Ultimate Insider: Worrell on Matt Entz leaving, Derek Carr, recipe for long term success",
         "link": "https://www.yourcentralvalley.com/bulldog-sports/ultimate-insider-worrell-on-matt-entz-leaving-derek-carr-recipe-for-long-term-success/",
         "link_kind": "item",
@@ -2185,20 +2241,6 @@
         "medium": "text"
       },
       {
-        "title": "Roger Fabrega’s freshman dominance continues with fourth Pac-12 honor",
-        "link": "https://fscollegian.com/2026/12/roger-fabregas-freshman-dominance-continues-with-fourth-pac-12-honor/",
-        "link_kind": "item",
-        "date": "2026-12-15T20:59:23+00:00",
-        "summary": "Fresno State men’s basketball guard Roger Fabrega Urpina was named the Pac-12 Freshman of the Week, the conference announced on Monday, Dec. 14.  The recognition marks his fourth freshman accolade of the season and third in as many weeks, tying the program record for Freshman of the Week awards earned by a Bulldog.  Fabrega continued...",
-        "author": "Paloma Schuller, Enterprise Sports Editor",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "abfd91e392ca2be4",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Fresno State Goes Bowling in Puerto Rico",
         "link": "https://redwavereport.podbean.com/e/fresno-state-goes-bowling-in-puerto-rico/",
         "link_kind": "item",
@@ -2212,20 +2254,6 @@
         "extent": "56 min",
         "sport": "all",
         "medium": "audio"
-      },
-      {
-        "title": "Fresno State’s 2026 football season in pictures",
-        "link": "https://fscollegian.com/2026/12/fresno-states-2026-football-season-in-pictures/",
-        "link_kind": "item",
-        "date": "2026-12-15T02:14:30+00:00",
-        "summary": "The Fresno State football season will come to an end this Wednesday as the team will travel to Puerto Rico and battle the South Alabama Jaguars in the inaugural TransPerfect San Juan Bowl. The Bulldogs ended the regular season going 6-6 on the season and 3-4 in conference play in their inaugural season as part...",
-        "author": "Juan Cebreiros Jr, Rian Diener, Abigail Acevedo, Christian Beas, and Paloma Schu",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Collegian",
-        "id": "93da351659b523fe",
-        "sport": "football",
-        "medium": "text"
       },
       {
         "title": "Gray named Pac-12 Offensive Player of the Week",
@@ -2584,34 +2612,6 @@
         "medium": "text"
       },
       {
-        "title": "Six Bulldogs score in double figures in win over Southern",
-        "link": "https://gobulldogs.com/news/2026/12/5/mens-basketball-six-bulldogs-score-in-double-figures-in-win-over-southern",
-        "link_kind": "item",
-        "date": "2026-12-06T03:20:00+00:00",
-        "summary": "<img alt=\"Bradey Henige\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/2026-5-12-NC-MBB-vs-Southern-8-3.jpg\" /><br /><br />FRESNO, Calif. – Behind a double-double from Bradey Henige and a balanced offensive effort that saw six Bulldogs finish in double figures, the Fresno State men's basketball team returned to the win column with an 87-69 victory over Southern on Saturday afternoon at the Save Mart Center.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "b06e350198f9a477",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Bulldogs start five game homestand with Gaels on Saturday afternoon",
-        "link": "https://gobulldogs.com/news/2026/12/4/womens-basketball-bulldogs-start-five-game-homestand-with-gaels-on-saturday-afternoon",
-        "link_kind": "item",
-        "date": "2026-12-05T01:04:00+00:00",
-        "summary": "<img alt=\"wbb bench hype \" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/4/2026-11-11-NC-WBB-vs-UNM-11-2.jpg\" /><br /><br />Fresno State (7-1, 0-0 Pac-12) vs Saint Mary's (2-7, 0-0 WCC)",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "61a38ccdc0165272",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Entz adds 25 in early signing period, signs largest December group",
         "link": "https://gobulldogs.com/news/2026/12/2/football-entz-adds-25-in-early-signing-period-signs-largest-december-group",
         "link_kind": "item",
@@ -2768,34 +2768,6 @@
         "medium": "audio"
       },
       {
-        "title": "'Gonna be a statement game' - Comstock on 'Dogs rematch with Beavers",
-        "link": "https://www.yourcentralvalley.com/sports/gonna-be-a-statement-game-comstock-on-dogs-rematch-with-beavers/",
-        "link_kind": "item",
-        "date": "2026-11-23T06:42:25+00:00",
-        "summary": "(KSEE/KGPE) - Former Fresno State football player Steven Comstock chatted with Sports Director Scott Bemis on Bulldog Insider Sunday night , and among other things, told us why he's looking forward to a unique rematch facing the Bulldogs this week.",
-        "author": "Scott Bemis",
-        "duration": null,
-        "channel_url": "",
-        "source": "YourCentralValley",
-        "id": "79be0ebf9d99c766",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Great Moment in Bulldog History: 2025 Arizona Bowl win",
-        "link": "https://www.yourcentralvalley.com/sports/great-moment-in-bulldog-history-2025-arizona-bowl-win/",
-        "link_kind": "item",
-        "date": "2026-11-23T05:50:53+00:00",
-        "summary": "(KSEE/KGPE) - On Bulldog Insider Sunday night, Sports Central's Angelique Martinez looked back at a Bowl win that had the 'Dogs getting the trophy from an iconic 'Dogg'.",
-        "author": "Scott Bemis",
-        "duration": null,
-        "channel_url": "",
-        "source": "YourCentralValley",
-        "id": "8ae47a839e48f72e",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Fresno State Plays Host to Colorado State",
         "link": "https://redwavereport.podbean.com/e/fresno-state-plays-host-to-colorado-state/",
         "link_kind": "item",
@@ -2827,6 +2799,20 @@
       }
     ],
     "Gonzaga": [
+      {
+        "title": "Gonzaga takes five losses, zero Associated Press Top 25 votes into Christmas holiday",
+        "link": "http://www.spokesman.com/stories/2026/dec/21/gonzaga-takes-five-losses-zero-associated-press-to/",
+        "link_kind": "item",
+        "date": "2026-12-21T00:00:00+00:00",
+        "summary": "<p>It’s not an unprecedented time, but certainly an unfamiliar one, for a Gonzaga program that will take five losses and a grand total of zero Associated Press Top 25 votes into the Christmas break for the first time in 16 years.</p><p>Two days after a 76-74 loss to fourth-ranked Michigan State at Acrisure Arena, the Zags didn’t receive a single AP Top 25 vote in Monday’s poll. Gonzaga has spent the last four weeks unranked, but the Bulldogs were still receiving votes up until Monday’s poll was released, appearing on one ballot last week.</p><p>It’s the first time since Feb. 29, 2016, Gonzaga hasn’t collected an AP vote, ending a streak of 204 weeks. The Bulldogs went three consecutive weeks without a vote, but appeared on  six ballots to finish the 2015-16 season after winning multiple NCAA Tournament games before losing to Syracuse in the Sweet 16.</p><p>As for the last time Gonzaga wasn’t receiving an AP vote before Christmas? Not surprisingly, it coincided with the last season the Zags had five losses before Dec. 25. The 2010-11 team opened the season with a 4-5 record and didn’t receive an AP vote two days after taking an 83-79 road loss to Notre Dame. The Zags rattled off 21 wins in their next 24 games before ending the season with a NCAA Round of 32 loss to BYU.</p><p>Three of Gonzaga’s five losses this season came against brand-name programs that appeared in the top-10 of Monday’s AP poll. LSU, which stunned Mark Few’s team and a pro-Gonzaga crowd on Donovan Dent’s 3-pointer in the final seconds of an 81-80 victory at Numerica Veterans Arena, rose to No. 4 on Monday while maintaining a perfect 11-0 record.</p><p>The program LSU leapfrogged? Michigan State, which clawed back from a 13-point deficit against Gonzaga on Saturday to improve its record to 11-1. The Spartans now sit at No. 5 in the AP poll.</p><p>UCLA, which outlasted Gonzaga in overtime after Davis Fogle missed a go-ahead free throw at the end of regulation, dropped one spot in Monday’s rankings to No. 10.</p><p>Creighton is the program responsible for Gonzaga’s other two losses. The Bluejays, who clipped the Zags in overtime at Players Era and won by four points during the rematch in Omaha, remain unranked but sit fourth among teams receiving votes after an 86-77 win over Villanova in Big East play.</p><p>The top 10 in Monday’s AP poll came in as follows: No. 1 Illinois, No. 2 Texas, No. 3 Houston, No. 4 LSU, No. 5 Michigan State, No. 6 Duke, No. 7 Virginia, No. 8 Vanderbilt, No. 9 Florida and No. 10 UCLA.</p><p>Arizona and Tommy Lloyd are just outside the top 10 and sitting at No. 11 after a neutral-site victory over the Arkansas program that defeated Gonzaga in a preseason exhibition.</p><p>There should be at least a few more opportunities ahead for Gonzaga against ranked opposition. The Bulldogs will tangle with Duke (10-2) in a Feb. 20 nonconference game at Little Caesars Arena in Detroit as part of the Blue Devils’ Amazon Prime deal.</p><p>Gonzaga will also look forward to multiple regular-season Pac-12 Conference games against No. 17 Utah State (11-1), beginning with a Jan. 21 game in Logan. Oregon State (13-0) didn’t have a blemish on record when Monday’s poll was released, but the Beavers will meet a quality opponent tonight in a neutral-site game against New Mexico in San Juan Capistrano, Calif.</p><p>Relative to their record, the Zags are still performing well in the analytics and rank inside the top 25 at EvanMiya (No. 16), BartTorvik (No. 18) and KenPom (No. 22). Gonzaga still has work to do in “Wins Above Bubble,” another key NCAA Tournament selection metric. The Bulldogs sit at No. 55 with a WAB rating of .11.</p><p>For the first time this season, Gonzaga also didn’t receive a vote in the USA Today Coaches Poll.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "1a107229f2586cd9",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "No. 4 Michigan State Rallies to Beat Gonzaga, 76-74",
         "link": "https://gozags.com/news/2026/12/19/mens-basketball-no-4-michigan-state-rallies-to-beat-gonzaga-76-74",
@@ -3374,20 +3360,6 @@
         "medium": "text"
       },
       {
-        "title": "Gonzaga's offense finds groove in win over Incarnate Word 88-55",
-        "link": "http://www.spokesman.com/stories/2026/dec/09/gonzagas-offense-finds-groove-in-win-over-incarnat/",
-        "link_kind": "item",
-        "date": "2026-12-09T00:00:00+00:00",
-        "summary": "<p>Braden Huff took full ownership after Gonzaga&#8217;s loss against UCLA. The senior forward didn&#8217;t see enough of the ball at different points of Saturday&#8217;s overtime loss in Anaheim, taking only three shots while Gonzaga&#8217;s offense labored through a rugged first half against the Bruins.</p><p>&#8220;It was all me,&#8221; Huff said during a postgame press conference.</p><p>Huff and the Bulldogs corrected that issue and a few others during a comfortable 88-55 victory over Incarnate Word on Wednesday night at McCarthey Athletic Center. Huff saw plenty of the ball and rarely made the wrong decision when it was in his hands, scoring 19 points with a career-high six rebounds and four assists in Gonzaga&#8217;s final home game before a critical two-game swing against Creighton and No. 4 Michigan State.</p><p>Huff&#8217;s scoring and assist numbers came in only 26 minutes of action. The forward was efficient and selective with his shots, finishing 8 of 11 from the field and 3 of 3 from the free throw line. Incarnate Word used one defender to guard Huff early, giving the senior forward ample opportunities to score around the rim during a 15-point first half.</p><p>Huff saw more doubles after the intermission, but still found ways to manufacture points for Gonzaga, kicking out to Isiah Harwell for three 3-pointers inside the first three minutes of the second half.</p><p>Behind Huff, Harwell was Gonzaga&#8217;s leading scorer with 16 points and a career-high four 3-pointers on just five attempts. Massamba Diop added 12 points on 6 of 8 shooting and pulled down a team-high seven rebounds and Izan Almansa tallied 12 points on 3 of 7 from the field and 5 of 6 from the free throw line.</p><p>Gonzaga (7-3) now heads to Nebraska for its first true road game of the season, facing Creighton (7-3) just 15 days after losing 97-89 to the Bluejays at the Players Era 16. Tipoff at the CHI Health Center is set for 7 p.m. and FOX will carry the national broadcast.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "5f34170e30a9a1ad",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "WBB Documentary Series Without Limits: Episode Four",
         "link": "https://gozags.com/news/2026/12/8/womens-basketball-wbb-documentary-series-without-limits-episode-four",
         "link_kind": "item",
@@ -3725,6 +3697,62 @@
       }
     ],
     "Oregon State": [
+      {
+        "title": "WBB Duo Named Pac-12 Defensive Player, Freshman of the Week",
+        "link": "https://osubeavers.com/news/2026/12/21/womens-basketball-wbb-duo-named-pac-12-defensive-player-freshman-of-the-week",
+        "link_kind": "item",
+        "date": "2026-12-21T22:42:00+00:00",
+        "summary": "<img alt=\"Alonso Starting\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/261219_Game_Alonso_1.jpg\" /><br /><br />Alonso-Basurto earned Defensive Player of the Week honors, her first weekly award.  Young was named the Freshman of the week for the second time.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "6554e6c1adda5177",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Oregon State preparing for Davis Warren ahead of Poinsettia Bowl",
+        "link": "https://www.oregonlive.com/beavers/2026/12/stanfords-davis-warren-has-been-nearly-unstoppable-lately-oregon-state-knows-it.html",
+        "link_kind": "item",
+        "date": "2026-12-21T22:40:01+00:00",
+        "summary": "Warren's development in the second half of the season powered Stanford to five wins in its last six games heading into the 2026 Poinsettia Bowl.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "58261374a7e02df7",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Freitag, Evans Earn Pac-12 Awards",
+        "link": "https://osubeavers.com/news/2026/12/21/mens-basketball-freitag-evans-earn-pac-12-awards",
+        "link_kind": "item",
+        "date": "2026-12-21T22:04:00+00:00",
+        "summary": "<img alt=\"Freitag\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/Freitag_Daniel-5.jpg\" /><br /><br />CORVALLIS – Oregon State standouts Daniel Freitag and Dennis Evans have both earned Pac-12 weekly honors, the conference office announced Monday. Freitag was named Offensive Player of the Week, while Evans earned Defensive Player of the Week honors.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "76708d32c848b9e4",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Oregon State tight end Eric Olsen accepts invite to Senior Bowl",
+        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-eric-olsen-accepts-invite-to-senior-bowl.html",
+        "link_kind": "item",
+        "date": "2026-12-21T20:26:06+00:00",
+        "summary": "Olsen previously accepted an invitation to the Shrine Bowl.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "d55121f97654f6f4",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Oregon State safety Vadrawale ‘on track’ to play in bowl game",
         "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-safety-sailasa-vadrawale-iii-on-track-to-play-in-poinsettia-bowl.html",
@@ -4400,34 +4428,6 @@
         "medium": "text"
       },
       {
-        "title": "Protege takes on mentor as Justin Joyner, Oregon State welcome Randy Bennett’s Arizona State",
-        "link": "https://www.oregonlive.com/beavers/2026/12/protege-takes-on-mentor-as-justin-joyner-oregon-state-welcome-randy-bennetts-arizona-state.html",
-        "link_kind": "item",
-        "date": "2026-12-14T21:27:41+00:00",
-        "summary": "Joyner began his college coaching career working for Bennett at Saint Mary’s, first as director of basketball operations for one year, then for six years as an assistant coach.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "e2970da13f05b0a0",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Oregon State receiver named AP All-American",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-jesse-legree-named-ap-all-american.html",
-        "link_kind": "item",
-        "date": "2026-12-14T17:17:55+00:00",
-        "summary": "Jesse Legree is the 34th Beaver to be named an AP All-American and the 10th first team honoree.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "96fa854d4474d9ee",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Jesse Legree Selected As Associated Press First-Team All-American",
         "link": "https://osubeavers.com/news/2026/12/14/football-jesse-legree-selected-as-associated-press-first-team-all-american",
         "link_kind": "item",
@@ -4439,20 +4439,6 @@
         "source": "Oregon State Athletics",
         "id": "429839bc97a04e16",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "How to watch OSU vs. Marshall in the college soccer championship for free tonight",
-        "link": "https://www.oregonlive.com/beavers/2026/12/how-to-watch-oregon-state-beavers-soccer-vs-marshall-in-the-college-cup-national-championship-for-free-tonight-channel-time-preview.html",
-        "link_kind": "item",
-        "date": "2026-12-14T14:05:00+00:00",
-        "summary": "The No. 6 Oregon State Beavers take on No. 5 Marshall tonight in the College Cup national championship",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "4d42b26f47988fb0",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -4653,20 +4639,6 @@
         "medium": "text"
       },
       {
-        "title": "Beavers Set to Host Lamar",
-        "link": "https://osubeavers.com/news/2026/12/7/mens-basketball-beavers-set-to-host-lamar",
-        "link_kind": "item",
-        "date": "2026-12-07T19:50:00+00:00",
-        "summary": "<img alt=\"Johnson\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/DSC_6010.jpeg\" /><br /><br />THE GAME: Oregon State will return to Gill Coliseum to take on Lamar Friday evening at Gill Coliseum.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "391de6b77e13a8df",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Oregon State Women's Basketball Highlights vs. BYU",
         "link": "https://osubeavers.com/news/2026/12/6/oregon-state-womens-basketball-highlights-vs-byu",
         "link_kind": "item",
@@ -4691,20 +4663,6 @@
         "channel_url": "",
         "source": "Oregon State Athletics",
         "id": "a25a83521f611261",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Kennedie Shuler & Taylor Young Meet with the Media",
-        "link": "https://osubeavers.com/news/2026/12/3/womens-basketball-kennedie-shuler-taylor-young-meet-with-the-media",
-        "link_kind": "item",
-        "date": "2026-12-04T01:34:00+00:00",
-        "summary": "<img alt=\"Young & Shuler Media\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/26wbb_youtube_press_kennedie_shuler_taylor_young.jpg\" /><br /><br />",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "dce8b467261ee380",
         "sport": "wbb",
         "medium": "text"
       },
@@ -4770,6 +4728,48 @@
       }
     ],
     "San Diego State": [
+      {
+        "title": "Men's Hoops Host LIU in Tuesday Matinee",
+        "link": "https://goaztecs.com/news/2026/12/21/mens-hoops-host-liu-in-tuesday-matinee",
+        "link_kind": "item",
+        "date": "2026-12-21T22:37:20+00:00",
+        "summary": "The Aztecs welcome the LIU Sharks to Steve Fisher Court on Tuesday afternoon with tip scheduled for 3 p.m. PT. The game, which will be broadcast on the Pac-12 YouTube channel, will be second time SDSU will have played LIU have shared a court.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "287ff8b9ad46f34d",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Jaxson Hutcheon headlines the Aztecs’ All-Pac-12 quartet",
+        "link": "https://thedailyaztec.com/130364/sports/jaxson-hutcheon-headlines-the-aztecs-all-pac-12-quartet/",
+        "link_kind": "item",
+        "date": "2026-12-21T17:32:25+00:00",
+        "summary": "Coming off a resilient season that saw the San Diego State Aztecs fall one game short of an inaugural Pac-12 championship, the team ended up having four players selected to the conference’s awards list.  With sophomore Jaxson Hutcheon leading the way as the team&#8217;s lone Pac-12 first-team honor recipient, senior goalkeeper Nic Diana and sophomore...",
+        "author": "Andres Piceno, Staff Reporter",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Aztec",
+        "id": "85b11227ced2f0c0",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Aztec Football Announces 2027 Non-Conference Schedule",
+        "link": "https://goaztecs.com/news/2026/12/21/aztec-football-announces-2027-non-conference-schedule",
+        "link_kind": "item",
+        "date": "2026-12-21T17:05:10+00:00",
+        "summary": "SDSU to play at North Dakota State and Eastern Michigan before hosting Villanova and Hawai‘i.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "15ab6c12fcae2f97",
+        "sport": "football",
+        "medium": "text"
+      },
       {
         "title": "SDSU Football Practices in Hawaii for First Time of the Week",
         "link": "https://goaztecs.com/news/2026/12/20/sdsu-football-practices-in-hawaii-for-first-time-of-the-week",
@@ -5604,20 +5604,6 @@
         "medium": "text"
       },
       {
-        "title": "Women’s basketball ‘found a way to get it done,’ narrowly topping Winthrop",
-        "link": "https://thedailyaztec.com/130098/sports/womens-basketball-found-a-way-to-get-it-done-narrowly-topping-winthrop/",
-        "link_kind": "item",
-        "date": "2026-11-24T01:25:49+00:00",
-        "summary": "The San Diego State Aztecs (4-2) righted the ship with a 63-57 win over the Winthrop Eagles (4-2), snapping a two-game losing streak on Sunday afternoon at Viejas Arena. “I’m always happy to get a win,” SDSU head coach Stacie Terry-Hutson said. “We got to celebrate the win, and I am proud of the way...",
-        "author": "Tyler Ross, Contributor",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Aztec",
-        "id": "652fd2223db5f756",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Cooper DiLeva and Tainoa Lave Named Pac-12 Conference Players of the Week",
         "link": "https://goaztecs.com/news/2026/11/23/cooper-dileva-and-tainoa-lave-named-pac-12-conference-players-of-the-week",
         "link_kind": "item",
@@ -6390,23 +6376,54 @@
         "id": "f556c7ef3e82d9d4",
         "sport": "wbb",
         "medium": "text"
-      },
-      {
-        "title": "Men's Hoops Set to Play Colorado at Inaugural Bill Walton Classic",
-        "link": "https://goaztecs.com/news/2026/11/06/mens-hoops-set-to-play-colorado-at-inaugural-bill-walton-classic",
-        "link_kind": "item",
-        "date": "2026-11-06T17:46:43+00:00",
-        "summary": "The Aztecs and Buffaloes are set to tip at 12:30 p.m. PT on Saturday at Pechanga Arena with the game being broadcast on USA Network.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "7c65335703fbf7c0",
-        "sport": "mbb",
-        "medium": "text"
       }
     ],
     "Texas State": [
+      {
+        "title": "TEXAS STATE BOBCATS ARE FAMOUS IDAHO POTATO BOWL CHAMPIONS",
+        "link": "https://txst.com/news/2026/12/21/football-texas-state-bobcats-are-famous-idaho-potato-bowl-champions.aspx",
+        "link_kind": "item",
+        "date": "2026-12-22T00:49:00+00:00",
+        "summary": "<img alt=\"FB Idaho Potato Bowl Champions\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/Media__6_.jpg\" /><br /><br />BOISE, Idaho (AP) — Torrance Burgess Jr. ran for 174 yards and four touchdowns, Brad Jackson accounted for 272 yards and two scores, and Texas State rolled to a 65-17 victory over Western Michigan on Monday in the Famous Idaho Potato Bowl at Albertsons Stadium.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "7ae8a8163ed2f18a",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "‘Cats go thermonuclear against Western Michigan in Famous Idaho Potato Bowl, wins fourth straight bowl game",
+        "link": "https://universitystar.com/37407/sports/cats-go-thermonuclear-against-western-michigan-in-famous-idaho-potato-bowl-wins-fourth-straight-bowl-game/",
+        "link_kind": "item",
+        "date": "2026-12-21T23:42:24+00:00",
+        "summary": "It was a record-setting day for the Texas State Bobcats as they came out victorious against the Western Michigan Broncos 65-17 in the Famous Idaho Potato Bowl Monday afternoon at Albertsons Stadium in Boise, Idaho. The Bobcats (8-5, 5-2 Pac-12) won their fourth consecutive bowl game off a complete, dominating effort from both sides of...",
+        "author": "Ayden Oredson, Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The University Star",
+        "id": "583219df84fe7f4c",
+        "sport": "all",
+        "medium": "text",
+        "also": [
+          "Texas State Athletics"
+        ]
+      },
+      {
+        "title": "Crystal Henderson Earns Pac-12 Offensive Player of the Week",
+        "link": "https://txst.com/news/2026/12/21/womens-basketball-crystal-henderson-earns-pac-12-offensive-player-of-the-week.aspx",
+        "link_kind": "item",
+        "date": "2026-12-21T22:02:00+00:00",
+        "summary": "<img alt=\"Crystal Henderson POTW\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/CH_P12_POTW_Long.png\" /><br /><br />SAN RAMON, Cali. -- Texas State Women's Basketball added another accolade to its successful week with Crystal Henderson earning Pac-12 Offensive Player of the Week honors, the league announced Monday.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "6eaf9efc14009e56",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Bobcats Win Tulane Holiday Tournament With 65-61 Victory Over Green Wave",
         "link": "https://txst.com/news/2026/12/20/womens-basketball-bobcats-win-tulane-holiday-tournament-with-65-61-victory-over-green-wave.aspx",
@@ -6489,20 +6506,6 @@
         "source": "Texas State Athletics",
         "id": "9eee404d16386fe8",
         "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Game Preview: TXST vs Western Michigan | Famous Idaho Potato Bowl",
-        "link": "https://txst.com/news/2026/12/19/football-game-preview-txst-vs-western-michigan-famous-idaho-potato-bowl.aspx",
-        "link_kind": "item",
-        "date": "2026-12-19T19:51:00+00:00",
-        "summary": "<img alt=\"Football Celebration\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/19/261114_FB_VS_FSU_INGAME_AC-112.jpg\" /><br /><br />Texas State (7-5, 5-2 Pac-12) vs Western Michigan (8-4, 6-2 MAC)\n\nMonday, Dec. 21, 2026\nAlbertsons Stadium (34,423) | Boise, Idaho\nKickoff: 1:30 p.m. CT / 12:30 p.m. MT",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "41cb0a21f86b8651",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -6842,20 +6845,6 @@
         "medium": "text"
       },
       {
-        "title": "Texas State parts ways with defensive coordinator Will Windham",
-        "link": "https://universitystar.com/37354/sports/texas-state-parts-ways-with-defensive-coordinator-will-windham/",
-        "link_kind": "item",
-        "date": "2026-12-07T20:16:29+00:00",
-        "summary": "Texas State football and defensive coordinator Will Windham have reportedly parted ways. The news was first reported by Scott Roussel of FootballScoop before being confirmed by 247Sports&#8217; Chris Hummer and Caleb Yum of the Austin American-Statesman. Windham is out after just one season at the helm, which saw the Bobcat&#8217;s (7-5, 5-2 Pac-12) defense give...",
-        "author": "Ayden Oredson, Sports Editor",
-        "duration": null,
-        "channel_url": "",
-        "source": "The University Star",
-        "id": "1db96d29b7162727",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Texas State Earns 10th Straight Win With 67-62 Victory Against Nevada",
         "link": "https://txst.com/news/2026/12/6/womens-basketball-texas-state-earns-10th-straight-win-with-67-62-victory-over-nevada.aspx",
         "link_kind": "item",
@@ -6926,20 +6915,6 @@
         "medium": "text"
       },
       {
-        "title": "Five Bobcats Finish in Double Figures in 81-44 Win Over North Dakota",
-        "link": "https://txst.com/news/2026/12/2/womens-basketball-five-bobcats-finish-in-double-figures-in-81-44-win-over-north-dakota.aspx",
-        "link_kind": "item",
-        "date": "2026-12-03T03:07:00+00:00",
-        "summary": "<img alt=\"Saniya Burks Layup\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/CATY1603.JPG\" /><br /><br />GRAND FORKS, N.D. -- Texas State Women's Basketball took a 20-point lead in the first quarter and never looked back as the Bobcats (9-0 overall) cruised to an 81-44 victory over North Dakota.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "c02e0d308fd82889",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "WATCH: TXST Football Early Signing Day 2026",
         "link": "https://txst.com/news/2026/12/2/football-watch-early-signing-day-2026.aspx",
         "link_kind": "item",
@@ -6952,23 +6927,37 @@
         "id": "865896904ec09fa7",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "Keopple Named Broyles Award Semifinalist",
-        "link": "https://txst.com/news/2026/12/1/football-keopple-named-broyles-award-semifinalist.aspx",
-        "link_kind": "item",
-        "date": "2026-12-01T18:00:00+00:00",
-        "summary": "<img alt=\"Landon Keopple at Texas\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/1/MRR-08068.jpg\" /><br /><br />HOT SPRINGS, Arkansas – Texas State offensive coordinator Landon Keopple has been named one of 15 semifinalists for the 2026 Broyles Award, which recognizes the top assistant coach in college football. The 62 nominees were announced out of approximately 1,500 assistant coaches representing 136 FBS programs across the country.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "33ea3f8bac00da4f",
-        "sport": "football",
-        "medium": "text"
       }
     ],
     "Utah State": [
+      {
+        "title": "Utah State’s Ukaegbu Appointed to NCAA Division I Football Playing Rules Subcommittee",
+        "link": "https://utahstateaggies.com/news/2026/12/21/utah-states-ukaegbu-appointed-to-ncaa-division-i-football-playing-rules-subcommittee.aspx",
+        "link_kind": "item",
+        "date": "2026-12-21T22:30:00+00:00",
+        "summary": "<img alt=\"Football Generic\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/PAN_USUSBScrimmage_0485.jpg\" /><br /><br />LOGAN, Utah – Utah State Deputy Athletics Director and Chief Operating Officer Ike Ukaegbu has been appointed to the NCAA Division I Football Playing Rules Subcommittee, representing Utah State as a member of the Pac-12 Conference. Ukaegbu will serve on the NCAA Rules Subcommittee through August 2029.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Utah State Athletics",
+        "id": "a00adf0636345f4c",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Mason Falslev Named America First Credit Union Utah State Student-Athlete of the Week",
+        "link": "https://utahstateaggies.com/news/2026/12/21/mens-basketball-mason-falslev-named-america-first-credit-union-utah-state-student-athlete-of-the-week.aspx",
+        "link_kind": "item",
+        "date": "2026-12-21T16:41:00+00:00",
+        "summary": "<img alt=\"MBB\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/UtahStMBBvsTulsa-105.jpg\" /><br /><br />Utah State men's basketball senior guard Mason Falslev has been named the America First Credit Union USU Student-Athlete of the Week for the period ending on Sunday, Dec. 20. The award is voted on by a state-wide media panel.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Utah State Athletics",
+        "id": "9a3b6d46ff12fd7a",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "No. 18 Aggies Set for Neutral Site Matchup vs George Washington",
         "link": "https://utahstateaggies.com/news/2026/12/20/mens-basketball-no-18-aggies-set-for-neutral-site-matchup-vs-george-washington.aspx",
@@ -7406,20 +7395,6 @@
         "medium": "text"
       },
       {
-        "title": "Mason Falslev Named America First Credit Union Utah State Student-Athlete of the Week",
-        "link": "https://utahstateaggies.com/news/2026/12/7/mens-basketball-mason-falslev-named-america-first-credit-union-utah-state-student-athlete-of-the-week.aspx",
-        "link_kind": "item",
-        "date": "2026-12-08T00:10:00+00:00",
-        "summary": "<img alt=\"MBB\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/PAN_USUMBBvsMontana0238.jpg\" /><br /><br />Utah State men's basketball senior guard Mason Falslev has been named the America First Credit Union USU Student-Athlete of the Week for the period ending on Sunday, Dec. 6. The award is voted on by a state-wide media panel.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Utah State Athletics",
-        "id": "7a0c0f04fbab83a1",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Women’s Basketball Continues Nonconference Action at Utah Valley",
         "link": "https://utahstateaggies.com/news/2026/12/7/womens-basketball-womens-basketball-continues-nonconference-action-at-utah-valley.aspx",
         "link_kind": "item",
@@ -7546,20 +7521,6 @@
         "medium": "text"
       },
       {
-        "title": "Utah State Football Concludes Regular Season at Home Against Texas State",
-        "link": "https://utahstateaggies.com/news/2026/11/23/utah-state-football-concludes-regular-season-at-home-against-texas-state.aspx",
-        "link_kind": "item",
-        "date": "2026-11-23T21:28:00+00:00",
-        "summary": "<img alt=\"Utah State linebacker Jordan Pendleton celebrates with safety Charger Doty during the team's home win over Fresno State\" src=\"https://utahstateaggies.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/23/PAN_USUFBvsFresnoState1660.jpg\" /><br /><br />LOGAN, Utah – Utah State football (4-7, 3-4 Pac-12) concludes the regular season against Texas State (7-4, 5-2 Pac-12) in its flex game on Saturday, Nov. 28, at 7:30 p.m. MT. The game will air on USA Sports (Xfinity Ch. 57/HD 823, DISH Ch. 105 and DirecTV Ch. 242), with Ted Robinson (play-by-play), Darius Walker (analyst) and Dalen Cuff (sideline reporter) calling the action.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Utah State Athletics",
-        "id": "183ad9f6eb920739",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Crossover season: USU basketball and football shine as the Winning Teams on Saturday",
         "link": "https://podcasters.spotify.com/pod/show/the-scotsman-show/episodes/Crossover-season-USU-basketball-and-football-shine-as-the-Winning-Teams-on-Saturday-e3s4fln",
         "link_kind": "item",
@@ -7576,6 +7537,125 @@
       }
     ],
     "Washington State": [
+      {
+        "title": "WSU football loses starters Leaupepetele, Bakken to transfer portal",
+        "link": "https://www.seattletimes.com/sports/wsu-cougar-football/wsu-football-loses-starters-leaupepetele-bakken-to-transfer-portal/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
+        "link_kind": "item",
+        "date": "2026-12-21T23:38:15+00:00",
+        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/12/12212026_tzr_tzr_152844.jpg?d=1200x630\"><br/>Washington State is losing two reliable starters to the transfer portal, dealing costly blows to Kirby Moore's personnel up front.",
+        "author": "Greg Woods",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Seattle Times",
+        "id": "1fff552f5a0c6cb4",
+        "sport": "football",
+        "medium": "text",
+        "also": [
+          "The Spokesman-Review"
+        ]
+      },
+      {
+        "title": "WSU WBB: Highlights vs. Holy Cross | 12/21/26",
+        "link": "https://wsucougars.com/news/2026/12/21/wsu-wbb-highlights-vs-holy-cross-122126",
+        "link_kind": "item",
+        "date": "2026-12-21T19:30:10+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "0ba3c3367627bcdc",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Washington State Wins Dramatic Road Finale, 44-43",
+        "link": "https://wsucougars.com/news/2026/12/21/washington-state-wins-dramatic-road-finale-44-43",
+        "link_kind": "item",
+        "date": "2026-12-21T19:22:39+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "80e26affc5cad18b",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "WSU WBB: Kamie Ethridge | Holy Cross Postgame | 12/21/26",
+        "link": "https://wsucougars.com/news/2026/12/21/wsu-wbb-kamie-ethridge-holy-cross-postgame-122126",
+        "link_kind": "item",
+        "date": "2026-12-21T19:15:24+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "f49ee2373be1a0a7",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "WSU set to hire former Coug Parker Henry as special teams coordinator",
+        "link": "https://www.seattletimes.com/sports/wsu-cougar-football/wsu-set-to-hire-former-coug-parker-henry-as-special-teams-coordinator/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
+        "link_kind": "item",
+        "date": "2026-12-21T17:58:06+00:00",
+        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/12/12212026_WSU_tzr_094554.jpg?d=1200x630\"><br/>Washington State’s special teams unit is getting a new leader.",
+        "author": "Greg Woods",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Seattle Times",
+        "id": "36c8bdb3701452e6",
+        "sport": "football",
+        "medium": "text",
+        "also": [
+          "The Spokesman-Review"
+        ]
+      },
+      {
+        "title": "Cougar Basketball Replay (WSU vs. Seattle U) 12-19-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/de52ae85-8b9b-43d8-bae7-6ce6f2b45378.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-12-21T17:00:00+00:00",
+        "summary": "<p>Full game broadcast from WSU’s 78-48 loss against Seattle U on 12-19-26. </p>",
+        "author": "",
+        "duration": 10832,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "6e282d5bef219a69",
+        "extent": "3h 1m",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
+        "title": "Washington State women rally past Holy Cross in dramatic fashion",
+        "link": "http://www.spokesman.com/stories/2026/dec/21/washington-state-women-rally-past-holy-cross-in-dr/",
+        "link_kind": "item",
+        "date": "2026-12-21T00:00:00+00:00",
+        "summary": "<p>PHILADELPHIA – The Washington State women&#8217;s basketball team had a hard time scoring Monday, right up until the end.</p><p>The Cougars completed a five-point rally in the final minute to beat Holy Cross 44-43 in the Hawk Classic at Michael J. Hagan Arena.</p><p>Malvina Haziri hit a 3-pointer with 55 seconds left, followed by a layup with Mackenzie Chatfield with five seconds to go and a go-ahead free throw from Charlotte Abraham, who was fouled in the same sequence.</p><p>A steal from Alex Covill set up the go-ahead play.</p><p>The Cougars (5-10) were outscored the Crusaders (5-7) by seven points in the fourth quarter after leading for much of the game. </p><p>Washington State shot 35% from the field and hit 7 of 24 3-pointers. </p><p>The Cougars face Cal State L.A. on Wednesday, before beginning Pac-12 play against Texas State on Jan. 9.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "5612ac5606a5c9b3",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Eastern Washington ready for 'special opportunity' to play Washington State in Spokane",
+        "link": "http://www.spokesman.com/stories/2026/dec/21/eastern-washington-ready-for-special-opportunity-t/",
+        "link_kind": "item",
+        "date": "2026-12-21T00:00:00+00:00",
+        "summary": "<p>Dan Monson has coached at some of the great venues of college men’s basketball.</p><p>Kansas’ Allen Fieldhouse. Kentucky’s Rupp Arena. Duke’s Cameron Indoor Stadium.</p><p>Thursday, the Eastern Washington head coach listed another venue right up there with those: Spokane’s own Numerica Veterans Arena.</p><p>“I walk out there with chills because this is an NCAA arena in your hometown,” Monson said after Eastern’s 91-68 victory over Seattle Pacific. “I’ve won there before when I was at Gonzaga, but I am 0-2 (with the Eagles).”</p><p>So, Monson said, it was his job – as well as that of the few current EWU players who’ve played at the Arena – to help the new Eagles players understand the gravity of Tuesday night’s game against Washington State.</p><p>“The opportunity to play a local team like that in that arena is special,” Monson said. “I’ve told our guys it’s got to be the best day ever.”</p><p>Presented as the 509 Classic for the second year in a row, the matchup between the Eagles (5-8, 0-2 Big Sky) and Cougars (5-9, 0-0 Pac-12) has gone Washington State’s way each of the last three years, including two straight played at the Arena downtown.</p><p>The Eagles picked up victories against the Cougars in 2023 and 2021 – both with David Riley, the current WSU head coach, on the Eastern Washington bench. Current WSU forward Casey Jones played for Riley on both of those victorious Eagles teams, too.</p><p>No current Eagles player has notched a victory against their regional rival, but one other Big Sky Conference team – Weber State – already knocked off Washington State this season: The Wildcats (4-9, 1-1), picked eighth in the league’s preseason polls, beat the Cougars, 76-75, on Dec. 9 in Ogden, Utah.</p><p>Eastern enters this game as healthy as it’s been all season. Andrew Cook played a season-high 11 minutes Thursday and scored seven points. Tavi Jackson, another senior guard, played in back-to-back games for the first time this season.</p><p>The only Eagles player who did not participate in the team’s victory Thursday was sophomore forward Allan Gballou, who was injured in Eastern’s 89-72 win over Portland.</p><p>Monson noted the return of Cook – the team’s leading scorer in 2024-25 – as a particularly positive development.</p><p>“(Two years ago) he was all we had, and he was having to put his head down and score at a big clip,” Monson said of Cook. “(Thursday) you could tell he wanted to integrate in with these guys. He’s a very talented offensive player and very experienced, and when he starts getting back into his rhythm a little bit it’s going to give us one more dimension to a team right now that is really starting to feel their offensive way.”</p><p>Monson also highlighted the play of freshman guard Malachi Richmond, who had six assists, three steals, three points and zero turnovers against Seattle Pacific.</p><p>“He’s been a big key to all this,” Monson said. “Early (in the season) the ball was really sticking with him because he just wasn’t comfortable; he didn’t want to turn it over, so he was holding it. (Thursday) was the best he’s been as far as moving the ball and creating for others, (and) he’s really gifted on the defensive end and helps us rebound from the guard position.”</p><p>This is Eastern’s final nonconference game; starting Dec. 31 against Southern Utah, all the Eagles have left in the regular season are Big Sky games. That game opens a stretch of three straight at Reese Court in Cheney.</p><p>All-time, the Cougars lead the series against the Eagles, 60-13. Washington State won the first 509 Classic last year, 78-63.</p><p>Tickets are still available at <a href=\"https://509classic.com\" target=\"_blank\">509classic.com</a>. Sponsors and community organizations have provided approximately 1,000 complimentary tickets for the game, including some for those directly impacted by the Spokane Complex fires this summer.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "6588b70fb0981ea8",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Cougars Take Liberty to Overtime in 65-62 Loss",
         "link": "https://wsucougars.com/news/2026/12/20/cougars-take-liberty-to-overtime-in-65-62-loss",
@@ -7644,20 +7724,6 @@
         "source": "Washington State Athletics",
         "id": "44415ecaa211771f",
         "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "WSU set to hire former player Parker Henry as new special teams coordinator",
-        "link": "http://www.spokesman.com/stories/2026/dec/20/wsu-set-to-hire-parker-henry-as-new-special-teams-/",
-        "link_kind": "item",
-        "date": "2026-12-20T00:00:00+00:00",
-        "summary": "<p>PULLMAN – Washington State’s special teams unit is getting a new leader.</p><p>The Cougars are set to hire Nevada’s Parker Henry as their new special teams coordinator, multiple sources confirmed to The Spokesman-Review on Sunday, bringing back a former player and Vancouver, Washington, native.</p><p>Henry replaces special teams coordinator and wide receivers coach Derek Sage, who is expected to depart the program, sources told The S-R. The Cougars have not yet made a decision on their next receivers coach.</p><p>A former walk-on turned captain at WSU from 2012-16, Henry returns to the Palouse from Nevada, where he spent the previous three years coaching the Wolfpack’s special teams unit all three seasons, nickelbacks the past two and linebackers in 2024. This fall, he mentored Nevada kick returner Ky Woods (second team all-Mountain West) and punt returner Gerick Robinson (honorable mention).</p><p>Henry’s college coaching experience also includes a 2023 stop at Portland State, where he coached the Vikings’ special teams unit and linebackers, a 2022-23 stint at USC where he worked as a senior defensive analyst and assistant linebackers coach; a 2019-21 shift at Oklahoma, where he served as a defensive graduate assistant; and a 2018 stop at Portland State, working as a defensive assistant for inside linebackers.</p><p>Henry’s coaching career began in 2017, when he spent a year as the linebackers and running backs coach at his alma mater  Skyview High School in Vancouver. </p><p>As a WSU player, Henry burst onto the scene in 2015 and 2016, appearing in 15 combined games with 11 starts across those two seasons. He finished his Cougar career with 103 total tackle s (7 for loss), one sack  and one interception across 43 total games. Henry arrived in Pullman in 2012 as a walk-on under the late coach Mike Leach, then earned a scholarship following the 2014 season, in which he played in 11 games, all on special teams.</p><p>Henry now takes over a WSU special teams unit that is looking to build on an up-and-down 2026 season. The Cougars are looking to retain two key pieces, punter Max Dean and placekicker Jack Stevens, the latter of whom followed a 1-for-6 start on field goals to finish with a sharper 12-for-21 season.</p><p>WSU is also set to lose punt/kick returner and safety Jaylen Thomas, who has announced his intention to enter the transfer portal, as well as receiver and returner Tank Hawkins Jr., who has done the same.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "d1527d20a1ab50f8",
-        "sport": "football",
         "medium": "text"
       },
       {
@@ -8290,7 +8356,7 @@
         "link": "http://www.spokesman.com/stories/2026/dec/11/tracking-which-washington-state-players-are-coming/",
         "link_kind": "item",
         "date": "2026-12-11T00:00:00+00:00",
-        "summary": "<p>PULLMAN — At Washington State and across the college football landscape, it’s transfer portal season.</p><p>The portal doesn&#8217;t open until Jan. 4, but with regular seasons over across the country, players are beginning to announce their plans to enter.</p><p>Below is a live tracker of Cougs in the portal. First is a list of the names, and further down are capsules on each player and their backgrounds. It’s being updated to reflect each player who enters the portal and each player who commits to the program.</p><p>It’s important to keep this in mind: Players can choose to withdraw their names from the portal. It&#8217;s likely that the players listed below have played their final snaps at WSU, but it’s no guarantee.</p><p>* = Full/part-time starter</p><p>** = Backup/third-string</p><p>*** = Walk-on</p><p><strong>Outgoing (26)</strong></p><p>Gage Jones, LB, rs-so.</p><p>Xavier Thorpe, rs-so.</p><p>Nylan Brown, jr.</p><p>Chris Lino, OL, rs-so.**</p><p>Maxwell Woods, RB, rs-so.*</p><p>Akio Martinson, DT, rs-jr.</p><p>Jordan Dees, WR, rs-so.</p><p>Caden Pinnick, QB, rs-so.*</p><p>Beau Baker, TE, rs-so.**</p><p>Ike Okafor, DT, rs-fr.</p><p>CJ Solis-Lumar, CB, so.**</p><p>Cash Landau, TE, rs-fr.</p><p>Malijah Tucker, DE, rs-fr.</p><p>Gaylon McNeal, safety, rs-fr.</p><p>Jshawn Frausto-Ramos, safety, rs-jr.</p><p>Tank Hawkins, WR, rs-so.*</p><p>Ryan McKendry, WR, so.</p><p>Jay Porter, WR, jr.***</p><p>Jevon Walker, WR, jr.***</p><p>Jaylen Thomas, safety, rs-so.*</p><p>DJ Warner, LB, jr.*</p><p>Erimus Wright, LB, rs-fr.</p><p>Jeremy Sousa, LS, jr.</p><p>Josh Lijesen, P, rs-so.</p><p>Sone Falealo, OL, rs-so.</p><p>Jorden Cunningham, OL, rs-fr.</p><p><strong>Incoming (0)</strong></p><h1><strong style=\"font-size: 1.17em;\">Outgoing</strong></h1><h2><strong>Dec. 20</strong></h2><p><strong>Gage Jones, LB</strong></p><p>In his third total season and second in action, Jones played just five snaps of defense, instead finding a niche on special teams: He played in all 12 games in that department. A native of the Boise area, Jones got on the field a bit more on defense last year, playing 51 snaps in seven games, but he saw that part of his role reduced this fall.</p><p><strong>Nylan Brown, LB</strong></p><p>A former Kent State transfer, Brown landed at WSU last winter to a fair amount of fanfare, and he figured to be a key part of the Cougars&#8217; defense this winter. But when the season rolled around, he played just 17 snaps in WSU&#8217;s first two games combined, signaling that he was farther down the depth chart than expected. Then, in the Cougs&#8217; win over FCS Duquesne, he went down with a season-ending foot injury.</p><p><strong>Xavier Thorpe, OL</strong></p><p>In his three years at WSU, Thorpe played only seven snaps of offense, all of which came in 2025. He did not see the field in 2024, his true freshman season, or in 2026.</p><p><strong style=\"font-size: 1.5em;\">Dec. 18</strong></p><p><a href=\"https://www.spokesman.com/stories/2026/dec/18/wsu-rb-maxwell-woods-to-enter-transfer-portal/\" target=\"_blank\"><strong>Maxwell Woods, RB</strong></a></p><p>Playing in all 12 games and making five starts, Woods totaled 72 carries for 410 yards and one touchdown, but he didn&#8217;t quite get the chance to realize his full potential in his two years at WSU. He played as few as 11 snaps this season, then just 15 in the Cougars&#8217; season finale, bringing a forgettable end to the trio of Kirby Vorhees-Woods-Leo Pulalasi, which was expected to be formidable.</p><p><strong>Chris Lino, OL</strong></p><p>A backup guard this fall, Lino played 17 snaps of offense in his two years at WSU, the majority coming in mop-up duty during WSU&#8217;s 73-7 win over Colorado State. Lino may have been a candidate to earn a starting role next season, especially because left guard Jonny Lester exhausted his eligibility, but it looks like Lino will play his next season of football elsewhere.</p><h2><strong>Dec. 17</strong></h2><p><strong>Akio Martinson, DT</strong></p><p>In his one season at WSU, the former JUCO transfer never saw the field in a game.</p><h2><strong>Dec. 16</strong></h2><p><strong>Jordan Dees, WR</strong></p><p>After transferring from FCS West Georgia last winter, Dees looked like a candidate to provide valuable depth at the receiver spot for the Cougars, but that much never came to fruition. Dees played just 19 snaps in two games, making no catches.</p><h2><strong style=\"font-size: 1.17em;\">Dec. 15</strong></h2><p><a href=\"https://www.spokesman.com/stories/2026/dec/15/wsu-qb-caden-pinnick-to-enter-transfer-portal/\" target=\"_blank\"><strong>Caden Pinnick, QB</strong></a></p><p>A former transfer from UC Davis, Pinnick started the first six games of the season for WSU, only to be benched for redshirt freshman Owen Eshelman in mid-October. Pinnick threw more interceptions (5) than touchdowns (3) in his time as the Cougars&#8217; starter, and after his six games at the controls, WSU’s offense scored just 12.6 points per game, which ranked No. 133 of 138 FBS teams in the country. The Cougs also produced 236 yards per game, one spot up from dead last, and their 8.5 yards per completion also ranked second-worst in the country.</p><p>One of the numbers that captures Pinnick&#8217;s problems the most is this: In six games, Pinnick took 11 sacks that Pro Football Focus characterized as QB-fault, which means the QB took too long to throw the ball, ran himself into pressure, etc. That number ranks No. 10 nationally, despite the fact that Pinnick played in roughly half the games of his peers.</p><p><strong>Beau Baker, TE</strong></p><p>Baker, originally a four-star prospect from small-town Kentucky, oozes with potential — but he never saw it come to fruition in his two years at WSU. In 23 games total, he caught only two passes for 24 yards and one touchdown, which came in the 2025 Apple Cup.</p><p>This fall, he played only 78 snaps of offense. He was the Cougs&#8217; third tight end, behind Trey Leckner and Jack Pedersen.</p><p><strong>Ike Okafor, DT</strong></p><p>A former transfer from Cal, Okafor played just 11 snaps in two games, heading to the portal after one season at WSU.</p><h2><strong>Dec. 14</strong></h2><p><strong>CJ Solis-Lumar, CB</strong></p><p>A former transfer from FCS Cal Poly, Solis-Lumar made some noise at the beginning of the season, playing as many as 31 snaps, which came at Kansas State. He enjoyed something of a middling role in the second half of the season, though, and he totaled 15 tackles (one for loss) to pair with three pass breakups in one season with the Cougars.</p><p><strong>Cash Landau, TE</strong></p><p>In two seasons at WSU, Landau made some nice plays in spring ball and fall camp, but he never saw the field in a game setting.</p><p><strong>Malijah Tucker, DE</strong></p><p>In two seasons at WSU, Tucker saw the field on just two occasions, both of which came in 2025.</p><p><strong>Gaylon McNeal, safety</strong></p><p>In his two seasons as a Cougar, McNeal played just one snap of special teams, which came in 2025.</p><h2><strong>Dec. 13</strong></h2><p><strong>Jshawn Frausto-Ramos, safety</strong></p><p>Last winter, Frausto-Ramos&#8217; acquisition was met with some noise considering he had previously played at Stanford and Arizona, but he didn&#8217;t make the same kind of impact at WSU. He played just 10 snaps in two games on defense in his one season at Washington State.</p><h2><strong>Dec. 12</strong></h2><p><strong>Tank Hawkins Jr., WR</strong></p><p>After transferring from the SEC&#8217;s Florida last winter, Hawkins amounted to one of WSU&#8217;s splashiest acquisitions of the offseason, but for a variety of reasons, his production didn&#8217;t quite add up to the hype. Hawkins played in all 12 games and started three, hauling in 34 catches for 190 yards this season.</p><p>Hawkins also returned three punts for 71 yards and one touchdown, which came in a blowout win over FCS Duquesne in September. With WSU veteran receiver Tony Freeman sidelined almost the entire year with a torn ACL, Hawkins had a chance to expand his role, but it became clear he wasn&#8217;t as polished a receiver as his counterpart.</p><p><strong>Ryan McKendry, WR</strong></p><p>McKendry, a former junior college transfer, never got on the field in his one season at WSU. He sustained an injury early in fall camp, and he was never healthy enough to make an impact in the Cougars&#8217; receiver corps.</p><p><strong>Jay Porter, WR</strong></p><p>A junior walk-on, Porter played only eight snaps of offense in his one season at WSU.</p><p><strong>Jevon Walker, WR</strong></p><p>Also a junior walk-on, Walker never saw the field in his one season on the Palouse.</p><h2><strong>Dec. 11</strong></h2><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>Jaylen Thomas, safety</strong></a></p><p>A former transfer from San Jose State, Thomas started all 12 games and totaled five interceptions, becoming the first Cougar defender to reach that single-season total in 13 years. Thomas was named an All Pac-12 First Team selection at both safety and punt returner, where he returned one punt for a touchdown against FCS Duquesne in September, underscoring the versatility and reliability he brought to coach Kirby Moore’s team.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>DJ Warner, LB</strong></a></p><p>Warner started 11 of 12 games in his one season at WSU, totaling 41 tackles (2 for loss) and 0.5 sacks. After starting his career at Kansas, transferring to SMU and taking his talents to WSU last winter, Warner enjoyed a big role in the first several weeks of the season. He played as many as 67 snaps in two games each. He regularly cleared the 50 snaps mark, a remarkable turn for an edge rusher turned linebacker.</p><p>But in the season’s last quarter or so, Warner’s playing time began to dip. He didn’t reach 40 snaps in any of the Cougars’ final three games of the season, including a season-low 20 snaps in the season finale against San Diego State.</p><p><strong>Erimus Wright, LB</strong></p><p>A class of 2025 prospect, Wright played 37 snaps on special teams this season, but he never got on the field as a linebacker in his two years at WSU. He had a bright future with the Cougars, but because of the team&#8217;s LB depth chart this fall, he was a bit away from playing time.</p><p><strong>Jeremy Sousa, LS</strong></p><p>A former JUCO transfer, Sousa never saw the field in his one season at WSU.</p><h2><strong>Dec. 9</strong></h2><p><strong>Josh Lijesen, punter</strong></p><p>A former transfer from Diablo Valley College and Laney College, Lijesen did not record any punts in his one season at WSU. He posted just one snap this season.</p><h2><strong>Dec. 8</strong></h2><p><strong>Sone Falealo, OL</strong></p><p>A former transfer from nearby Idaho, Falealo played only 23 total snaps of offense in his two seasons at WSU, underscoring the fact that he was a little ways away from playing time. Listed at 6-foot-6 and 290 pounds, Falealo has the tools and potential, but it didn&#8217;t come together for him at WSU.</p><h2><strong>Dec. 7</strong></h2><p><strong>Jorden Cunningam, OL</strong></p><p>In two seasons at WSU, Cunningham never saw the field.</p>",
+        "summary": "<p>PULLMAN — At Washington State and across the college football landscape, it’s transfer portal season.</p><p>The portal doesn&#8217;t open until Jan. 4, but with regular seasons over across the country, players are beginning to announce their plans to enter.</p><p>Below is a live tracker of Cougs in the portal. First is a list of the names, and further down are capsules on each player and their backgrounds. It’s being updated to reflect each player who enters the portal and each player who commits to the program.</p><p>It’s important to keep this in mind: Players can choose to withdraw their names from the portal. It&#8217;s likely that the players listed below have played their final snaps at WSU, but it’s no guarantee.</p><p>* = Full/part-time starter</p><p>** = Backup/third-string</p><p>*** = Walk-on</p><p><strong>Outgoing (29)</strong></p><p>Jeremiah Bernard, safety, jr.*</p><p>Jirah Leaupepetele, DT, rs-jr.*</p><p>Nick Bakken, OL, rs-so.*</p><p>Gage Jones, LB, rs-so.</p><p>Xavier Thorpe, rs-so.</p><p>Nylan Brown, jr.</p><p>Chris Lino, OL, rs-so.**</p><p>Maxwell Woods, RB, rs-so.*</p><p>Akio Martinson, DT, rs-jr.</p><p>Jordan Dees, WR, rs-so.</p><p>Caden Pinnick, QB, rs-so.*</p><p>Beau Baker, TE, rs-so.**</p><p>Ike Okafor, DT, rs-fr.</p><p>CJ Solis-Lumar, CB, so.**</p><p>Cash Landau, TE, rs-fr.</p><p>Malijah Tucker, DE, rs-fr.</p><p>Gaylon McNeal, safety, rs-fr.</p><p>Jshawn Frausto-Ramos, safety, rs-jr.</p><p>Tank Hawkins, WR, rs-so.*</p><p>Ryan McKendry, WR, so.</p><p>Jay Porter, WR, jr.***</p><p>Jevon Walker, WR, jr.***</p><p>Jaylen Thomas, safety, rs-so.*</p><p>DJ Warner, LB, jr.*</p><p>Erimus Wright, LB, rs-fr.</p><p>Jeremy Sousa, LS, jr.</p><p>Josh Lijesen, P, rs-so.</p><p>Sone Falealo, OL, rs-so.</p><p>Jorden Cunningham, OL, rs-fr.</p><p><strong>Incoming (0)</strong></p><h1><strong style=\"font-size: 1.17em;\">Outgoing</strong></h1><h2><strong>Dec. 21</strong></h2><p><strong>Jeremiah Bernard, safety</strong></p><p>A former transfer from FCS Cal Poly, Bernard turned in a nice year: He started the first eight games he was available for, totaling 34 tackles (2.5 for loss) and 0.5 sacks, becoming one of the Cougars&#8217; hardest hitters on defense. But he lost his starting spot in the season&#8217;s final few weeks to Jackquintin Bal. Bernard played just 11 snaps combined in WSU&#8217;s last two games of the season.</p><p><strong>Jirah Leaupepetele, DT</strong></p><p>A former transfer from nearby Eastern Washington, Leaupepetele totaled 33 tackles (four for loss), 2 1/2 sacks and one forced fumble, making his departure extremely consequential for WSU. An All Pac-12 honorable mention selection, he helped force a key goal-line stop in the Sept. 6 Apple Cup, one of the many highlight plays he engineered.</p><p><strong>Nick Bakken, OL</strong></p><p>Bakken, who started his career at FCS South Dakota State, earned an overall Pro Football Focus offensive grade of 64.0, third-best on the Cougars’ offensive line. He earned the offensive line’s best pass-blocking grade, a figure of 67.5, showing his potential early in his career. But it’s also true that he permitted one sack on 23 pressures, the second-most on the team, to go with nine penalties. Some of his growing pains became clear this season.</p><p>He have shown his warts, but he also flashed his potential in his first season as a starter. He recorded three games with no pressures allowed: Against Kansas State, Utah State and Texas State, fending off capable pass rushers in those contests. He also posted a PFF run-blocking grade of 76.0 in the K-State game, the best mark on the WSU offensive line.</p><h2><strong>Dec. 20</strong></h2><p><strong>Gage Jones, LB</strong></p><p>In his third total season and second in action, Jones played just five snaps of defense, instead finding a niche on special teams: He played in all 12 games in that department. A native of the Boise area, Jones got on the field a bit more on defense last year, playing 51 snaps in seven games, but he saw that part of his role reduced this fall.</p><p><strong>Nylan Brown, LB</strong></p><p>A former Kent State transfer, Brown landed at WSU last winter to a fair amount of fanfare, and he figured to be a key part of the Cougars&#8217; defense this winter. But when the season rolled around, he played just 17 snaps in WSU&#8217;s first two games combined, signaling that he was farther down the depth chart than expected. Then, in the Cougs&#8217; win over FCS Duquesne, he went down with a season-ending foot injury.</p><p><strong>Xavier Thorpe, OL</strong></p><p>In his three years at WSU, Thorpe played only seven snaps of offense, all of which came in 2025. He did not see the field in 2024, his true freshman season, or in 2026.</p><p><strong style=\"font-size: 1.5em;\">Dec. 18</strong></p><p><a href=\"https://www.spokesman.com/stories/2026/dec/18/wsu-rb-maxwell-woods-to-enter-transfer-portal/\" target=\"_blank\"><strong>Maxwell Woods, RB</strong></a></p><p>Playing in all 12 games and making five starts, Woods totaled 72 carries for 410 yards and one touchdown, but he didn&#8217;t quite get the chance to realize his full potential in his two years at WSU. He played as few as 11 snaps this season, then just 15 in the Cougars&#8217; season finale, bringing a forgettable end to the trio of Kirby Vorhees-Woods-Leo Pulalasi, which was expected to be formidable.</p><p><strong>Chris Lino, OL</strong></p><p>A backup guard this fall, Lino played 17 snaps of offense in his two years at WSU, the majority coming in mop-up duty during WSU&#8217;s 73-7 win over Colorado State. Lino may have been a candidate to earn a starting role next season, especially because left guard Jonny Lester exhausted his eligibility, but it looks like Lino will play his next season of football elsewhere.</p><h2><strong>Dec. 17</strong></h2><p><strong>Akio Martinson, DT</strong></p><p>In his one season at WSU, the former JUCO transfer never saw the field in a game.</p><h2><strong>Dec. 16</strong></h2><p><strong>Jordan Dees, WR</strong></p><p>After transferring from FCS West Georgia last winter, Dees looked like a candidate to provide valuable depth at the receiver spot for the Cougars, but that much never came to fruition. Dees played just 19 snaps in two games, making no catches.</p><h2><strong style=\"font-size: 1.17em;\">Dec. 15</strong></h2><p><a href=\"https://www.spokesman.com/stories/2026/dec/15/wsu-qb-caden-pinnick-to-enter-transfer-portal/\" target=\"_blank\"><strong>Caden Pinnick, QB</strong></a></p><p>A former transfer from UC Davis, Pinnick started the first six games of the season for WSU, only to be benched for redshirt freshman Owen Eshelman in mid-October. Pinnick threw more interceptions (5) than touchdowns (3) in his time as the Cougars&#8217; starter, and after his six games at the controls, WSU’s offense scored just 12.6 points per game, which ranked No. 133 of 138 FBS teams in the country. The Cougs also produced 236 yards per game, one spot up from dead last, and their 8.5 yards per completion also ranked second-worst in the country.</p><p>One of the numbers that captures Pinnick&#8217;s problems the most is this: In six games, Pinnick took 11 sacks that Pro Football Focus characterized as QB-fault, which means the QB took too long to throw the ball, ran himself into pressure, etc. That number ranks No. 10 nationally, despite the fact that Pinnick played in roughly half the games of his peers.</p><p><strong>Beau Baker, TE</strong></p><p>Baker, originally a four-star prospect from small-town Kentucky, oozes with potential — but he never saw it come to fruition in his two years at WSU. In 23 games total, he caught only two passes for 24 yards and one touchdown, which came in the 2025 Apple Cup.</p><p>This fall, he played only 78 snaps of offense. He was the Cougs&#8217; third tight end, behind Trey Leckner and Jack Pedersen.</p><p><strong>Ike Okafor, DT</strong></p><p>A former transfer from Cal, Okafor played just 11 snaps in two games, heading to the portal after one season at WSU.</p><h2><strong>Dec. 14</strong></h2><p><strong>CJ Solis-Lumar, CB</strong></p><p>A former transfer from FCS Cal Poly, Solis-Lumar made some noise at the beginning of the season, playing as many as 31 snaps, which came at Kansas State. He enjoyed something of a middling role in the second half of the season, though, and he totaled 15 tackles (one for loss) to pair with three pass breakups in one season with the Cougars.</p><p><strong>Cash Landau, TE</strong></p><p>In two seasons at WSU, Landau made some nice plays in spring ball and fall camp, but he never saw the field in a game setting.</p><p><strong>Malijah Tucker, DE</strong></p><p>In two seasons at WSU, Tucker saw the field on just two occasions, both of which came in 2025.</p><p><strong>Gaylon McNeal, safety</strong></p><p>In his two seasons as a Cougar, McNeal played just one snap of special teams, which came in 2025.</p><h2><strong>Dec. 13</strong></h2><p><strong>Jshawn Frausto-Ramos, safety</strong></p><p>Last winter, Frausto-Ramos&#8217; acquisition was met with some noise considering he had previously played at Stanford and Arizona, but he didn&#8217;t make the same kind of impact at WSU. He played just 10 snaps in two games on defense in his one season at Washington State.</p><h2><strong>Dec. 12</strong></h2><p><strong>Tank Hawkins Jr., WR</strong></p><p>After transferring from the SEC&#8217;s Florida last winter, Hawkins amounted to one of WSU&#8217;s splashiest acquisitions of the offseason, but for a variety of reasons, his production didn&#8217;t quite add up to the hype. Hawkins played in all 12 games and started three, hauling in 34 catches for 190 yards this season.</p><p>Hawkins also returned three punts for 71 yards and one touchdown, which came in a blowout win over FCS Duquesne in September. With WSU veteran receiver Tony Freeman sidelined almost the entire year with a torn ACL, Hawkins had a chance to expand his role, but it became clear he wasn&#8217;t as polished a receiver as his counterpart.</p><p><strong>Ryan McKendry, WR</strong></p><p>McKendry, a former junior college transfer, never got on the field in his one season at WSU. He sustained an injury early in fall camp, and he was never healthy enough to make an impact in the Cougars&#8217; receiver corps.</p><p><strong>Jay Porter, WR</strong></p><p>A junior walk-on, Porter played only eight snaps of offense in his one season at WSU.</p><p><strong>Jevon Walker, WR</strong></p><p>Also a junior walk-on, Walker never saw the field in his one season on the Palouse.</p><h2><strong>Dec. 11</strong></h2><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>Jaylen Thomas, safety</strong></a></p><p>A former transfer from San Jose State, Thomas started all 12 games and totaled five interceptions, becoming the first Cougar defender to reach that single-season total in 13 years. Thomas was named an All Pac-12 First Team selection at both safety and punt returner, where he returned one punt for a touchdown against FCS Duquesne in September, underscoring the versatility and reliability he brought to coach Kirby Moore’s team.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>DJ Warner, LB</strong></a></p><p>Warner started 11 of 12 games in his one season at WSU, totaling 41 tackles (2 for loss) and 0.5 sacks. After starting his career at Kansas, transferring to SMU and taking his talents to WSU last winter, Warner enjoyed a big role in the first several weeks of the season. He played as many as 67 snaps in two games each. He regularly cleared the 50 snaps mark, a remarkable turn for an edge rusher turned linebacker.</p><p>But in the season’s last quarter or so, Warner’s playing time began to dip. He didn’t reach 40 snaps in any of the Cougars’ final three games of the season, including a season-low 20 snaps in the season finale against San Diego State.</p><p><strong>Erimus Wright, LB</strong></p><p>A class of 2025 prospect, Wright played 37 snaps on special teams this season, but he never got on the field as a linebacker in his two years at WSU. He had a bright future with the Cougars, but because of the team&#8217;s LB depth chart this fall, he was a bit away from playing time.</p><p><strong>Jeremy Sousa, LS</strong></p><p>A former JUCO transfer, Sousa never saw the field in his one season at WSU.</p><h2><strong>Dec. 9</strong></h2><p><strong>Josh Lijesen, punter</strong></p><p>A former transfer from Diablo Valley College and Laney College, Lijesen did not record any punts in his one season at WSU. He posted just one snap this season.</p><h2><strong>Dec. 8</strong></h2><p><strong>Sone Falealo, OL</strong></p><p>A former transfer from nearby Idaho, Falealo played only 23 total snaps of offense in his two seasons at WSU, underscoring the fact that he was a little ways away from playing time. Listed at 6-foot-6 and 290 pounds, Falealo has the tools and potential, but it didn&#8217;t come together for him at WSU.</p><h2><strong>Dec. 7</strong></h2><p><strong>Jorden Cunningam, OL</strong></p><p>In two seasons at WSU, Cunningham never saw the field.</p>",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -9720,20 +9786,6 @@
         "medium": "text"
       },
       {
-        "title": "Washington State's defense stands tall in win over Aztecs | Recap and highlights",
-        "link": "http://www.spokesman.com/stories/2026/nov/28/washington-state-hosts-san-diego-state-in-rematch-/",
-        "link_kind": "item",
-        "date": "2026-11-28T00:00:00+00:00",
-        "summary": "<p>PULLMAN — The hush of noise mushroomed over the field, a collective gasp at the sight taking place. Down near midfield was Washington State quarterback Owen Eshelman, holding his knee, a gaggle of teammates and coaches surrounding him.</p><p>The Cougars had run only three offensive plays in Saturday’s game, their season-finale home matchup against San Diego State, and their quarterback of the future would not play in the remainder of it. He hobbled to the locker room, sending a worry through the sparse crowd, the result of the Cougs’ forgettable 2-9 season ending the weekend after Thanksgiving.</p><p>Afterward, WSU coaches swapped in Julian Dugger at quarterback, entrusting him to squeeze one more win out of this campaign. Would he deliver?</p><p>WSU ended this season with a 20-14 win over San Diego State because the answer was yes. Dugger played a central role in the Cougars’ ability to grind out their third win in their final game of the season, producing 185 of his team’s 338 rushing yards, needing to throw only six passes to cross the finish line. In fact, his last passing attempt came in the second quarter.</p><p>The Cougars had to sweat this one out, needing one final stop in the final two minutes from their defense, which obliged. Safety Jaylen Thomas, who picked off his fifth pass of the season earlier in the game, broke up a key pass downfield, and the Aztecs couldn’t recover.</p><p>It was just the second FBS win of the season for WSU, whose defense held SDSU to just 222 total yards, including just one touchdown after the first quarter. After going down a touchdown early, the Cougs followed with 17 straight points, getting a late field goal from kicker Jack Stevens to put this one out of reach.</p><p>In coach Kirby Moore’s debut season, the Cougs finish with a 3-9 overall record and 2-6 mark in Pac-12 play, ending their season by winning two of their last three games. They lost as many as six straight games, but with victories over Colorado State and SDSU in the last three weeks, they can head into winter with something resembling momentum.</p><p>Headed into the game, a flex matchup courtesy of the Pac-12’s effort to position its best team for the College Football Playoff, a strange set of circumstances hovered over the operation. San Diego State had already secured its bid to next weekend’s Pac-12 championship game against Boise State. The Aztecs were never making the playoff, but with a win here on Saturday, the Aztecs could earn themselves a better bowl game.</p><p>Would they go for a win? Or play it safe and keep their key players fresh for the game that matters far more?</p><!--[video id=6416]--><p>As the first half yielded to the second, the answer became clear. San Diego State didn’t exactly play with a sense of urgency on offense, choosing to keep the ball on the ground and run some clock. Quarterback Stone Saunders completed only 7 of 25 passes for 113 yards, one touchdown and oen interception, which sailed into the arms of Thomas in the second frame.</p><p>With that pick, which was confirmed via replay, Thomas grabbed his fifth interception of the season. That’s the most by a WSU defender since 2013, when former safety Deone Bucanan also totaled six. That does a pretty good job of capturing Thomas’ season, the playmaking and the timeliness, making his transition from cornerback to safety look seamless.</p><p>The Cougs were also in a position they rarely are this time of year. They had been eliminated from bowl eligibility since late October, and with the Apple Cup no longer an end-of-season affair, this final game took on a different feel. Official attendance read 17,302, a seemingly generous number considering the number of empty seats, and WSU didn’t have much to play for outside of pride and a willingness to send out 12 seniors on the right note.</p><p>San Diego State drew first blood in the opening period, scoring on a 66-yard screen pass to running back Lucky Sutton, who galloped past everyone to the end zone. That happened shortly after Eshelman went down with his injury, fostering a catastrophic feel at Gesa Field: Within less than 10 minutes, the Cougars had suffered an injury to their quarterback and fell behind in their final game of the season.</p><p>But the Cougars did well to respond, following with a long scoring drive, keyed by two long Dugger rushes. On one, he surged into the second level and broke free for a 46-yard rush, the longest of his career. On the other, he followed blockers and raced into the end zone from 11 yards out, tying the game at 7-all.</p><p>The Cougs added on in the second and third quarters, getting a 29-yard field goal from kicker Jack Stevens and a three-yard rush from Vorhees, whose score punctuated a nice sustained drive from the hosts. With that touchdown, WSU took a 17-7 lead early in the third frame.</p><p>With the offseason now here, WSU will do its best to retain key players. Eshelman will likely be near the top. The list will also likely include linebacker Isaiah Hung, Vorhees, running back Maxwell Woods, defensive end Matyus McLain, offensive linemen Ashton Tripp and Nick Bakken, plus defensive linemen Kaden Beatty and Jirah Leaupepetele.</p><p><a href=\"https://stats.statbroadcast.com/broadcast/?id=694898\" target=\"_blank\">BOX SCORE</a></p><!--[photoset id=13278]--><!--[teaser id=1367192]--><!--[teaser id=1367190]--><!--[teaser id=1367178]--><!--[teaser id=1367196]--><!--[teaser id=1367197]--><h3>Stevens gives Cougs breathing room</h3><p><strong>4th, 3:01 - WSU 20, SDSU 14:</strong> Jack Stevens makes a 40-yard field goal.</p><p>The Azteks will have a shot at a go-ahead touchdown.</p><hr/><h3>Aztecs close gap</h3><p><strong>4th, 8:36 - WSU 17, SDSU 14:</strong> Lucky Sutton scores on a 5-yard plunge to cut into WSU&#8217;s lead.</p><p>Sutton is up to 83 yards.</p><hr/><h3>Vorhees extends WSU&#8217;s lead</h3><p><strong>3rd, 11:32 - WSU 17, SDSU 7:</strong> Kirby Vorhees takes a direct snap and scores a 3-yard touchdown.</p><!--[embed id=12572]--><hr/><h3>Thomas makes INT</h3><p><strong>2nd, 1:46 - WSU 10, SDSU 7:</strong> Jaylen Thomas makes a sideline interception to give the Cougars the ball on their own 42.</p><!--[embed id=12571]--><hr/><h3>Stevens gives Cougs the lead</h3><p><strong>2nd, 10:26 - WSU 10, SDSU 7:</strong> Jack Stevens makes a 29-yard field goal to break the tie.</p><hr/><h3>Woods fumbles</h3><p><strong>1st, 5:14 - WSU 7, SDSU 7:</strong> Maxwell Woods fumbles near midfield and is recovered by SDSU defender Gavriel Lightfoot.</p><hr/><h3>Dugger provides spark</h3><p><strong>1st, 7:01 - WSU 7, SDSU 7:</strong> Dugger rushes for an 11-yard touchdown. A 46-yard scamper from Dugger kickstarted the scoring drive.</p><!--[embed id=12570]--><hr/><h3>SDSU strikes first</h3><p><strong>1st, 10:38, SDSU 7, WSU 0:</strong> Javion Kinnard takes a screen pass 66 yards for a touchdown.</p><!--[embed id=12568]--><hr/><h3>Eshelman appears injured</h3><p><strong>1st, 11:31 - WSU 0, SDSU 0:</strong> Quarterback Owen Eshelman limps into the medical tent after appearing to injure a knee after being sacked.</p><hr/><h3>Pregame</h3><p>Washington State will look to send its <a href=\"https://www.spokesman.com/stories/2026/nov/27/in-season-finale-wsu-looks-to-send-out-12-seniors-/\" target=\"_blank\">seniors and fans off on a high note</a> in a rematch with San Diego State.</p><p>Without bowl eligibility, it’s the <a href=\"https://www.spokesman.com/stories/2026/nov/27/ill-be-a-coug-forever-the-wisdom-that-shaped-keith/\" target=\"_blank\">season finale for the Cougars</a>, who are taking on the Aztecs for a second time this season as part of the Pac-12’s new flex week, an invention to position its best team for the College Football Playoff.</p><p>Saturday’s game brings a rare dynamic because San Diego State (6-5, 5-2 Pac-12) has already clinched a spot in next weekend’s Pac-12 championship game, which will be a second trip to Boise State in three games. <a href=\"https://www.spokesman.com/stories/2026/nov/24/rb-rotations-tilting-kirby-moore-clarifies-good-lu/\" target=\"_blank\">The Cougars</a> (2-9, 1-6) will try to sour the end of the Aztecs&#8217; regular season.</p><p>SDSU coach Sean Lewis indicated the team won’t be resting players despite a spot in the conference championship game already secured.</p><p>“You play to win the games,&#8221; Lewis said. &#8220;We have great momentum in our sails right now. … There’s a big difference between 7-5 and 6-6. 6-6 sure feels like you’re kissing your sister a little bit, so we’re going to go play it to win it.”</p><p>The game is set to kick off at 3:30 p.m. on The CW.</p><p><strong>Series history</strong></p><p>Washington State holds a slim 3-2 series lead over San Diego State. <a href=\"https://www.spokesman.com/stories/2026/nov/27/why-san-diego-state-will-beat-washington-state-the/\" target=\"_blank\">The Aztecs won the latest meeting</a> on Oct. 31 at a rainy Snapdragon Stadium 26-20.</p><p><strong>Notable stat</strong></p><p>In its past two games, San Diego State has allowed only <a href=\"https://www.spokesman.com/stories/2026/nov/27/washington-states-keys-to-victory-against-san-dieg/\" target=\"_blank\">162 combined rushing yards</a>, limiting Utah State to 61 and Boise State to 101.</p><h3>Game preview</h3><!--[teaser id=1367116]--><!--[teaser id=1367123]--><!--[teaser id=1367122]--><h3>More on the Cougs</h3><!--[teaser id=1367014]--><!--[teaser id=1366990]--><!--[teaser id=1366913]--><!--[teaser id=1366842]-->",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "4659524342d93409",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Women’s Basketball Wraps Up Cancun Challenge with Overtime Battle",
         "link": "https://wsucougars.com/news/2026/11/27/womens-basketball-wraps-up-cancun-challenge-with-overtime-battle",
         "link_kind": "item",
@@ -10057,10 +10109,7 @@
         "source": "Washington State Athletics",
         "id": "f785e27df03940e1",
         "sport": "mbb",
-        "medium": "text",
-        "also": [
-          "The Spokesman-Review"
-        ]
+        "medium": "text"
       },
       {
         "title": "PAC-12 FOOTBALL IS GETTING WILD! Boise State UPSET, WSU CRUSHED & Week 12 Preview | Pac Pulse",
@@ -11260,20 +11309,6 @@
         "medium": "text"
       },
       {
-        "title": "Washington State women blow out Idaho for first win of season",
-        "link": "http://www.spokesman.com/stories/2026/nov/09/washington-state-women-blow-out-idaho-for-first-wi/",
-        "link_kind": "item",
-        "date": "2026-11-09T00:00:00+00:00",
-        "summary": "<p>PULLMAN – The Idaho women’s basketball team  struggled to find its rhythm  after a major upset of Gonzaga.</p><p>Washington State made sure the Vandals didn’t roll up two wins over Pac-12 teams in a row, cruising to a 76-53 victory at Beasley Coliseum.</p><p>The Cougars (1-2) nailed six 3-pointers in the first quarter en route to a 44-15 halftime lead over the Vandals (2-1).</p><p>Washington State’s Mackenzie Chatfield (18 points), Alex Covill (17) and Eleonora Villa (16) paved the way for the Cougars first win, after dropping previous games to California and Oregon.</p><p>Idaho was held to 28% from the field, including 2 of 20 in the second quarter. Hope Hassmann and Ana Pinheiro, the two stars of Idaho’s win over Gonzaga on Friday, combined to shoot 10-for-33.</p><p><span class=\"print_trim\">Idaho turns to its home opener against Walla Walla on Sunday, while Washington State hosts Southern Utah Friday.</span></p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "4ddcec4ba59036e8",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Women’s Basketball to Host Idaho for Monday Home Opener",
         "link": "https://wsucougars.com/news/2026/11/08/womens-basketball-to-host-idaho-for-monday-home-opener",
         "link_kind": "item",
@@ -11301,34 +11336,6 @@
         "extent": "3h 7m",
         "sport": "all",
         "medium": "audio"
-      },
-      {
-        "title": "Cougars Fall in Tight Battle at Oregon, 64-57",
-        "link": "https://wsucougars.com/news/2026/11/06/cougars-fall-in-tight-battle-at-oregon-64-57",
-        "link_kind": "item",
-        "date": "2026-11-07T05:41:53+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "2edb32648d91604d",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "WSU WBB: Kamie Ethridge | Oregon Postgame | 11/6/26",
-        "link": "https://wsucougars.com/news/2026/11/06/wsu-wbb-kamie-ethridge-oregon-postgame-11626",
-        "link_kind": "item",
-        "date": "2026-11-07T04:54:33+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "4fee337c554ca041",
-        "sport": "wbb",
-        "medium": "text"
       }
     ]
   }
