@@ -41857,6 +41857,171 @@
         "James Crepea"
       ],
       "run": "run_2026-12-21-1440"
+    },
+    "1a107229f2586cd9": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The whole piece analyzes Gonzaga men's basketball's losses, ranking, and analytics standing.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-22-0240"
+    },
+    "1fff552f5a0c6cb4": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports two Washington State football starters entering the transfer portal.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-22-0240"
+    },
+    "36c8bdb3701452e6": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Washington State football hiring a new special teams coordinator.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-22-0240"
+    },
+    "5612ac5606a5c9b3": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Washington State women's basketball's rally to beat Holy Cross 44-43.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-22-0240"
+    },
+    "58261374a7e02df7": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Title frames this as Oregon State's preparation for its Poinsettia Bowl opponent.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "The summary text itself describes only Stanford's quarterback, so whether Oregon State is 'about' or merely 'involves' rests on the title's framing alone.",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-22-0240"
+    },
+    "583219df84fe7f4c": {
+      "subjects": {
+        "texas-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps Texas State football's 65-17 Idaho Potato Bowl win play by play.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ayden Oredson"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-22-0240"
+    },
+    "6588b70fb0981ea8": {
+      "subjects": {
+        "washington-state/mens-basketball": "involves"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Previews Eastern Washington's game against Washington State, the substantive opponent throughout.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Dan Thompson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-22-0240"
+    },
+    "6fa972755059422b": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about",
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews both Fresno State basketball teams' games Tuesday in equal depth.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-22-0240"
+    },
+    "85b11227ced2f0c0": {
+      "subjects": {
+        "san-diego-state/mens-soccer": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Covers four San Diego State men's soccer players' All-Pac-12 honors in detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Andres Piceno"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-22-0240"
+    },
+    "c72c8f0687655659": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Recaps the Fresno State women's 78-53 win over Texas A&M-Corpus Christi in detail.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-22-0240"
+    },
+    "d55121f97654f6f4": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports an Oregon State football player's acceptance of a Senior Bowl invite.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-22-0240"
     }
   },
   "runs": {
@@ -49013,6 +49178,30 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 14.254925700370222,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-22-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-22T02:39:14.606923+00:00",
+      "items": 11,
+      "verdict_counts": {
+        "publish": 11
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 25.26180429989472,
       "tokens": null,
       "tokens_source": null
     }
