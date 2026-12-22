@@ -42022,6 +42022,106 @@
         "James Crepea"
       ],
       "run": "run_2026-12-22-0240"
+    },
+    "3511163140f5bf2f": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The weekly honors go to Air Force, Nevada and Wyoming players, none from the nine schools; Colorado State appears only as the losing opponent in box-score stats.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-22-1441"
+    },
+    "6fdadfdca5012c70": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about",
+        "boise-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Daniel Freitag and Legend Smiley of Oregon State and Damari Wheeler-Thomas of Boise State each get a dedicated write-up as the piece's subjects.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-22-1441"
+    },
+    "9f3a2f10f44a3090": {
+      "subjects": {
+        "utah-state/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "about",
+        "oregon-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "about",
+        "boise-state/mens-basketball": "about",
+        "texas-state/mens-basketball": "about",
+        "colorado-state/mens-basketball": "about",
+        "fresno-state/mens-basketball": "about",
+        "washington-state/mens-basketball": "about",
+        "conference": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The rankings run school-by-school through all nine conference members' men's basketball teams, with the PAC-12 itself the organizing frame.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-22-1441"
+    },
+    "db186eaa1d756c64": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The rankings cover remaining Mountain West teams, none of the nine schools; Colorado State appears only as the losing opponent in a one-line note inside Nevada's write-up.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-22-1441"
+    },
+    "ed81d94280788197": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary both name Oregon State's Beavers and a basketball loss to New Mexico, but neither states men's or women's, so only the department can be keyed.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-22-1441"
+    },
+    "f8661fcf16f3e8e9": {
+      "subjects": {
+        "texas-state/football": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Western Michigan",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The whole piece previews Texas State's Potato Bowl matchup with kickoff time, TV coverage and odds.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-22-1441"
     }
   },
   "runs": {
@@ -49202,6 +49302,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 25.26180429989472,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-22-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-22T14:39:07.370099+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "drop": 2,
+        "publish": 4
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "f8661fcf16f3e8e9",
+          "source": "Mountain West Connection",
+          "phrase": "Western Michigan",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 11.008882599882782,
       "tokens": null,
       "tokens_source": null
     }
