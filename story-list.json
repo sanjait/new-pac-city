@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-22T14:03:23.122809+00:00",
+  "generated_at": "2026-12-23T02:03:00.252604+00:00",
   "teams": {
     "conference": [
+      {
+        "title": "Winter Pac-12 Players of the Week",
+        "link": "http://pac-12.com/news/2026/12/23/winter-pac-12-players-of-the-week.aspx",
+        "link_kind": "item",
+        "date": "2026-12-22T15:45:13+00:00",
+        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/8/25/POTW.png\" /><br /><br />Below is the composite list for Pac-12 Players of the Week for the Winter spanning Men's and Women's Basketball, Wrestling, and Swimming and Diving.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Pac-12 Conference",
+        "id": "edd67529212cc16a",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Mountaintop View 12-22-26",
+        "link": "https://www.mwcconnection.com/mountain-west-news/97823/mountain-west-pac-12-football-basketball-aztecs-bison",
+        "link_kind": "item",
+        "date": "2026-12-22T14:00:00+00:00",
+        "summary": "San Diego State adds NDSU, Villanova to 2027 football schedule The bitterness between Pac-12 fans and Mountain West fans will add some fuel to the fire. The Pac-12 and Mountain West championship game losers, San Diego State and North Dakota State, will face off next season. The Aztecs have a bunch of other scheduling details [&#8230;]",
+        "author": "JeremyRodrigues",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "9f11b6ae9ef027a0",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "2026-27 Mountain West Basketball Power Rankings: Dec. 21",
         "link": "https://www.mwcconnection.com/mountain-west-basketball/97798/2026-27-mountain-west-basketball-power-rankings-dec-21",
@@ -171,20 +199,6 @@
         "medium": "text"
       },
       {
-        "title": "MWCConnection Reacts Results: Will Boise State cover the spread?",
-        "link": "https://www.mwcconnection.com/boise-state-broncos-football/97710/boise-state-broncos-college-football-playoffs-fanduel-odds-texas-longhorns",
-        "link_kind": "item",
-        "date": "2026-12-19T15:00:00+00:00",
-        "summary": "This post is brought to you by FanDuel, a proud partner of SBNation. Broncos will cover the spread. According to the voters in this poll, the Boise State Broncos will be able to cover the spread against Texas in their College Football Playoff game later today. At least 42% of the voters think so anyway. [&#8230;]",
-        "author": "Mike Wittmann",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "e571db89b61d65a8",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Re-Seeding the College Football Playoff by Coaches Playing Careers",
         "link": "https://pressbreak.substack.com/p/re-seeding-the-college-football-playoff",
         "link_kind": "item",
@@ -349,20 +363,6 @@
         "channel_url": "",
         "source": "Press Break",
         "id": "f4a13845c3d0cb01",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Statement from Pac-12 Commissioner Teresa Gould",
-        "link": "http://pac-12.com/news/2026/12/10/general-statement-from-pac-12-commissioner-teresa-gould.aspx",
-        "link_kind": "item",
-        "date": "2026-12-09T16:54:40+00:00",
-        "summary": "<img src=\"http://pac-12.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/12_09_26_Teresa_Gould_Statement_16x9_Header_Image_6.png\" /><br /><br />Pac-12 Commissioner Teresa Gould released the following statement today following the advancement of the Protect College Sports Act through the House Rules Committee:\n\nAfter nearly 40 years in college athletics, and as one of only a few women ever to serve as commissioner of a Football Bowl Subdivision (FBS) conference, I have seen firsthand what competing at the highest level does for young women. It builds confidence, opens doors and shapes leaders. Women's and Olympic sports are more popular than ever, and now is the time to protect that momentum and build on it, not put it at risk.\n\nI am thrilled that the House Rules Committee voted today to advance the Protect College Sports Act (PCSA) to the House floor. This bill is our last chance for federal legislation to deliver stability for college athletics and secure a wide range of benefits for student-athletes now and into the future. The PCSA gives college sports the best path to preserve, support and grow the programs that serve thousands of student-athletes and help develop our nation's Olympians.\n\nAll those in college sports who want to protect women athletes share a collective goal: making sure the opportunities that have shaped generations of women athletes are there for the next one. The PCSA includes dedicated protections for women's and Olympic sports. Without them, these programs face an uncertain future in a landscape with no guardrails.\n\nI urge members of the House to pass the bill and protect the future of women's and Olympic sports.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Pac-12 Conference",
-        "id": "e62fa3ad952ff611",
         "sport": "all",
         "medium": "text"
       },
@@ -564,6 +564,20 @@
       }
     ],
     "Boise State": [
+      {
+        "title": "Borcherding, Harms Lead Broncos to Victory over Saint Mary's",
+        "link": "https://broncosports.com/news/2026/12/22/womens-basketball-borcherding-harms-lead-broncos-to-victory-over-saint-mary-s",
+        "link_kind": "item",
+        "date": "2026-12-22T23:45:00+00:00",
+        "summary": "<img alt=\"Mason Borcherding\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC05483__1_.JPG\" /><br /><br />Boise State defeated Saint Mary's 87-71 in ExtraMile Arena, Tuesday afternoon.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "d1a708b2ad69ebc1",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Boise State Falls to Santa Clara in Capistrano Invitational",
         "link": "https://broncosports.com/news/2026/12/21/mens-basketball-boise-state-falls-to-santa-clara-in-capistrano-invitational",
@@ -1154,20 +1168,6 @@
         "medium": "text"
       },
       {
-        "title": "Quinn Picks Up Pac-12 Freshman of the Week",
-        "link": "https://broncosports.com/news/2026/11/30/womens-basketball-quinn-picks-up-pac-12-freshman-of-the-week",
-        "link_kind": "item",
-        "date": "2026-11-30T22:00:00+00:00",
-        "summary": "<img alt=\"Mason Quinn going for a layup\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/QuinnMason_20261106_PortlandState_003.jpg\" /><br /><br />Mason Quinn earned Pac-12 Freshman of the Week, the conference announced Monday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "bec65e8ab54d10dd",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Rams Tears Refill: Boise State at CSU Recap",
         "link": "https://firstkickwasgood.com/2026/11/28/rams-tears-repeat-boise-state-at-csu-recap/",
         "link_kind": "item",
@@ -1313,6 +1313,20 @@
       }
     ],
     "Colorado State": [
+      {
+        "title": "Familiar Faces Grace Basketball Benches",
+        "link": "https://csurams.com/news/2026/12/22/ramwire-familiar-faces-grace-basketball-benches",
+        "link_kind": "item",
+        "date": "2026-12-22T19:00:00+00:00",
+        "summary": "<img alt=\"GAs\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/21/gafish.jpg\" /><br /><br />Former players remain in game as Rams",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Colorado State Athletics",
+        "id": "0855ced544a1afa3",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Rams Shoot Past Owls",
         "link": "https://csurams.com/news/2026/12/20/mens-basketball-rams-shoot-past-owls",
@@ -1683,20 +1697,6 @@
         "medium": "audio"
       },
       {
-        "title": "Cold Shooting Hurts Rams in Boulder",
-        "link": "https://csurams.com/news/2026/12/5/mens-basketball-cold-shooting-hurts-rams-in-boulder",
-        "link_kind": "item",
-        "date": "2026-12-06T05:59:00+00:00",
-        "summary": "<img alt=\"Jojo McIver\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/DSC02635.jpg\" /><br /><br />CSU shoots 32.0% in the loss",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Colorado State Athletics",
-        "id": "cc3cdf699db52d80",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Defense Delivers in Rams Victory",
         "link": "https://csurams.com/news/2026/12/5/womens-basketball-defense-delivers-in-rams-victory",
         "link_kind": "item",
@@ -1840,20 +1840,6 @@
         "medium": "text"
       },
       {
-        "title": "Murphy Career-High Leads Rams to Win",
-        "link": "https://csurams.com/news/2026/11/26/womens-basketball-murphy-career-high-leads-rams-to-win",
-        "link_kind": "item",
-        "date": "2026-11-26T22:25:00+00:00",
-        "summary": "<img alt=\"McKenna Murphy\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/26/2N8A0082.jpg\" /><br /><br />Colorado State picks up Thanksgiving Day victory",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Colorado State Athletics",
-        "id": "b6e01867690e5065",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "The Jim Mora Football Show 11-25-26",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/1ea58808-4c42-4b9b-bc7c-2e4ed57ef64a.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
         "link_kind": "enclosure",
@@ -1915,6 +1901,35 @@
       }
     ],
     "Fresno State": [
+      {
+        "title": "2026 Bulldogs in the NFL: Week 15",
+        "link": "https://gobulldogs.com/news/2026/12/22/football-2026-bulldogs-in-the-nfl-week-15",
+        "link_kind": "item",
+        "date": "2026-12-22T20:42:00+00:00",
+        "summary": "<img alt=\"Green Bay Packers safety Evan Williams (33) reacts after an incomplete pass intended for Miami Dolphins wide receiver Chris Bell\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/img_tag_reuters.com_2026_newsml_MT1USATODAY30636164_180404556_xO18a.jpg\" /><br /><br />Week 15 of the NFL is in the books; let's see how the former Bulldogs are doing across the league.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "f66f644c265dbbc0",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Fresno State Head Coaching Search",
+        "link": "https://redwavereport.podbean.com/e/fresno-state-head-coaching-search/",
+        "link_kind": "item",
+        "date": "2026-12-22T19:02:20+00:00",
+        "summary": "<p>Lucio Ourique and Jackson Moore are back to give you all the latest coverage of the Fresno State Football head coaching search. Thank you for listening and enjoy the show. </p>",
+        "author": "",
+        "duration": 2863,
+        "channel_url": "",
+        "source": "The Red Wave Report",
+        "id": "13f1ce3a16807b83",
+        "extent": "48 min",
+        "sport": "all",
+        "medium": "audio"
+      },
       {
         "title": "Bulldogs look to close homestand unbeaten against Hawai‘i",
         "link": "https://gobulldogs.com/news/2026/12/21/womens-basketball-bulldogs-look-to-close-homestand-unbeaten-against-hawai-i",
@@ -2655,20 +2670,6 @@
         "medium": "audio"
       },
       {
-        "title": "2026 Bulldogs in the NFL: Week 12",
-        "link": "https://gobulldogs.com/news/2026/11/30/football-2026-bulldogs-in-the-nfl-week-12",
-        "link_kind": "item",
-        "date": "2026-12-01T04:04:00+00:00",
-        "summary": "<img alt=\"NFL: Green Bay Packers at Los Angeles Rams\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/img_tag_reuters.com_2026_newsml_MT1USATODAY30454338_1636505234_rHhya.jpg\" /><br /><br />Week 12 of the NFL is in the books; let's see how the former Bulldogs are doing across the league.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "1ff1876a4af3e4b4",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Fresno State parts ways with Offensive Coordinator Josh Davis",
         "link": "https://www.yourcentralvalley.com/bulldog-sports/reports-fresno-state-fires-offensive-coordinator-josh-davis/",
         "link_kind": "item",
@@ -2799,6 +2800,34 @@
       }
     ],
     "Gonzaga": [
+      {
+        "title": "PCSA eliminates eligibility concerns for quartet of Gonzaga men's, women's players",
+        "link": "http://www.spokesman.com/stories/2026/dec/22/pcsa-eliminates-eligibility-concerns-for-quartet-o/",
+        "link_kind": "item",
+        "date": "2026-12-22T00:00:00+00:00",
+        "summary": "<p>Mark Few believes the newly-passed Protect College Sports Act will help preserve the sanctity of college athletics for years to come, but it should also give his current Gonzaga roster some much-needed clarity in the short term.</p><p>The NCAA sent a memo to its member schools Tuesday clarifying the governing body’s position on class of 2022 high school graduates – something that had become a point of discussion after the PCSA, which codifies age-based 5-for-5 eligibility rules, passed through the U.S. Senate late Saturday night.</p><p>“After the law takes effect, the age-based eligibility model may be applied to any student-athlete who is enrolled a Division I or II institution or who enrolls thereafter,” the memo read. “This includes individuals who exhausted four seasons of eligibility at the conclusion of the 2025-26 academic year and had time remaining on their five-year window under the age-based eligibility rule, assuming the individuals did not trigger any additional eligibility concerns, including professional participation rules.”</p><p>It’s relevant to both the men’s and women’s basketball teams at Gonzaga, but helps Few’s squad in particular considering the Bulldogs have leaned heavily on three class of 2022 transfers – point guards Xaivian Lee (Florida) and Javon Bennett (Dayton), along with wing Chauncey Wiggins (Florida State) – through the first 12 games of the season.</p><p>Lee, Bennett and Wiggins have been eligible to compete for the Zags under court orders in different states, but the NCAA recently won an appeal in Kentucky, reversing the eligibility of more than two-dozen class of 2022 graduates who were previously cleared through an injunction. That included Creighton big man Fred King, who temporarily lost his eligibility days after tallying nine points and eight rebounds to help guide the Bluejays to their second win of the season over Gonzaga.</p><p>Recent developments in the Kentucky case raised concerns about other lawsuits around the country, but Gonzaga’s trio of men’s players, along with women’s player Ines Bettencourt, will be eligible under the PCSA as soon as it’s signed into law by President Donald Trump in the next nine days.</p><p>Lee, who was granted a preliminary injunction through the Glancey vs. NCAA lawsuit, has started in 11 of 12 games for Gonzaga. The former Florida and Princeton guard ranks third on the team averaging 10.8 points per game, but leads the Zags with 5.4 assists per game.</p><p>The last of Gonzaga’s fifth-year transfers to gain eligibility, Wiggins finally earned an injunction in Spokane County Court last month after unsuccessful attempts in his home state of Georgia and Texas. Outside of a three-game stretch at Players Era 16, where he made 12 3-pointers and averaged more than 16 points, 6-foot-10 wing has struggled with his outside shot, going just 7 of 28 (25%) in six other games.</p><p>Bennett’s opportunities have been limited as a result of a knee sprain suffered before Players Era. The former Dayton and North Florida guard has seen his eligibility status change multiple times as a member of the NCAA vs. Borovicanin case in Ohio. Bennett, who was scheduled to miss “multiple weeks” with the knee injury, hasn’t played since a Nov. 17 game against Montana State and is averaging 6.0 ppg and 1.8 apg in four appearances.</p><p>Bettencourt was also a plaintiff in the Glancey vs. NCAA lawsuit in California that Lee was a part of. The Portuguese-born guard has started in all 11 games for coach Lisa Fortier and is currently averaging career-highs in points (8.7 ppg) and rebounds (3.5 rpg) for the Zags.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "c99f440c9610e218",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Despite late 'throw-ins,' Gonzaga's Mark Few still believes in core aspects of PCSA: 'Let's just wait until it plays out'",
+        "link": "http://www.spokesman.com/stories/2026/dec/22/despite-late-throw-ins-gonzagas-mark-few-still-bel/",
+        "link_kind": "item",
+        "date": "2026-12-22T00:00:00+00:00",
+        "summary": "<p>Mark Few has spoken about the merits of the Protect College Sports Act, probably on more occasions than he can count, since the multifaceted, bipartisan bill was formally introduced by Sens. Maria Cantwell  , D-Wash., and Ted Cruz, R-Texas, in late May.</p><p>Few went on record from Capitol Hill in Washington , D.C. , alongside Arkansas counterpart John Calipari, Houston’s Kelvin Sampson and others. He reiterated his position in August from Connecticut’s Mohegan Sun Casino, hours before slipping on an orange jacket at the Naismith Hall of Fame ceremony. He lobbied for the bill from a postgame news conference in Fayetteville, Arkansas, following an exhibition between his Gonzaga team and Calipari’s Arkansas squad.</p><p>“It’s not a perfect bill,” Few said on Oct. 24, “but it’s the bill college sports needs right now.”</p><p>Saturday afternoon, hours before the PCSA passed through the U.S. Senate, and with coaching colleagues across the country growing uneasy about last-minute add-ons – former Gonzaga assistant Tommy Lloyd among them – Few squeezed in a final endorsement, advising skeptics to hold off on snap judgments about the bill and what certain tenets could mean in the long run.</p><p>“Listen, there were some throw-ins there,” Few said. “I think, let’s just wait until it all plays out here and I think we’re going to be fine. I think we’ll be fine. It’s very encouraging. At every step of the way, everybody said it’s not going to pass and yet here we are.”</p><p>Hours after his Gonzaga team took a 76-74 loss to No. 4 Michigan State in Palm Desert, California, the NCAA scored what Few believes will be a significant victory for the stability and future of college sports when the PCSA passed through the Senate by an overwhelming 71-27 margin.</p><p>The final vote came in around 10:45 p.m., two or three hours after Gonzaga’s team charter landed back in Spokane from a men’s/women’s doubleheader with the Spartans at Acrisure Arena. The bill is expected to be signed into law by President Donald Trump in the near future, possibly from the site of a College Football Playoff game.</p><p>“Once the dust settles, it’s going to be a great bill,” Few said. “It’s going to be the best thing at this point in time we could have done in college athletics. I think me and (Calipari), Tom (Izzo), Kelvin, we feel great about that.”</p><p>About those “throw-ins?”</p><p>The PCSA wasn’t getting steadfast support from coaches, administrators and athletes to begin with, but anxiety around the bill escalated when Congress made some eyebrow-raising amendments last week. Among them: a coaching buyout provision, a limit on agent commission and, most pertinent to Gonzaga, a 20% roster cap on international athletes.</p><p>The cap wouldn’t go into effect until 2029-30 and would have the biggest impact on Olympic sports like tennis and golf, but Gonzaga’s vaunted men’s basketball program – with a track record of global recruiting success that matches any in the sport – could be another victim.</p><p>Since the 2009-10 season, there have been 12 Gonzaga rosters that would violate the 20% cap. That includes the current 2026-27 team, featuring guards Xaivian Lee (Canada), Nathan De Sousa (France) and Juwan Ekanga (France), forward Izan Almansa (Spain) and center Massamba Diop (Senegal). International players have made up at least 33% of six Gonzaga rosters dating back to  ’09-10 and a record six foreign-born players featured on the 2019-20 team that was on track to earn a No. 1 seed before COVID-19 shuttered the NCAA Tournament.</p><p>Gonzaga’s Hall of Fame coach and other athletic administrators at the school may not be 100% aligned on the international cap, or other recent PCSA provisions, but they believe there will be time to modify certain aspects of the legislation and aren’t concerned – yet – about unintended consequences the bill may have.</p><p>“I think we certainly don’t agree with all the amendments that have been added to it, but the importance of getting this bill passed supersedes all of it,” Gonzaga  athletics director Chris Standiford told The Spokesman-Review 30 minutes before Saturday’s game and hours before the evening’s Senate vote. “Because it can be improved upon. So we need this bill to get passed, we need it to become law. There’s three full years before the international piece becomes effective and it gives Congress plenty of time – and especially, somebody like Sen. Cantwell has been a great proponent of student-athletes and recognizing the importance of all the features of college athletics that makes it special.”</p><p>Until that clarity arrives, college basketball coaches around the country fear what the international cap could mean for future recruiting efforts and roster-building strategies. That includes Lloyd, who identified many of Gonzaga’s top foreign prospects during a lengthy tenure on Few’s staff – a star-studded list of collegiate All-Americans, NCAA record-holders and NBA All-Stars that includes France’s Ronny Turiaf, Canada’s Kelly Olynyk, Japan’s Rui Hachimura, Lithuania’s Domantas Sabonis and Poland’s Przemek Karnowski, among others.</p><p>Currently coaching an 11th-ranked Arizona team with All-American candidates Motiejus Krivas (Lithuania) and Ivan Kharchenkov (Germany), Lloyd delivered a prepared statement to media members last week outlining his concerns with the bill.</p><p>“I vehemently disagree with the 20% cap,” Lloyd said. “&#8230; This can only be interpreted as an act of discrimination towards a class of student-athletes that have done nothing wrong and added tremendous value to the NCAA for nearly as long as it has existed. There should be no world where U.S. immigration policy should overlap with college athletics.”</p><p>The bill as originally drafted includes a one-time transfer rule that aims to limit player movement and reduce roster churn. It would allow athletes to transfer once over five seasons without penalty, giving exemptions to those who experience a coaching change or transfer as a graduate student.</p><p>“We have to get back to where educational outcomes matter and the only way we’re going to be able to do that is restrict transfers in some way,” Standiford said. “The one-time transfer piece, having that become an indelible part of this is really important. I hear it from our fans all the time, they want us to retain our players, they want players they see grow in the program.”</p><p>Standiford has long been a proponent of the PCSA’s core clause – an antitrust exemption that effectively allows the NCAA to enforce its rules and regulations without being challenged in court.</p><p>“We need there to be rules that are enforceable across college athletics,” Standiford said, “get the state courts out of the system and get the NCAA enough of an authority to be able to establish and enforce them without just going to court.”</p><p>The PCSA also codifies the NCAA’s new 5-in-5, age-based eligibility model. The NCAA adopted the new rule in April, clearing athletes to play five seasons over five years, but the governing body ran into issues when dozens of 2022 high school graduates made a late push to return to school.</p><p>In recent months, the NCAA has racked up a significant legal bill defending itself in court – often unsuccessfully – against a growing list of  ’22 grads that includes three Gonzaga men’s basketball players (Lee, Javon Bennett, Chauncey Wiggins) and one from the women’s team (Ines Bettencourt).</p><p>It continues to be a divisive topic among college basketball coaches at the highest level. The Naismith Hall of Famers and longtime friends patrolling the sidelines Saturday in Palm Desert have taken different approaches, despite sharing many of the same thoughts and opinions on the current state of college basketball.</p><p>Unlike Few, Michigan State’s Izzo declined to explore the 5-in-5 transfer market this summer, turning down an opportunity to bring back All-Big Ten Honorable Mention forward Jaxon Kohler, who had 19 points and seven rebounds in a BYU uniform Saturday night against San Diego State at Acrisure Arena, hours after his former Michigan State teammates finished off their win over Gonzaga.</p><p>“I didn’t tell him I’m disappointed in him,” Izzo said when asked if he’s spoken to Few about the 5-in-5 topic. “The only thing that bothers me, whether it’s football or basketball, is when people say they were eligible and all the sudden they are eligible. No, they were never eligible. There’s some judge in different states that give them a hall pass.”</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "a91bdbcab8ed7cb1",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Gonzaga takes five losses, zero Associated Press Top 25 votes into Christmas holiday",
         "link": "http://www.spokesman.com/stories/2026/dec/21/gonzaga-takes-five-losses-zero-associated-press-to/",
@@ -3304,34 +3333,6 @@
         "medium": "text"
       },
       {
-        "title": "Braden Huff flips a switch, Gonzaga's FT shooting takes another step back against Incarnate Word | Rewind",
-        "link": "http://www.spokesman.com/stories/2026/dec/10/braden-huff-flips-a-switch-gonzagas-ft-shooting-ta/",
-        "link_kind": "item",
-        "date": "2026-12-10T00:00:00+00:00",
-        "summary": "<p><img src=\"https://thumb.spokesman.com/cY9nCNE9VZgYVxSznKgGdV6I8GI=/300x0/smart/media.spokesman.com/photos/2026/12/10/6b1b5ab78eddd.preview.jpg\" /></p><p>Gonzaga’s top scorer has settled into a nice offensive rhythm heading into a crucial two-game stretch against Quad 1 opponents. The Bulldogs’ second-leading scorer is trying to get there quickly before traveling to Omaha for Saturday’s much-anticipated road test against Creighton.</p><p>Braden Huff (15.0 points per game) and Davis Fogle (14.4) occupy the top two spots in the scoring column for Gonzaga after Wednesday’s 88-55 home victory over Incarnate Word.</p><p>Huff is in the middle of a nice stretch, scoring 32 points with 11 rebounds and 10 assists over Gonzaga’s last two games. Fogle, the team’s leading scorer before Wednesday, is looking to work his way out of a slump after going 8 of 25 (32%) from the field and 1 of 10 (10%) from the 3-point line against UCLA and Incarnate Word while scoring 22 total points in those games.</p><p>The Zags will likely need something from both players in Saturday’s rematch against Creighton to pick up a key nonconference win at the CHI Health Center, not to mention a week later against fourth-ranked Michigan State in Palm Desert, California.</p><p>Huff’s recent stretch, sparked by a mindset shift from the senior forward, leads off today’s Gonzaga-Incarnate Word rewind.</p><h3>Owning it</h3><p>A switch flipped for Huff in the second half of Gonzaga’s overtime loss at UCLA. Huff took just three shots in the first 20 minutes at the Honda Center and only two inside the painted area where he’s been one of the country’s most efficient players the past few seasons.</p><p>In Huff’s words, he was being selfish &#8230; by being unselfish.</p><p>“I think the biggest thing I’ve been focused on recently, I’ve been a little passive,” Huff said. “Obviously trying to figure out this team and roles, but the way I think of it, I’m almost being selfish not being assertive and demanding the ball. It’s been a key emphasis of mine I think, starting in the second half of UCLA and tonight to really be assertive, really be aggressive.</p><p>“Then once I’m aggressive, it opens up a bunch of stuff for this team. Just got to have that mindset and continue to have that mindset this whole year.”</p><p>A more aggressive Huff led to an improved second half for Gonzaga’s offense, which outscored UCLA by 14 points after the break. Huff had 13 points in the game, taking eight of his 11 shots in the second half and overtime, and continued to keep his foot on the pedal against Incarnate Word, scoring 15 points in the first half on efficient 6 of 8 shooting.</p><p>“I thought he did a really nice job of making himself available, but also kind of being way, way, way more assertive, especially on that offensive end, which is huge,” Gonzaga coach Mark Few said. “It’s really important for us moving forward and it’s not going to be there every night, necessarily the scoring.”</p><p>Huff added four more points and three more assists playing just nine minutes in the second half to finish with 19 points, a career-high six assists and four rebounds.</p><p>“He’s a fifth-year senior and he kind of needs to step up and own this thing a little bit,” Few said. “I thought he did a nice job in the second half of the UCLA game and he did a nice job tonight.”</p><h3>No easy fix</h3><p>Gonzaga’s inconsistent free throw shooting wasn’t going to cost the Bulldogs in a runaway win over Incarnate Word, but another sub-70% showing from the foul line probably left fans uneasy three days before the team’s next marquee nonleague matchup.</p><p>After its best outing of the season from the line – the Zags made 75% of their free throws against UCLA, despite costly misses down the stretch – GU shot its lowest percentage of the year, making just 18 of 29 (62%) against Incarnate Word.</p><p>Few, who’s discussed free throw struggles on multiple occasions the last two weeks, delivered a similar response when asked how he planned to address the topic in upcoming practices.</p><p>“You’re going to get the same answer,” Few said. “You’ve got to get in the gym, rep it out and through reps, you develop confidence. Then you just have to step up and take care of business. That’s all there is. There’s no magic potion, there’s no wiggle your nose or a motivational speech. You’ve got to own it, you’ve got to get in the gym. It’s you at the line and you’ve been doing it your whole life, step up and make them.”</p><p>Gonzaga, which ranks No. 249 nationally making 68.7% from the free throw line, has eclipsed 70% just four times this season. None of Gonzaga’s top four scorers – Huff, Fogle, Isiah Harwell or Izan Almansa – are making better than 65% from the stripe. Point guards Xaivian Lee (78%) and Nathan De Sousa (87%) have been the team’s most reliable free throw shooters up to this point.</p><h3>Hit and miss</h3><p>Incarnate Word missed eight consecutive 3-pointers during the second half of Wednesday’s game, throwing up at least three airballs during a sluggish offensive outing for the visiting Cardinals.</p><p>The final numbers make it seem as though Gonzaga’s perimeter defense was laser-sharp. The Cardinals finished 20 of 63 (31%) from the field and 5 of 27 (18%) from deep, but Few still felt the Zags weren’t always disciplined with their coverages and may have paid for it against a better perimeter shooting team.</p><p>UIW came in with one of the lowest 3-point shooting clips in the country and left the Kennel shooting just 30% through 11 games.</p><p>“I think we lost 4 (Ismail Habib) and 24 (Brandon McCreesh) a couple times, especially in the first half, but after halftime I thought we did a really nice job of chasing them and for the most part, kind of shutting that aspect off,” Few said. “I still think we could’ve defended some of their actions a little bit better. They just missed some open shots, too, and missed some things around the rim.”</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "100cae1ca82b31c5",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Guard play, 3-point shooting key in Gonzaga Creighton rematch | Q&A",
-        "link": "http://www.spokesman.com/stories/2026/dec/10/guard-play-3-point-shooting-key-in-gonzaga-creight/",
-        "link_kind": "item",
-        "date": "2026-12-10T00:00:00+00:00",
-        "summary": "<p>It’s not often a college basketball team gets a chance to avenge a nonconference loss roughly two weeks later, but that’s the case for Gonzaga on Saturday.</p><p>The Zags (7-3) visit Creighton, which accounted for one of GU’s three losses with a late rally in regulation and dominant overtime effort resulting in a 97-89 victory at the Players Era 16 in Las Vegas.</p><p>GU’s task figures to be even tougher the second time around, facing the Big East Conference Bluejays on their home court, the CHI Health Center, in Omaha.</p><p>We caught up with Jon Walker, who covers Creighton for the Omaha World-Herald, for a closer look at the rematch.</p><p><strong>Q:</strong> In the first meeting, the Bluejays got it done in crunch time, led by guards Wes Enis, BJ Davis and Austin Swartz. They typically combine to average 43 points, 10.6 rebounds and 8.5 assists. They torched GU for 65 points, 17 rebounds and 17 assists. Davis had a triple-double with 27 points, 11 boards and 11 assists.</p><p>Creighton obviously relies on Enis and Davis with Swartz a key contributor, but why were they so productive against the Zags?</p><p><strong>Walker:</strong> Largely because they didn’t have a choice. Creighton’s guards – are – were pivotal to this matchup. A smaller, floor-spacing lineup effectively neutralized Massamba Diop’s impact as a rim protector – he logged a season-low 15 minutes that night – and the Jays took full advantage.</p><p>Davis and Enis relentlessly attacked the teeth of Gonzaga’s defense, and when they didn’t, they either rained 3s or dished inside to bruising big man Fred King. Thus, CU dropped a season-high 42 points in the paint.</p><p>Swartz didn’t do much until the overtime-forcing scoring spree, but that was just him being the bucket getter he can be. What I vividly remember, though, is Davis and Enis hunting Xaivian Lee when the Zags switched. That was the difference late.</p><p><strong>Q:</strong> Alan Huss isn’t a stranger to Creighton fans as a former player, assistant coach and coach-in-waiting in the program. In his first season as head coach, what are some things he values and is trying to instill? How different is his approach from previous coach Greg McDermott?</p><p><strong>Walker:</strong> Toughness, toughness, toughness. That’s something last year’s team lacked; Gonzaga saw that firsthand.</p><p>Huss is far more intense than McDermott was, at least in my three seasons covering Creighton’s winningest coach before he retired in April, and that has permeated through the roster. It shows in this new defense – which Huss in part credits McDermott for – that harasses ball handlers and thrives on forcing turnovers.</p><p><strong>Q:</strong> Any obvious trends that have emerged in Creighton’s seven wins and its three losses?</p><p><strong>Walker:</strong> McDermott used to say it’s a “make-shot, miss-shot game,” and that’s still true now that he’s gone. Creighton is the “Let it Fly” school, after all. CU has shot 38.7% from beyond the arc in seven wins and 32.8% in three losses. Need I say more? (I will anyway.)</p><p>The new scheme brings two defenders to the ball, often stranding someone on the perimeter, giving the opponent an open look if they can get it there and leaving the Jays scrambling in rotation. Kansas State, Louisville and Nebraska – a combined 44.9% from 3 against Creighton – all seized those opportunities.</p><p><strong>Q:</strong> Both teams will be quite familiar with each other, playing roughly two weeks after meeting in Las Vegas. What’s at the top of Creighton’s scouting report and does it change at all from the first contest?</p><p><strong>Walker:</strong> After what he did in the first meeting, Davis Fogle should be at the top of Creighton’s scouting report. Swartz struggled to stay in front of him, and the Jays collectively lost Fogle in transition a few times.</p><p>CU only has two true wings on the roster, Jasen Green and Hudson Greer, and they logged 14 and 17 minutes, respectively, the first time around. I suspect we’ll see one, perhaps both, a little bit more Saturday night. Don’t expect much to change otherwise. This is a Creighton team still trying to dig into its identity.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "d42d35e11ddbb269",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Gonzaga women cut back on turnovers, cruise past old WCC foe Loyola Marymount",
         "link": "http://www.spokesman.com/stories/2026/dec/10/gonzaga-women-cut-back-on-turnovers-cruise-past-ol/",
         "link_kind": "item",
@@ -3680,23 +3681,99 @@
         "id": "b0d3c3a616be57d2",
         "sport": "all",
         "medium": "text"
-      },
-      {
-        "title": "Allie Turner, Lauren Whittaker help Gonzaga get back on track with win over UC Riverside 85-58",
-        "link": "http://www.spokesman.com/stories/2026/nov/08/allie-turner-lauren-whittaker-help-gonzaga-get-bac/",
-        "link_kind": "item",
-        "date": "2026-11-08T00:00:00+00:00",
-        "summary": "<p>Course correction made.</p><p>Now that doesn’t mean that everything with the Gonzaga women’s basketball team is peachy and without flaw. But 44 hours after what they called an embarrassing loss, the Bulldogs had their best start of the season.</p><p>Call the Zags’ 85-58 win over the UC Riverside Highlanders on Sunday before 4,521 at McCarthey Athletic Center a step in the right direction.</p><p>For the first time in three games, Gonzaga scored the first basket. And the cold-shooting Highlanders contributed as well, missing their first 16 shots from the field. A basket from forward Lauren Whittaker capped a 14-1 start.</p><p>The Bulldogs (2-1) never led in the loss to Idaho on Friday. They never trailed against UCR (1-2).</p><p>“We had a lot better energy,” GU coach Lisa Fortier said. “We rebounded a heckuva lot better. I liked the pace better. It’s nice to be the team that sets the tone versus the team that’s having to respond.”</p><p>Gonzaga’s starting forwards, Whittaker and Taylor Smith, said the correction started in an early practice Saturday.</p><p>“We just took the rest of the day (Friday, after the loss) to get all of our emotions out,” said Smith, who was one of four Zags in double-figure scoring with 12 points, seven rebounds, four assists and two steals. “We talk a lot about the process. So just moving on and bringing good energy to practice … we had a really good practice and prepared well for (Sunday). We started off well and it went from there.”</p><p>Whittaker had her second double-double with 14 points and 14 rebounds to go with five assists and four steals.</p><p>“Knowing that the last two games were a bit rough to start, we knew we had to come out and punch first,” Whittaker said. “Even just simplifying everything to just getting the first bucket. Taking baby steps like that. The team rallied after the Idaho loss.”</p><p>Guard Allie Turner, who didn’t take a shot in the first quarter, matched Whittaker’s 14 points and Teryn Gardner, who came off the bench after starting the first two games, had 11 with five steals.</p><p>Gardner hit a 3-pointer off a pass from Whittaker to give Gonzaga its biggest first-half lead at 28-12 with 4:20 to go in the second quarter.</p><p>Gonzaga’s lead never got below double digits.</p><p>Another Gardner 3-pointer late in the third extended the Bulldogs’ lead to 55-35.</p><p>A third Gardner 3-pointer put the Zags ahead by their largest margin at 78-51 with 2:31 remaining.</p><p>Gonzaga was outrebounded by smaller Idaho on Friday. Sunday the Zags won the boards 49-30.</p><p>They also had 17 steals, forcing most of UCR’s 22 turnovers.</p><p>“Defense has to continue to be a focus for us,” Fortier said. “There’s good offensive players who are gonna try to exploit us.”</p><p>Fortier saw a number of positives and things her team will learn.</p><p>“We need to learn from all the games,” she said. “There’s plenty to learn from this game, but I think we responded really well. The team seemed focused (at practice) and they came out looking like it today. So often it’s how you start.”</p><p>Now Gonzaga hits the road for the first time with stops at Grand Canyon on Friday and Stanford on Sunday before returning home Nov. 18 against Montana.</p><p>“It’s a hard road trip,” Fortier said. “I’ve never been to Grand Canyon before, but I’ve seen the pictures and videos. They get a lot of support and they run a difficult style that was hard for us last year. That’s going to be one thing. And then you go to Stanford and it’s a very different game and they have a different team than they had last year. They’re always extremely skilled, very disciplined, they execute really well and they’re really smart. Two tough places to play and a good chance for us to test ourselves.”</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "3c983e72a2d6d581",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Oregon State": [
+      {
+        "title": "The punishing Stanford running back Oregon State must slow down in the Poinsettia Bowl",
+        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-toughest-poinsettia-bowl-test-yet-could-come-from-stanfords-powerful-running-back.html",
+        "link_kind": "item",
+        "date": "2026-12-23T00:26:39+00:00",
+        "summary": "Stanford RB Micah Ford enters the bowl game with 1,142 rushing yards and 14 touchdowns. OSU defensive coordinator Mike MacIntyre says tackling low is the key.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "ceac9efa981b3694",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Pre-Poinsettia Bowl Press Conference: JaMarcus Shephard (Dec. 22, 2026)",
+        "link": "https://osubeavers.com/news/2026/12/22/football-pre-poinsettia-bowl-press-conference-jamarcus-shephard-dec-22-2026",
+        "link_kind": "item",
+        "date": "2026-12-22T23:49:00+00:00",
+        "summary": "<img alt=\"JaMarcus Shephard\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/DSC_2429.JPG\" /><br /><br />SAN DIEGO, Calif. - Oregon State head coach JaMarcus Shephard had a pre-game press conference along with Stanford head coach Tavita Pritchard on Tuesday.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "ad1051f5dd4f3d8c",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Poinsettia Bowl preview: Oregon State Beavers vs. Stanford Cardinal",
+        "link": "https://www.oregonlive.com/beavers/2026/12/poinsettia-bowl-preview-old-conference-foes-oregon-state-stanford-face-off-for-eighth-win.html",
+        "link_kind": "item",
+        "date": "2026-12-22T20:00:00+00:00",
+        "summary": "Previewing the Poinsettia Bowl between Oregon State and Stanford.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "851e6cfb7fe0595d",
+        "sport": "all",
+        "medium": "text",
+        "also": [
+          "Dam Podcast"
+        ]
+      },
+      {
+        "title": "What JaMarcus Shephard, Tavita Pritchard said before Poinsettia Bowl",
+        "link": "https://www.oregonlive.com/beavers/2026/12/live-updates-jamarcus-shephard-tavita-pritchard-preview-poinsettia-bowl.html",
+        "link_kind": "item",
+        "date": "2026-12-22T18:59:28+00:00",
+        "summary": "Follow live updates from the Poinsettia Bowl press conference",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "ff16425ff0fb2ab6",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "OSU’s Jesse Legree named Shaun Alexander freshman of the year",
+        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-jesse-legree-named-shaun-alexander-freshman-of-the-year.html",
+        "link_kind": "item",
+        "date": "2026-12-22T18:19:14+00:00",
+        "summary": "The Oregon State consensus All-American receiver earned his latest honor on Monday.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "12fc25da7d6ed8f1",
+        "sport": "all",
+        "medium": "text",
+        "also": [
+          "Oregon State Athletics"
+        ]
+      },
+      {
+        "title": "Beavers Set to Take on Santa Clara",
+        "link": "https://osubeavers.com/news/2026/12/22/mens-basketball-beavers-set-to-take-on-santa-clara",
+        "link_kind": "item",
+        "date": "2026-12-22T17:46:00+00:00",
+        "summary": "<img alt=\"Chris Johnson\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/6M4A6270.JPG\" /><br /><br />THE GAME: Oregon State will take on Santa Clara Wednesday in San Juan Capistrano.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "aff4ca690004e209",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Oregon State basketball suffers first loss of the season",
         "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-basketball-commits-15-turnovers-suffers-first-loss-of-the-season.html",
@@ -4245,21 +4322,6 @@
         "medium": "text"
       },
       {
-        "title": "Oregon State Beavers Poinsettia Bowl Preview | Dam Podcast",
-        "link": "https://cms.megaphone.fm/channel/CAD1283298451",
-        "link_kind": "item",
-        "date": "2026-12-16T19:25:21+00:00",
-        "summary": "Angie Machado, Brenden Slaughter and Ryan Harlan are back to discuss a busy week within Oregon State Athletics. From Men's Soccer winning the National Championship to big wins from Men's and Women's Basketball to previewing next weeks Poinsettia Bowl against Stanford, we've got you covered. #OregonState #OSU #BeaverBlitz #On3 #CollegeFootball\n\nHosted by Simplecast, an AdsWizz company. See https://pcm.adswizz.com\nfor information about our collection and use of personal data for\nadvertising.",
-        "author": "Angie Machado, Brenden Slaughter, Ryan Harlan",
-        "duration": 3620,
-        "channel_url": "https://cms.megaphone.fm/channel/CAD1283298451",
-        "source": "Dam Podcast",
-        "id": "006c0ee1a7c20841",
-        "extent": "1h",
-        "sport": "all",
-        "medium": "audio"
-      },
-      {
         "title": "Oregon State’s star receiver nets his 4th All-American honor",
         "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-jesse-legree-named-2nd-team-all-american-by-sporting-news.html",
         "link_kind": "item",
@@ -4288,48 +4350,6 @@
         "medium": "text"
       },
       {
-        "title": "How to celebrate Oregon State's national soccer championship win",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-commemorates-soccer-championship-with-bobblehead-celebration.html",
-        "link_kind": "item",
-        "date": "2026-12-16T00:36:22+00:00",
-        "summary": "A limited edition Benny Beaver bobblehead with a soccer ball will commemorate OSU’s first ever NCAA soccer national championship.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "837aadf5611b5b6c",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Oregon State plans to play Braden Atkinson, Maalik Murphy during Poinsettia Bowl",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-plans-to-play-braden-atkinson-maalik-murphy-during-poinsettia-bowl.html",
-        "link_kind": "item",
-        "date": "2026-12-15T23:47:34+00:00",
-        "summary": "There is a plan for both quarterbacks to play for the Beavers in the bowl game.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "8d687517cdc42537",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "With soccer title in hand, Oregon State sure is having a moment | Bill Oram",
-        "link": "https://www.oregonlive.com/sports/2026/12/oregon-states-soccer-title-comes-amid-surge-in-positive-momentum-for-resilient-beavers-bill-oram.html",
-        "link_kind": "item",
-        "date": "2026-12-15T22:43:05+00:00",
-        "summary": "This week alone, the Beavers have shown across sports that they are leaving realignment trauma in their past.",
-        "author": "Bill Oram",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "42769960c4328f86",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Beaver Football: Dahlen, MacIntyre Meet The Media (Dec. 15, 2026)",
         "link": "https://osubeavers.com/news/2026/12/15/beaver-football-dahlen-macintyre-meet-the-media-dec-15-2026",
         "link_kind": "item",
@@ -4340,20 +4360,6 @@
         "channel_url": "",
         "source": "Oregon State Athletics",
         "id": "e7206b424c354355",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Oregon State football gets its eighth All-American honoree",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-jesse-legree-earns-consensus-all-american-status.html",
-        "link_kind": "item",
-        "date": "2026-12-15T21:21:54+00:00",
-        "summary": "Legree is only the fifth true freshman in NCAA history to earn the distinction.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "e9cbb6ad9275793c",
         "sport": "football",
         "medium": "text"
       },
@@ -4383,20 +4389,6 @@
         "source": "Oregon State Athletics",
         "id": "4c361d4131e95b18",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Oregon State gears up for Poinsettia Bowl showdown. What to know",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-faces-old-conference-foe-stanford-in-poinsettia-bowl-sneak-peek.html",
-        "link_kind": "item",
-        "date": "2026-12-15T14:05:00+00:00",
-        "summary": "An early look at Oregon State's bowl matchup in the Poinsettia Bowl vs. Stanford.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "bd99837a6166e7d6",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -4526,34 +4518,6 @@
         "medium": "text"
       },
       {
-        "title": "Jesse Legree Honored As Walter Camp All-American",
-        "link": "https://osubeavers.com/news/2026/12/11/football-jesse-legree-honored-as-walter-camp-all-american",
-        "link_kind": "item",
-        "date": "2026-12-12T02:02:00+00:00",
-        "summary": "<img alt=\"Jesse Legree\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/9/12/_Z927340.JPG\" /><br /><br />CORVALLIS, Ore. – Oregon State wide receiver Jesse Legree has been named a First-Team All-American by the Walter Camp Football Foundation, it was announced Friday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "8fa89216e35bea45",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Jesse Legree Named First-Team Freshman All-American By The Athletic",
-        "link": "https://osubeavers.com/news/2026/12/11/football-jesse-legree-named-first-team-freshman-all-american-by-the-athletic",
-        "link_kind": "item",
-        "date": "2026-12-11T16:50:00+00:00",
-        "summary": "<img alt=\"Jesse Legree\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/11282026_FB_Fresno_State_LegreeJesse_06081.jpg\" /><br /><br />CORVALLIS, Ore. – Oregon State wide receiver Jesse Legree has been named a First-Team Freshman All-American by The Athletic.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "c1fc8381b2b011b1",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Eight-Minute Mingle To Be Discontinued",
         "link": "https://osubeavers.com/news/2026/12/10/womens-basketball-eight-minute-mingle-discontinued",
         "link_kind": "item",
@@ -4607,20 +4571,6 @@
         "channel_url": "",
         "source": "Oregon State Athletics",
         "id": "771cc2046ee35436",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Power of the Unit Episode 2: Piece By Piece",
-        "link": "https://osubeavers.com/news/2026/12/7/mens-basketball-power-of-the-unit-episode-2-piece-by-piece",
-        "link_kind": "item",
-        "date": "2026-12-08T00:38:00+00:00",
-        "summary": "<img alt=\"Joyner\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/Coach_Joyner_1.jpg\" /><br /><br />",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "f165ef2ce862cd73",
         "sport": "mbb",
         "medium": "text"
       },
@@ -6348,51 +6298,23 @@
         "id": "32a41ba8a70f27ec",
         "sport": "wbb",
         "medium": "text"
-      },
-      {
-        "title": "Men's Basketball v Colorado",
-        "link": "https://goaztecs.com/news/2026/11/07/mens-basketball-v-colorado",
-        "link_kind": "item",
-        "date": "2026-11-07T23:50:42+00:00",
-        "summary": "07 November 2026: San Diego State men’s basketball beat Colorado 77-66 in the inaugural National University Bill Walton Classic at Pechanga Arena in San Diego, California.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "74078f68a234fc60",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Aztecs Take Down Colorado at Inaugural Bill Walton Classic",
-        "link": "https://goaztecs.com/news/2026/11/07/aztecs-take-down-colorado-at-inaugural-bill-walton-classic",
-        "link_kind": "item",
-        "date": "2026-11-07T23:38:48+00:00",
-        "summary": "After giving up the first bucket of the game, SDSU responded with a 7-0 run and never looked back in a 77-66 win.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "9c568dd10555aeb5",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Aztecs Host UTSA Sunday Afternoon",
-        "link": "https://goaztecs.com/news/2026/11/07/aztecs-host-utsa-sunday-afternoon",
-        "link_kind": "item",
-        "date": "2026-11-07T19:35:36+00:00",
-        "summary": "The Aztecs host UTSA Sunday at 1 p.m. SDSU is 2-0 on the year, and their wins have been by an average margin of 21 points.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "f556c7ef3e82d9d4",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Texas State": [
+      {
+        "title": "Crystal Henderson Named USBWA National Player of the Week",
+        "link": "https://txst.com/news/2026/12/22/womens-basketball-crystal-henderson-named-usbwa-national-player-of-the-week.aspx",
+        "link_kind": "item",
+        "date": "2026-12-22T19:36:00+00:00",
+        "summary": "<img alt=\"USBWA\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/USBWA_long.png\" /><br /><br />INDIANAPOLIS – Crystal Henderson put the nation on notice last week and was rewarded accordingly, earning USBWA National Player of the Week on Tuesday.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "8514dee80e3a040c",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "TEXAS STATE BOBCATS ARE FAMOUS IDAHO POTATO BOWL CHAMPIONS",
         "link": "https://txst.com/news/2026/12/21/football-texas-state-bobcats-are-famous-idaho-potato-bowl-champions.aspx",
@@ -6898,20 +6820,6 @@
         "source": "Texas State Athletics",
         "id": "4fe724da1f98c51d",
         "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "Texas State Returns to San Marcos to Host Nevada",
-        "link": "https://txst.com/news/2026/12/5/womens-basketball-texas-state-returns-to-san-marcos-to-host-nevada.aspx",
-        "link_kind": "item",
-        "date": "2026-12-05T19:23:00+00:00",
-        "summary": "<img alt=\"Aaliyah Carter \" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/Edit-1.jpg\" /><br /><br />",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "51eca68844871cff",
-        "sport": "wbb",
         "medium": "text"
       },
       {
@@ -7566,6 +7474,20 @@
         "medium": "text"
       },
       {
+        "title": "DB Jamarey Smith to enter transfer portal in big loss for WSU",
+        "link": "http://www.spokesman.com/stories/2026/dec/22/wsu-db-jamarey-smith-to-enter-transfer-portal-in-b/",
+        "link_kind": "item",
+        "date": "2026-12-22T00:00:00+00:00",
+        "summary": "<p>PULLMAN – One of Washington State’s best defenders is headed to the transfer portal.</p><p>Redshirt freshman nickelback Jamarey Smith is planning to enter the transfer portal, he announced on social media Tuesday, dealing a costly blow to the Cougars’ secondary. This fall, his first season of meaningful action, Smith started all 12 games for WSU.</p><p>Smith becomes the 30th Cougar to announce their plans to enter the transfer portal, including the ninth full- or part-time starter. WSU has also lost both star safety Jaylen Thomas (led the team with five interceptions) and eight-game starter Jeremiah Bernard, meaning coach Kirby Moore’s secondary is in for a big retooling for next fall.</p><p>A native of Santa Clarita, California, Smith started all 12 games for the Cougars this season, totaling 12 pass breakups and finishing with an overall Pro Football Focus defensive grade of 70.1 – fourth-best among rotation players. An All Pac-12 honorable mention selection, Smith also recorded 44 tackles (30 solo).</p><p>But for WSU, perhaps what represents the gravity of Smith’s departure best are these numbers: He permitted just 30 catches on 58 targets, according to PFF, a sizzling percentage of 52%, fourth-best in the Pac-12. He gave up just 9.4 yards per reception, which is about 4.9 yards per target, an elite mark and the third-best in the conference. Smith also did not give up any touchdowns in coverage, nor was he penalized even once, becoming one of only five players in the country to record zeroes in both categories in at least 500 snaps.</p><p>Smith played some of his best ball as the season wound down: He broke up a combined seven passes in the Cougars’ final three games of the season. He also didn’t miss a single tackle in that stretch, and he gave up just 7 catches on 16 targets (44%), an even better mark than his first nine games. That signaled the improvement he was showing even within a single season.</p><p>Smth may not have grabbed any interceptions, and a couple missed tackles cost his team late in the season. But overall, Smith turned in an extremely promising redshirt freshman campaign, the kind that suggests he will only get far better with more experience and more snaps.</p><p>That made Smith one of the most important players for WSU to retain. Now his departure leaves an even bigger hole in the Cougars’ secondary, which is also losing starting cornerbacks Jalil Tucker and Khamari Terrell – plus backup Kai Rapolla, who struggled – to graduation. And with the safety duo of Thomas and Bernard on their way out, redshirt junior Jackquintin Bal’s retention becomes tantamount for WSU: Bal started seven games, taking over for Bernard late in the season, turning in a pick-six against Arizona in September.</p><p>The other scholarship cornerbacks on WSU’s roster include redshirt sophomore Kayo Patu, redshirt freshman Ishmael Gibbs and redshirt junior Elmo Wartson, the latter two of whom did not play any defensive snaps this season. Safeties include sophomore Kyle Peterson, Trey Ridley (important pieces for WSU to retain) as well as freshman Bryson Flynn.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "1614545188ae7b92",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
         "title": "WSU football loses starters Leaupepetele, Bakken to transfer portal",
         "link": "https://www.seattletimes.com/sports/wsu-cougar-football/wsu-football-loses-starters-leaupepetele-bakken-to-transfer-portal/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
         "link_kind": "item",
@@ -7737,6 +7659,20 @@
         "channel_url": "",
         "source": "The Daily Evergreen",
         "id": "a7426263bbc45d16",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Cougs and Redhawks meet in the Holiday Classic at Climate Pledge",
+        "link": "https://dailyevergreen.com/202575/sports/cougs-and-redhawks-meet-in-the-holiday-classic-at-climate-pledge/",
+        "link_kind": "item",
+        "date": "2026-12-20T18:18:46+00:00",
+        "summary": "Washington State (5-8) is looking to build momentum after defeating UNLV in its last game. The Cougars won as underdogs after dropping four straight games, including games in which they were double-digit favorites at home. WSU now heads to Seattle to face the Seattle U Redhawks (9-3) at Climate Pledge Arena in the Holiday Classic....",
+        "author": "Owen Sullivan",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Evergreen",
+        "id": "f59014030fd2439f",
         "sport": "all",
         "medium": "text"
       },
@@ -7959,20 +7895,6 @@
         "medium": "text"
       },
       {
-        "title": "Pro Cougs NBA: Coward sets a career high as Thompson keeps flourishing",
-        "link": "https://dailyevergreen.com/202509/sports/pro-cougs-nba-coward-sets-a-career-high-as-thompson-keeps-flourishing/",
-        "link_kind": "item",
-        "date": "2026-12-16T21:06:30+00:00",
-        "summary": "Klay Thompson: Thompson’s three-point field-goal percentage dipped from 42% in November to 36% two weeks into December. However, he is scoring at the same rate and shooting nearly the same percentage from the field. His best game of the month came against the Hawks, where he dropped 27 points while knocking down seven threes. Thompson...",
-        "author": "Ibrahim Daniel, Evergreen reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Evergreen",
-        "id": "903a4ce00866f7b1",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Cougs in the NFL | Week 14",
         "link": "https://wsucougars.com/news/2026/12/16/cougs-in-the-nfl-or-week-14",
         "link_kind": "item",
@@ -8089,20 +8011,6 @@
         "source": "Washington State Athletics",
         "id": "901e392bf9066c88",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Pro Cougs NFL: Smith-Wade records an interception as Luvu shines in win",
-        "link": "https://dailyevergreen.com/202495/sports/pro-cougs-nfl-smith-wade-records-an-interception-as-luvu-shines-in-win/",
-        "link_kind": "item",
-        "date": "2026-12-14T20:58:34+00:00",
-        "summary": "Cam Ward (Titans) &#8211; It has been a great three weeks for Ward, whose play has improved drastically. While the Titans are not racking up the wins, he has looked like the No. 1 pick the Titans envisioned they were getting. To the point where Titans GM Mike Borgonzi publicly said Ward is their franchise...",
-        "author": "Ibrahim Daniel, Evergreen reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Evergreen",
-        "id": "ba00f792564c59da",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -8398,7 +8306,7 @@
         "link": "http://www.spokesman.com/stories/2026/dec/11/tracking-which-washington-state-players-are-coming/",
         "link_kind": "item",
         "date": "2026-12-11T00:00:00+00:00",
-        "summary": "<p>PULLMAN — At Washington State and across the college football landscape, it’s transfer portal season.</p><p>The portal doesn&#8217;t open until Jan. 4, but with regular seasons over across the country, players are beginning to announce their plans to enter.</p><p>Below is a live tracker of Cougs in the portal. First is a list of the names, and further down are capsules on each player and their backgrounds. It’s being updated to reflect each player who enters the portal and each player who commits to the program.</p><p>It’s important to keep this in mind: Players can choose to withdraw their names from the portal. It&#8217;s likely that the players listed below have played their final snaps at WSU, but it’s no guarantee.</p><p>* = Full/part-time starter</p><p>** = Backup/third-string</p><p>*** = Walk-on</p><p><strong>Outgoing (29)</strong></p><p>Jeremiah Bernard, safety, jr.*</p><p>Jirah Leaupepetele, DT, rs-jr.*</p><p>Nick Bakken, OL, rs-so.*</p><p>Gage Jones, LB, rs-so.</p><p>Xavier Thorpe, rs-so.</p><p>Nylan Brown, jr.</p><p>Chris Lino, OL, rs-so.**</p><p>Maxwell Woods, RB, rs-so.*</p><p>Akio Martinson, DT, rs-jr.</p><p>Jordan Dees, WR, rs-so.</p><p>Caden Pinnick, QB, rs-so.*</p><p>Beau Baker, TE, rs-so.**</p><p>Ike Okafor, DT, rs-fr.</p><p>CJ Solis-Lumar, CB, so.**</p><p>Cash Landau, TE, rs-fr.</p><p>Malijah Tucker, DE, rs-fr.</p><p>Gaylon McNeal, safety, rs-fr.</p><p>Jshawn Frausto-Ramos, safety, rs-jr.</p><p>Tank Hawkins, WR, rs-so.*</p><p>Ryan McKendry, WR, so.</p><p>Jay Porter, WR, jr.***</p><p>Jevon Walker, WR, jr.***</p><p>Jaylen Thomas, safety, rs-so.*</p><p>DJ Warner, LB, jr.*</p><p>Erimus Wright, LB, rs-fr.</p><p>Jeremy Sousa, LS, jr.</p><p>Josh Lijesen, P, rs-so.</p><p>Sone Falealo, OL, rs-so.</p><p>Jorden Cunningham, OL, rs-fr.</p><p><strong>Incoming (0)</strong></p><h1><strong style=\"font-size: 1.17em;\">Outgoing</strong></h1><h2><strong>Dec. 21</strong></h2><p><strong>Jeremiah Bernard, safety</strong></p><p>A former transfer from FCS Cal Poly, Bernard turned in a nice year: He started the first eight games he was available for, totaling 34 tackles (2.5 for loss) and 0.5 sacks, becoming one of the Cougars&#8217; hardest hitters on defense. But he lost his starting spot in the season&#8217;s final few weeks to Jackquintin Bal. Bernard played just 11 snaps combined in WSU&#8217;s last two games of the season.</p><p><strong>Jirah Leaupepetele, DT</strong></p><p>A former transfer from nearby Eastern Washington, Leaupepetele totaled 33 tackles (four for loss), 2 1/2 sacks and one forced fumble, making his departure extremely consequential for WSU. An All Pac-12 honorable mention selection, he helped force a key goal-line stop in the Sept. 6 Apple Cup, one of the many highlight plays he engineered.</p><p><strong>Nick Bakken, OL</strong></p><p>Bakken, who started his career at FCS South Dakota State, earned an overall Pro Football Focus offensive grade of 64.0, third-best on the Cougars’ offensive line. He earned the offensive line’s best pass-blocking grade, a figure of 67.5, showing his potential early in his career. But it’s also true that he permitted one sack on 23 pressures, the second-most on the team, to go with nine penalties. Some of his growing pains became clear this season.</p><p>He have shown his warts, but he also flashed his potential in his first season as a starter. He recorded three games with no pressures allowed: Against Kansas State, Utah State and Texas State, fending off capable pass rushers in those contests. He also posted a PFF run-blocking grade of 76.0 in the K-State game, the best mark on the WSU offensive line.</p><h2><strong>Dec. 20</strong></h2><p><strong>Gage Jones, LB</strong></p><p>In his third total season and second in action, Jones played just five snaps of defense, instead finding a niche on special teams: He played in all 12 games in that department. A native of the Boise area, Jones got on the field a bit more on defense last year, playing 51 snaps in seven games, but he saw that part of his role reduced this fall.</p><p><strong>Nylan Brown, LB</strong></p><p>A former Kent State transfer, Brown landed at WSU last winter to a fair amount of fanfare, and he figured to be a key part of the Cougars&#8217; defense this winter. But when the season rolled around, he played just 17 snaps in WSU&#8217;s first two games combined, signaling that he was farther down the depth chart than expected. Then, in the Cougs&#8217; win over FCS Duquesne, he went down with a season-ending foot injury.</p><p><strong>Xavier Thorpe, OL</strong></p><p>In his three years at WSU, Thorpe played only seven snaps of offense, all of which came in 2025. He did not see the field in 2024, his true freshman season, or in 2026.</p><p><strong style=\"font-size: 1.5em;\">Dec. 18</strong></p><p><a href=\"https://www.spokesman.com/stories/2026/dec/18/wsu-rb-maxwell-woods-to-enter-transfer-portal/\" target=\"_blank\"><strong>Maxwell Woods, RB</strong></a></p><p>Playing in all 12 games and making five starts, Woods totaled 72 carries for 410 yards and one touchdown, but he didn&#8217;t quite get the chance to realize his full potential in his two years at WSU. He played as few as 11 snaps this season, then just 15 in the Cougars&#8217; season finale, bringing a forgettable end to the trio of Kirby Vorhees-Woods-Leo Pulalasi, which was expected to be formidable.</p><p><strong>Chris Lino, OL</strong></p><p>A backup guard this fall, Lino played 17 snaps of offense in his two years at WSU, the majority coming in mop-up duty during WSU&#8217;s 73-7 win over Colorado State. Lino may have been a candidate to earn a starting role next season, especially because left guard Jonny Lester exhausted his eligibility, but it looks like Lino will play his next season of football elsewhere.</p><h2><strong>Dec. 17</strong></h2><p><strong>Akio Martinson, DT</strong></p><p>In his one season at WSU, the former JUCO transfer never saw the field in a game.</p><h2><strong>Dec. 16</strong></h2><p><strong>Jordan Dees, WR</strong></p><p>After transferring from FCS West Georgia last winter, Dees looked like a candidate to provide valuable depth at the receiver spot for the Cougars, but that much never came to fruition. Dees played just 19 snaps in two games, making no catches.</p><h2><strong style=\"font-size: 1.17em;\">Dec. 15</strong></h2><p><a href=\"https://www.spokesman.com/stories/2026/dec/15/wsu-qb-caden-pinnick-to-enter-transfer-portal/\" target=\"_blank\"><strong>Caden Pinnick, QB</strong></a></p><p>A former transfer from UC Davis, Pinnick started the first six games of the season for WSU, only to be benched for redshirt freshman Owen Eshelman in mid-October. Pinnick threw more interceptions (5) than touchdowns (3) in his time as the Cougars&#8217; starter, and after his six games at the controls, WSU’s offense scored just 12.6 points per game, which ranked No. 133 of 138 FBS teams in the country. The Cougs also produced 236 yards per game, one spot up from dead last, and their 8.5 yards per completion also ranked second-worst in the country.</p><p>One of the numbers that captures Pinnick&#8217;s problems the most is this: In six games, Pinnick took 11 sacks that Pro Football Focus characterized as QB-fault, which means the QB took too long to throw the ball, ran himself into pressure, etc. That number ranks No. 10 nationally, despite the fact that Pinnick played in roughly half the games of his peers.</p><p><strong>Beau Baker, TE</strong></p><p>Baker, originally a four-star prospect from small-town Kentucky, oozes with potential — but he never saw it come to fruition in his two years at WSU. In 23 games total, he caught only two passes for 24 yards and one touchdown, which came in the 2025 Apple Cup.</p><p>This fall, he played only 78 snaps of offense. He was the Cougs&#8217; third tight end, behind Trey Leckner and Jack Pedersen.</p><p><strong>Ike Okafor, DT</strong></p><p>A former transfer from Cal, Okafor played just 11 snaps in two games, heading to the portal after one season at WSU.</p><h2><strong>Dec. 14</strong></h2><p><strong>CJ Solis-Lumar, CB</strong></p><p>A former transfer from FCS Cal Poly, Solis-Lumar made some noise at the beginning of the season, playing as many as 31 snaps, which came at Kansas State. He enjoyed something of a middling role in the second half of the season, though, and he totaled 15 tackles (one for loss) to pair with three pass breakups in one season with the Cougars.</p><p><strong>Cash Landau, TE</strong></p><p>In two seasons at WSU, Landau made some nice plays in spring ball and fall camp, but he never saw the field in a game setting.</p><p><strong>Malijah Tucker, DE</strong></p><p>In two seasons at WSU, Tucker saw the field on just two occasions, both of which came in 2025.</p><p><strong>Gaylon McNeal, safety</strong></p><p>In his two seasons as a Cougar, McNeal played just one snap of special teams, which came in 2025.</p><h2><strong>Dec. 13</strong></h2><p><strong>Jshawn Frausto-Ramos, safety</strong></p><p>Last winter, Frausto-Ramos&#8217; acquisition was met with some noise considering he had previously played at Stanford and Arizona, but he didn&#8217;t make the same kind of impact at WSU. He played just 10 snaps in two games on defense in his one season at Washington State.</p><h2><strong>Dec. 12</strong></h2><p><strong>Tank Hawkins Jr., WR</strong></p><p>After transferring from the SEC&#8217;s Florida last winter, Hawkins amounted to one of WSU&#8217;s splashiest acquisitions of the offseason, but for a variety of reasons, his production didn&#8217;t quite add up to the hype. Hawkins played in all 12 games and started three, hauling in 34 catches for 190 yards this season.</p><p>Hawkins also returned three punts for 71 yards and one touchdown, which came in a blowout win over FCS Duquesne in September. With WSU veteran receiver Tony Freeman sidelined almost the entire year with a torn ACL, Hawkins had a chance to expand his role, but it became clear he wasn&#8217;t as polished a receiver as his counterpart.</p><p><strong>Ryan McKendry, WR</strong></p><p>McKendry, a former junior college transfer, never got on the field in his one season at WSU. He sustained an injury early in fall camp, and he was never healthy enough to make an impact in the Cougars&#8217; receiver corps.</p><p><strong>Jay Porter, WR</strong></p><p>A junior walk-on, Porter played only eight snaps of offense in his one season at WSU.</p><p><strong>Jevon Walker, WR</strong></p><p>Also a junior walk-on, Walker never saw the field in his one season on the Palouse.</p><h2><strong>Dec. 11</strong></h2><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>Jaylen Thomas, safety</strong></a></p><p>A former transfer from San Jose State, Thomas started all 12 games and totaled five interceptions, becoming the first Cougar defender to reach that single-season total in 13 years. Thomas was named an All Pac-12 First Team selection at both safety and punt returner, where he returned one punt for a touchdown against FCS Duquesne in September, underscoring the versatility and reliability he brought to coach Kirby Moore’s team.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>DJ Warner, LB</strong></a></p><p>Warner started 11 of 12 games in his one season at WSU, totaling 41 tackles (2 for loss) and 0.5 sacks. After starting his career at Kansas, transferring to SMU and taking his talents to WSU last winter, Warner enjoyed a big role in the first several weeks of the season. He played as many as 67 snaps in two games each. He regularly cleared the 50 snaps mark, a remarkable turn for an edge rusher turned linebacker.</p><p>But in the season’s last quarter or so, Warner’s playing time began to dip. He didn’t reach 40 snaps in any of the Cougars’ final three games of the season, including a season-low 20 snaps in the season finale against San Diego State.</p><p><strong>Erimus Wright, LB</strong></p><p>A class of 2025 prospect, Wright played 37 snaps on special teams this season, but he never got on the field as a linebacker in his two years at WSU. He had a bright future with the Cougars, but because of the team&#8217;s LB depth chart this fall, he was a bit away from playing time.</p><p><strong>Jeremy Sousa, LS</strong></p><p>A former JUCO transfer, Sousa never saw the field in his one season at WSU.</p><h2><strong>Dec. 9</strong></h2><p><strong>Josh Lijesen, punter</strong></p><p>A former transfer from Diablo Valley College and Laney College, Lijesen did not record any punts in his one season at WSU. He posted just one snap this season.</p><h2><strong>Dec. 8</strong></h2><p><strong>Sone Falealo, OL</strong></p><p>A former transfer from nearby Idaho, Falealo played only 23 total snaps of offense in his two seasons at WSU, underscoring the fact that he was a little ways away from playing time. Listed at 6-foot-6 and 290 pounds, Falealo has the tools and potential, but it didn&#8217;t come together for him at WSU.</p><h2><strong>Dec. 7</strong></h2><p><strong>Jorden Cunningam, OL</strong></p><p>In two seasons at WSU, Cunningham never saw the field.</p>",
+        "summary": "<p>PULLMAN — At Washington State and across the college football landscape, it’s transfer portal season.</p><p>The portal doesn&#8217;t open until Jan. 4, but with regular seasons over across the country, players are beginning to announce their plans to enter.</p><p>Below is a live tracker of Cougs in the portal. First is a list of the names, and further down are capsules on each player and their backgrounds. It’s being updated to reflect each player who enters the portal and each player who commits to the program.</p><p>It’s important to keep this in mind: Players can choose to withdraw their names from the portal. It&#8217;s likely that the players listed below have played their final snaps at WSU, but it’s no guarantee.</p><p>* = Full/part-time starter</p><p>** = Backup/third-string</p><p>*** = Walk-on</p><p><strong>Outgoing (30)</strong></p><p>Jamarey Smith, nickelback, rs-fr.*</p><p>Jeremiah Bernard, safety, jr.*</p><p>Jirah Leaupepetele, DT, rs-jr.*</p><p>Nick Bakken, OL, rs-so.*</p><p>Gage Jones, LB, rs-so.</p><p>Xavier Thorpe, rs-so.</p><p>Nylan Brown, jr.</p><p>Chris Lino, OL, rs-so.**</p><p>Maxwell Woods, RB, rs-so.*</p><p>Akio Martinson, DT, rs-jr.</p><p>Jordan Dees, WR, rs-so.</p><p>Caden Pinnick, QB, rs-so.*</p><p>Beau Baker, TE, rs-so.**</p><p>Ike Okafor, DT, rs-fr.</p><p>CJ Solis-Lumar, CB, so.**</p><p>Cash Landau, TE, rs-fr.</p><p>Malijah Tucker, DE, rs-fr.</p><p>Gaylon McNeal, safety, rs-fr.</p><p>Jshawn Frausto-Ramos, safety, rs-jr.</p><p>Tank Hawkins, WR, rs-so.*</p><p>Ryan McKendry, WR, so.</p><p>Jay Porter, WR, jr.***</p><p>Jevon Walker, WR, jr.***</p><p>Jaylen Thomas, safety, rs-so.*</p><p>DJ Warner, LB, jr.*</p><p>Erimus Wright, LB, rs-fr.</p><p>Jeremy Sousa, LS, jr.</p><p>Josh Lijesen, P, rs-so.</p><p>Sone Falealo, OL, rs-so.</p><p>Jorden Cunningham, OL, rs-fr.</p><p><strong>Incoming (0)</strong></p><h1><strong style=\"font-size: 1.17em;\">Outgoing</strong></h1><h2><strong>Dec. 22</strong></h2><p><strong>Jamarey Smith, nickelback</strong></p><p>Just a redshirt freshman in his first season of action, Smith permitted only 30 catches on 58 targets, according to PFF, a sizzling percentage of 52%, fourth-best in the Pac-12. He gave up just 9.4 yards per reception, which is about 4.9 yards per target, an elite mark and the third-best in the conference. Smith also did not give up any touchdowns in coverage, nor was he penalized even once, becoming one of only five players in the country to record zeroes in both categories in at least 500 snaps.</p><p>Smith played some of his best ball as the season wound down: He broke up a combined seven passes in the Cougars’ final three games of the season. He also didn’t miss a single tackle in that stretch, and he gave up just 7 catches on 16 targets (44%), an even better mark than his first nine games. That signaled the improvement he was showing even within a single season.</p><h2><strong>Dec. 21</strong></h2><p><strong>Jeremiah Bernard, safety</strong></p><p>A former transfer from FCS Cal Poly, Bernard turned in a nice year: He started the first eight games he was available for, totaling 34 tackles (2.5 for loss) and 0.5 sacks, becoming one of the Cougars&#8217; hardest hitters on defense. But he lost his starting spot in the season&#8217;s final few weeks to Jackquintin Bal. Bernard played just 11 snaps combined in WSU&#8217;s last two games of the season.</p><p><strong>Jirah Leaupepetele, DT</strong></p><p>A former transfer from nearby Eastern Washington, Leaupepetele totaled 33 tackles (four for loss), 2 1/2 sacks and one forced fumble, making his departure extremely consequential for WSU. An All Pac-12 honorable mention selection, he helped force a key goal-line stop in the Sept. 6 Apple Cup, one of the many highlight plays he engineered.</p><p><strong>Nick Bakken, OL</strong></p><p>Bakken, who started his career at FCS South Dakota State, earned an overall Pro Football Focus offensive grade of 64.0, third-best on the Cougars’ offensive line. He earned the offensive line’s best pass-blocking grade, a figure of 67.5, showing his potential early in his career. But it’s also true that he permitted one sack on 23 pressures, the second-most on the team, to go with nine penalties. Some of his growing pains became clear this season.</p><p>He have shown his warts, but he also flashed his potential in his first season as a starter. He recorded three games with no pressures allowed: Against Kansas State, Utah State and Texas State, fending off capable pass rushers in those contests. He also posted a PFF run-blocking grade of 76.0 in the K-State game, the best mark on the WSU offensive line.</p><h2><strong>Dec. 20</strong></h2><p><strong>Gage Jones, LB</strong></p><p>In his third total season and second in action, Jones played just five snaps of defense, instead finding a niche on special teams: He played in all 12 games in that department. A native of the Boise area, Jones got on the field a bit more on defense last year, playing 51 snaps in seven games, but he saw that part of his role reduced this fall.</p><p><strong>Nylan Brown, LB</strong></p><p>A former Kent State transfer, Brown landed at WSU last winter to a fair amount of fanfare, and he figured to be a key part of the Cougars&#8217; defense this winter. But when the season rolled around, he played just 17 snaps in WSU&#8217;s first two games combined, signaling that he was farther down the depth chart than expected. Then, in the Cougs&#8217; win over FCS Duquesne, he went down with a season-ending foot injury.</p><p><strong>Xavier Thorpe, OL</strong></p><p>In his three years at WSU, Thorpe played only seven snaps of offense, all of which came in 2025. He did not see the field in 2024, his true freshman season, or in 2026.</p><p><strong style=\"font-size: 1.5em;\">Dec. 18</strong></p><p><a href=\"https://www.spokesman.com/stories/2026/dec/18/wsu-rb-maxwell-woods-to-enter-transfer-portal/\" target=\"_blank\"><strong>Maxwell Woods, RB</strong></a></p><p>Playing in all 12 games and making five starts, Woods totaled 72 carries for 410 yards and one touchdown, but he didn&#8217;t quite get the chance to realize his full potential in his two years at WSU. He played as few as 11 snaps this season, then just 15 in the Cougars&#8217; season finale, bringing a forgettable end to the trio of Kirby Vorhees-Woods-Leo Pulalasi, which was expected to be formidable.</p><p><strong>Chris Lino, OL</strong></p><p>A backup guard this fall, Lino played 17 snaps of offense in his two years at WSU, the majority coming in mop-up duty during WSU&#8217;s 73-7 win over Colorado State. Lino may have been a candidate to earn a starting role next season, especially because left guard Jonny Lester exhausted his eligibility, but it looks like Lino will play his next season of football elsewhere.</p><h2><strong>Dec. 17</strong></h2><p><strong>Akio Martinson, DT</strong></p><p>In his one season at WSU, the former JUCO transfer never saw the field in a game.</p><h2><strong>Dec. 16</strong></h2><p><strong>Jordan Dees, WR</strong></p><p>After transferring from FCS West Georgia last winter, Dees looked like a candidate to provide valuable depth at the receiver spot for the Cougars, but that much never came to fruition. Dees played just 19 snaps in two games, making no catches.</p><h2><strong style=\"font-size: 1.17em;\">Dec. 15</strong></h2><p><a href=\"https://www.spokesman.com/stories/2026/dec/15/wsu-qb-caden-pinnick-to-enter-transfer-portal/\" target=\"_blank\"><strong>Caden Pinnick, QB</strong></a></p><p>A former transfer from UC Davis, Pinnick started the first six games of the season for WSU, only to be benched for redshirt freshman Owen Eshelman in mid-October. Pinnick threw more interceptions (5) than touchdowns (3) in his time as the Cougars&#8217; starter, and after his six games at the controls, WSU’s offense scored just 12.6 points per game, which ranked No. 133 of 138 FBS teams in the country. The Cougs also produced 236 yards per game, one spot up from dead last, and their 8.5 yards per completion also ranked second-worst in the country.</p><p>One of the numbers that captures Pinnick&#8217;s problems the most is this: In six games, Pinnick took 11 sacks that Pro Football Focus characterized as QB-fault, which means the QB took too long to throw the ball, ran himself into pressure, etc. That number ranks No. 10 nationally, despite the fact that Pinnick played in roughly half the games of his peers.</p><p><strong>Beau Baker, TE</strong></p><p>Baker, originally a four-star prospect from small-town Kentucky, oozes with potential — but he never saw it come to fruition in his two years at WSU. In 23 games total, he caught only two passes for 24 yards and one touchdown, which came in the 2025 Apple Cup.</p><p>This fall, he played only 78 snaps of offense. He was the Cougs&#8217; third tight end, behind Trey Leckner and Jack Pedersen.</p><p><strong>Ike Okafor, DT</strong></p><p>A former transfer from Cal, Okafor played just 11 snaps in two games, heading to the portal after one season at WSU.</p><h2><strong>Dec. 14</strong></h2><p><strong>CJ Solis-Lumar, CB</strong></p><p>A former transfer from FCS Cal Poly, Solis-Lumar made some noise at the beginning of the season, playing as many as 31 snaps, which came at Kansas State. He enjoyed something of a middling role in the second half of the season, though, and he totaled 15 tackles (one for loss) to pair with three pass breakups in one season with the Cougars.</p><p><strong>Cash Landau, TE</strong></p><p>In two seasons at WSU, Landau made some nice plays in spring ball and fall camp, but he never saw the field in a game setting.</p><p><strong>Malijah Tucker, DE</strong></p><p>In two seasons at WSU, Tucker saw the field on just two occasions, both of which came in 2025.</p><p><strong>Gaylon McNeal, safety</strong></p><p>In his two seasons as a Cougar, McNeal played just one snap of special teams, which came in 2025.</p><h2><strong>Dec. 13</strong></h2><p><strong>Jshawn Frausto-Ramos, safety</strong></p><p>Last winter, Frausto-Ramos&#8217; acquisition was met with some noise considering he had previously played at Stanford and Arizona, but he didn&#8217;t make the same kind of impact at WSU. He played just 10 snaps in two games on defense in his one season at Washington State.</p><h2><strong>Dec. 12</strong></h2><p><strong>Tank Hawkins Jr., WR</strong></p><p>After transferring from the SEC&#8217;s Florida last winter, Hawkins amounted to one of WSU&#8217;s splashiest acquisitions of the offseason, but for a variety of reasons, his production didn&#8217;t quite add up to the hype. Hawkins played in all 12 games and started three, hauling in 34 catches for 190 yards this season.</p><p>Hawkins also returned three punts for 71 yards and one touchdown, which came in a blowout win over FCS Duquesne in September. With WSU veteran receiver Tony Freeman sidelined almost the entire year with a torn ACL, Hawkins had a chance to expand his role, but it became clear he wasn&#8217;t as polished a receiver as his counterpart.</p><p><strong>Ryan McKendry, WR</strong></p><p>McKendry, a former junior college transfer, never got on the field in his one season at WSU. He sustained an injury early in fall camp, and he was never healthy enough to make an impact in the Cougars&#8217; receiver corps.</p><p><strong>Jay Porter, WR</strong></p><p>A junior walk-on, Porter played only eight snaps of offense in his one season at WSU.</p><p><strong>Jevon Walker, WR</strong></p><p>Also a junior walk-on, Walker never saw the field in his one season on the Palouse.</p><h2><strong>Dec. 11</strong></h2><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>Jaylen Thomas, safety</strong></a></p><p>A former transfer from San Jose State, Thomas started all 12 games and totaled five interceptions, becoming the first Cougar defender to reach that single-season total in 13 years. Thomas was named an All Pac-12 First Team selection at both safety and punt returner, where he returned one punt for a touchdown against FCS Duquesne in September, underscoring the versatility and reliability he brought to coach Kirby Moore’s team.</p><p><a href=\"https://www.spokesman.com/stories/2026/dec/11/wsu-star-safety-jaylen-thomas-to-enter-transfer-po/\" target=\"_blank\"><strong>DJ Warner, LB</strong></a></p><p>Warner started 11 of 12 games in his one season at WSU, totaling 41 tackles (2 for loss) and 0.5 sacks. After starting his career at Kansas, transferring to SMU and taking his talents to WSU last winter, Warner enjoyed a big role in the first several weeks of the season. He played as many as 67 snaps in two games each. He regularly cleared the 50 snaps mark, a remarkable turn for an edge rusher turned linebacker.</p><p>But in the season’s last quarter or so, Warner’s playing time began to dip. He didn’t reach 40 snaps in any of the Cougars’ final three games of the season, including a season-low 20 snaps in the season finale against San Diego State.</p><p><strong>Erimus Wright, LB</strong></p><p>A class of 2025 prospect, Wright played 37 snaps on special teams this season, but he never got on the field as a linebacker in his two years at WSU. He had a bright future with the Cougars, but because of the team&#8217;s LB depth chart this fall, he was a bit away from playing time.</p><p><strong>Jeremy Sousa, LS</strong></p><p>A former JUCO transfer, Sousa never saw the field in his one season at WSU.</p><h2><strong>Dec. 9</strong></h2><p><strong>Josh Lijesen, punter</strong></p><p>A former transfer from Diablo Valley College and Laney College, Lijesen did not record any punts in his one season at WSU. He posted just one snap this season.</p><h2><strong>Dec. 8</strong></h2><p><strong>Sone Falealo, OL</strong></p><p>A former transfer from nearby Idaho, Falealo played only 23 total snaps of offense in his two seasons at WSU, underscoring the fact that he was a little ways away from playing time. Listed at 6-foot-6 and 290 pounds, Falealo has the tools and potential, but it didn&#8217;t come together for him at WSU.</p><h2><strong>Dec. 7</strong></h2><p><strong>Jorden Cunningam, OL</strong></p><p>In two seasons at WSU, Cunningham never saw the field.</p>",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -9810,20 +9718,6 @@
         "channel_url": "",
         "source": "The Spokesman-Review",
         "id": "752957784fb5f5c3",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Success of WSU's run game in season finale left clues for next season | Jacob Thorpe",
-        "link": "http://www.spokesman.com/stories/2026/nov/28/success-of-wsus-run-game-in-season-finale-left-clu/",
-        "link_kind": "item",
-        "date": "2026-11-28T00:00:00+00:00",
-        "summary": "<p>Congratulations to the 12 graduating seniors on Washington State’s football team for their 20-14 win over San Diego State. You always have strong memories of your final game, and for most athletes in sports with playoffs it is a loss.</p><p>It’s been a forgettable season for the Cougars. But at least the seniors will go out with something worth remembering.</p><p>Having it be your get-back game against a team that beat you a month earlier must be especially sweet.</p><p>And particular kudos to Hudson Cedarland, Jack Procter, and Jonny Lester, all from Washington hometowns, the only three seniors who played their entire careers as Cougars.</p><p>In this era of presumed transfer, any player who sticks with one school for their collegiate career has a special and unique relationship with the program, sad as that may be. Most notable is Lester, WSU’s right tackle who started 25 games the last two years.</p><p>The offensive line was the MVP of WSU’s win, as it has been in each of the Cougars’ three wins. Success in the trenches, and by extension running the football, has been the key distinguishing feature when the WSU offense has success.</p><p>Over its nine losses, the WSU offense averages 91.1 rushing yards per game. This figure would rank roughly 133rd out of 138 FBS teams. But in its wins, WSU has rushed for 316, 535 and, on Saturday, 338 yards.</p><p>Strength of opponent is of course a factor in those first two wins over overmatched Duquesne and hapless Colorado State teams, though the sheer magnitude of those numbers would be impressive against any opponent.</p><p>But in San Diego State the Cougars have an opponent who beat them 26-20 in October, a game in which the Cougars rushed for a mere 68 yards. On Saturday, WSU’s backup quarterback, Julian Dugger, nearly tripled that with 185 yards on the ground after coming in for injured Owen Eshelman.</p><p>One might also consider Dugger the third-string QB, given Caden Pinnick was the starting quarterback for the team’s first six games. What was happening in practice that looked so very different than what was happening in games will be one of the great mysteries of the 2026 season.</p><p>On Saturday, the Cougars quarterbacks only combined to attempt seven passes. Hey, maybe that’s a signal. For all the attention paid to quarterback play and the passing game, WSU’s clearest offensive identity has come when it committed to running the football.</p><p>When the Cougars run the ball and control the line of scrimmage, they shorten games and dictate the terms of contest.</p><p>Building a run-heavy roster may also be a more realistic recruiting proposition in the current college football landscape. Finding and retaining star quarterbacks and wide receivers will be more difficult than finding strong, athletic linemen who can grow up in your system and excel as upperclassmen.</p><p>WSU doesn’t need to become a triple-option team, but it might benefit from leaning harder in to the type of football that led to success this season.</p><p>The Cougars did not win many games this season. But maybe the ones they did left some clues for more success next year. All the attention paid to quarterback play and the passing game, WSU’s clearest offensive identity this season emerged whenever it committed to running the football.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "3319b0a66edcb79a",
         "sport": "football",
         "medium": "text"
       },
@@ -11335,21 +11229,6 @@
         "id": "98beda688f09b486",
         "sport": "wbb",
         "medium": "text"
-      },
-      {
-        "title": "Cougar Basketball Replay (WSU vs. High Point) 11-7-26",
-        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/1e5bd3d1-9ee5-41ff-be18-f88d90aba929.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
-        "link_kind": "enclosure",
-        "date": "2026-11-08T02:00:00+00:00",
-        "summary": "<p>Full game broadcast from WSU's 83-71 loss vs. High Point on 11-7-26.</p>",
-        "author": "",
-        "duration": 11203,
-        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
-        "source": "Washington State Cougars Podcast",
-        "id": "968fea05e1bf625e",
-        "extent": "3h 7m",
-        "sport": "all",
-        "medium": "audio"
       }
     ]
   }
