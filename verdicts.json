@@ -42257,6 +42257,180 @@
         "James Crepea"
       ],
       "run": "run_2026-12-23-0239"
+    },
+    "0a6164ca3f29d313": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Oregon State football is the subject of a Poinsettia Bowl preview covering kickoff time, TV, odds and a pick.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Dan Allison"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-23-1440"
+    },
+    "4652360d3afa9834": {
+      "subjects": {
+        "oregon-state/mens-soccer": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Two former Oregon State men's soccer players were drafted into MLS, which is athletics-relevant coverage of alumni from a covered program.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Cuauhtemoc Newburg"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-23-1440"
+    },
+    "58b36084c52da10f": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece reports a Washington State football starter entering the transfer portal and the resulting roster impact.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-23-1440"
+    },
+    "5b3862897a4ce4c4": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish Fresno State's defensive coordinator departing with head coach Matt Entz.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Christian Valdez"
+      ],
+      "run": "run_2026-12-23-1440"
+    },
+    "9885f01863ca4fda": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary establish a Fresno State women's basketball win over Hawaii.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Dylan Morgan"
+      ],
+      "run": "run_2026-12-23-1440"
+    },
+    "a8b0c7981307b8a5": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps Fresno State women's basketball's buzzer-beater win over Hawaii.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-23-1440"
+    },
+    "aeadd41e2f9b58c1": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Every transfer profiled this week plays for a Mountain West school outside the new Pac-12's nine, so no covered program is about or involves.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "7 min read",
+      "run": "run_2026-12-23-1440"
+    },
+    "c211dbffd4cdc22f": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary establish a Fresno State men's basketball win over UC Santa Barbara.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Dylan Morgan"
+      ],
+      "run": "run_2026-12-23-1440"
+    },
+    "cabd1217a617979c": {
+      "subjects": {
+        "fresno-state/football": "about",
+        "boise-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps both Fresno State's and Boise State's bowl games in detail, including Boise State's Madsen injury.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-23-1440"
+    },
+    "dc287d990ed1ede3": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Headline and summary establish how-to-watch details for Oregon State's Poinsettia Bowl game.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-23-1440"
+    },
+    "e70043d958db5394": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece is a retrospective on Fresno State football head coach Matt Entz's tenure and departure.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jacob Velasco"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-23-1440"
+    },
+    "ec36034b82d552b9": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish an Oregon State football lineman's legal fight to play and his all-conference season.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-23-1440"
     }
   },
   "runs": {
@@ -49495,6 +49669,36 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 18.591498899739236,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-23-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-23T14:38:58.908846+00:00",
+      "items": 12,
+      "verdict_counts": {
+        "publish": 11,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 3
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 26.059392100200057,
       "tokens": null,
       "tokens_source": null
     }
