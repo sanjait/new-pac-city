@@ -42122,6 +42122,141 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-22-1441"
+    },
+    "12fc25da7d6ed8f1": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports an Oregon State football player's freshman-of-the-year honor.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-23-0239"
+    },
+    "1614545188ae7b92": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Covers a Washington State football defensive back's decision to enter the transfer portal and its roster impact.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-23-0239"
+    },
+    "851e6cfb7fe0595d": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Title and summary state this is a preview of the Oregon State-Stanford Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-23-0239"
+    },
+    "9f11b6ae9ef027a0": {
+      "subjects": {
+        "san-diego-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The roundup centers on San Diego State football's 2027 schedule additions and its Hawai'i Bowl matchup, with other items only linked in passing.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-23-0239"
+    },
+    "a91bdbcab8ed7cb1": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece is built around Gonzaga coach Mark Few's reaction to the PCSA and its international-roster cap's effect on his men's basketball program.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "7 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-23-0239"
+    },
+    "c99f440c9610e218": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about",
+        "gonzaga/womens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The PCSA eligibility memo is reported specifically for its effect on Gonzaga's men's and women's basketball rosters, naming players on each.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-23-0239"
+    },
+    "ceac9efa981b3694": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The summary establishes an Oregon State football defensive matchup against Stanford's running back ahead of the Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-23-0239"
+    },
+    "f59014030fd2439f": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Previews Washington State men's basketball's upcoming Holiday Classic matchup against Seattle U, recapping the recent win that set it up.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Owen Sullivan"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-23-0239"
+    },
+    "ff16425ff0fb2ab6": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Live updates from Oregon State staff's Poinsettia Bowl press conference concern the football program directly.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-23-0239"
     }
   },
   "runs": {
@@ -49336,6 +49471,30 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 11.008882599882782,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-23-0239": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-23T02:38:50.224088+00:00",
+      "items": 9,
+      "verdict_counts": {
+        "publish": 9
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 4
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 18.591498899739236,
       "tokens": null,
       "tokens_source": null
     }
