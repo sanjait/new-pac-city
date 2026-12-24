@@ -42431,6 +42431,267 @@
         "James Crepea"
       ],
       "run": "run_2026-12-23-1440"
+    },
+    "12a914c77bbcc130": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary establish a live-update thread on Oregon State's Poinsettia Bowl game against Stanford.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-24-0242"
+    },
+    "2056b6a0c6ab8c7b": {
+      "subjects": {
+        "san-diego-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews the Hawai'i Bowl with detailed coverage of San Diego State's injuries, transfer losses, and personnel.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jeffrey Carter"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "374d8df54ce0132f": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The podcast breaks down Gonzaga's loss to Michigan State in detail, covering specific plays and players.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-24-0242"
+    },
+    "3f5df07d15b75b13": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "San Diego State is named only as this year's participant, used to open a history piece about the Aloha/Hawai'i Bowl's lineage, with no substantive coverage of the Aztecs themselves.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-24-0242"
+    },
+    "4be094acb81f705d": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary identify Oregon State running back AJ Newberry's in-game injury at the Poinsettia Bowl.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-24-0242"
+    },
+    "525f6d101fac80d7": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Every team ranked here is outside the nine covered schools; this piece ranks only Mountain West offenses.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Dan Allison"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "5292e59eeeabfa44": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The recap covers Washington State's win over Eastern Washington in detail, including player stats and game flow.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ibrahim Daniel"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "64d7323571a462cc": {
+      "subjects": {},
+      "kind": "preview",
+      "verdict": "drop",
+      "reason": "New Mexico and Liberty are both outside the nine covered schools, so no covered program appears in this bowl-matchup brief.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "7f45184a28e9a3d3": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The headline and summary identify a how-to-watch piece for Oregon State men's basketball against Santa Clara.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "John Holland"
+      ],
+      "run": "run_2026-12-24-0242"
+    },
+    "8321a1421293bc4f": {
+      "subjects": {
+        "texas-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The story is about Texas State football coach G.J. Kinne signing a new contract to stay with the Bobcats.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ayden Oredson"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "8d53ae147c41e414": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The feature covers Gonzaga's holiday schedule, roster situation, and coach Mark Few's comments at length.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-24-0242"
+    },
+    "95530f9b39c6a0f7": {
+      "subjects": {},
+      "kind": "preview",
+      "verdict": "drop",
+      "reason": "Air Force and UTSA are both outside the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [
+        {
+          "phrase": "Air Force",
+          "kind": "not-ours"
+        }
+      ],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "ad93ddecb44485b4": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Oregon State is one of the two teams in this Poinsettia Bowl game-time-and-odds brief.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "c361a1157a7340f1": {
+      "subjects": {
+        "utah-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "about",
+        "oregon-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The bracketology update gives Utah State, Gonzaga, San Diego State, and Oregon State each their own detailed at-large analysis.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [
+        {
+          "phrase": "Grand Canyon",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "c6557a0aec0fca56": {
+      "subjects": {
+        "san-diego-state/football": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The preview gives San Diego State's record, rankings, personnel, and strategy extensive, dedicated treatment.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Chase Dulude",
+        "Mike Wittmann"
+      ],
+      "extent": "9 min read",
+      "run": "run_2026-12-24-0242"
+    },
+    "d1c51baeb9987905": {
+      "subjects": {
+        "boise-state/football": "about",
+        "fresno-state/football": "about",
+        "texas-state/football": "involves"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The podcast episode dedicates segments to Boise State's CFP loss and Fresno State's coaching departure, and references Texas State's coach by rumor.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-24-0242"
     }
   },
   "runs": {
@@ -49699,6 +49960,65 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 26.059392100200057,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-24-0242": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-24T02:39:13.040418+00:00",
+      "items": 16,
+      "verdict_counts": {
+        "publish": 12,
+        "drop": 4
+      },
+      "hidden_per_source": {
+        "Press Break": 1,
+        "Mountain West Connection": 3
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 3
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "64d7323571a462cc",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        },
+        {
+          "id": "95530f9b39c6a0f7",
+          "source": "Mountain West Connection",
+          "phrase": "Air Force",
+          "kind": "not-ours"
+        },
+        {
+          "id": "c361a1157a7340f1",
+          "source": "Mountain West Connection",
+          "phrase": "Grand Canyon",
+          "kind": "not-ours"
+        },
+        {
+          "id": "c361a1157a7340f1",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada",
+          "kind": "not-ours"
+        },
+        {
+          "id": "c361a1157a7340f1",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 32.19927580002695,
       "tokens": null,
       "tokens_source": null
     }
