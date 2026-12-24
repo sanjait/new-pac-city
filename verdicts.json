@@ -42692,6 +42692,62 @@
       ],
       "extent": "2 min read",
       "run": "run_2026-12-24-0242"
+    },
+    "23473e8ef36d986e": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary recap Stanford's bowl-game win over Oregon State, attributing the loss to Oregon State's defensive lapses and turnovers.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-24-1439"
+    },
+    "5545acb7ba82c850": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary concern an Oregon State football player's limited bowl-game role and uncertain future amid the transfer portal.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-24-1439"
+    },
+    "56f4cdb39dd4e758": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The headline and summary establish Stanford's coach speaking after beating Oregon State in the Poinsettia Bowl, a recap of an Oregon State football game.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-24-1439"
+    },
+    "f9050911bb783694": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary describe Oregon State's Poinsettia Bowl loss to Stanford, including injuries that hampered the team.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-24-1439"
     }
   },
   "runs": {
@@ -50019,6 +50075,30 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 32.19927580002695,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-24-1439": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-24T14:38:54.878035+00:00",
+      "items": 4,
+      "verdict_counts": {
+        "publish": 4
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 4
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 6.229211200028658,
       "tokens": null,
       "tokens_source": null
     }
