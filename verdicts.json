@@ -42748,6 +42748,107 @@
         "James Crepea"
       ],
       "run": "run_2026-12-24-1439"
+    },
+    "1ad89bf4ee0c32a6": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece is NBA Christmas-Day history involving the Knicks, Celtics and BAA, with no mention of any of the nine schools' athletics.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Kyle Kensing"
+      ],
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-25-0240"
+    },
+    "6712b3dfbedf5651": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary both confirm Oregon State retaining its starting right tackle for 2027.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-25-0240"
+    },
+    "7f5c542eaa8bb344": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary recap Oregon State's 50-35 Poinsettia Bowl loss to Stanford.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-25-0240"
+    },
+    "b042eaf9c349fa2c": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Title and summary recap a 100-85 loss to Santa Clara, but neither states men's or women's basketball, so only the department key is used.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-25-0240"
+    },
+    "badbd3eafcb00c79": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary cover head coach JaMarcus Shephard's remarks after Oregon State's season-ending Poinsettia Bowl loss.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-25-0240"
+    },
+    "cdcc52c7f40e00ba": {
+      "subjects": {
+        "texas-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "A full paragraph covers Texas State head coach G.J. Kinne agreeing to stay, the subject of this roundup item.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The one-line Hawaii Bowl teaser naming San Diego State vs. UNLV could arguably be 'involves', but it reads as a bare schedule link rather than substantive treatment, so I left it out.",
+      "unrecognized": [],
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-25-0240"
+    },
+    "d60bfee22afd8790": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full text recaps Oregon State's 50-35 Poinsettia Bowl loss to Stanford and the season that ended with it.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ryland Bickley"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-25-0240"
     }
   },
   "runs": {
@@ -50099,6 +50200,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 6.229211200028658,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-25-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-25T02:39:37.958285+00:00",
+      "items": 7,
+      "verdict_counts": {
+        "drop": 1,
+        "publish": 6
+      },
+      "hidden_per_source": {
+        "Press Break": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 4
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 15.307791200000793,
       "tokens": null,
       "tokens_source": null
     }
