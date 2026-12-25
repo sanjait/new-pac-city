@@ -42849,6 +42849,126 @@
       ],
       "extent": "5 min read",
       "run": "run_2026-12-25-0240"
+    },
+    "0572d4b4c0483435": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "San Diego State appears only as one line in a bubble-team stats table; the piece is a general NET/WAB metrics explainer, not about any covered program.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Derek Raridon"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-25-1440"
+    },
+    "22175db8de749cc8": {
+      "subjects": {
+        "san-diego-state/football": "about"
+      },
+      "unrecognized": [
+        {
+          "phrase": "UNLV",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Game notice for San Diego State's Hawaii Bowl matchup makes SDSU football the subject.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-25-1440"
+    },
+    "33af5b1a95509bff": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Fresno State football transfer-portal departures are the subject throughout.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-25-1440"
+    },
+    "8dad1409129d4bb2": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "National NCAA-governance and Congress legislation piece; no covered program's athletics is the subject despite a Mountain West commissioner quote.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "6 min read",
+      "run": "run_2026-12-25-1440"
+    },
+    "dbe7861564d4582c": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Podcast discusses the Mountain West's top basketball teams and eligibility rules generally without naming any covered program in the text itself.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Derek Raridon",
+        "Dominic Gutierrez"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-25-1440"
+    },
+    "df75b54f64b318aa": {
+      "subjects": {
+        "boise-state/football": "about",
+        "texas-state/football": "about",
+        "oregon-state/football": "about",
+        "colorado-state/football": "about",
+        "fresno-state/football": "about",
+        "san-diego-state/football": "about",
+        "washington-state/football": "about",
+        "utah-state/football": "about",
+        "conference": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Ranks each PAC-12 school's football offense individually with its own stats, making every covered football program and the conference the subject.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dan Allison"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-25-1440"
+    },
+    "fd47291d12d4d3d1": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Wyoming",
+          "kind": "not-ours"
+        },
+        {
+          "phrase": "Tulane",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "preview",
+      "verdict": "drop",
+      "reason": "Bowl game notice is between Wyoming and Tulane, neither a covered program.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-25-1440"
     }
   },
   "runs": {
@@ -50227,6 +50347,48 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 15.307791200000793,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-25-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-25T14:39:35.769506+00:00",
+      "items": 7,
+      "verdict_counts": {
+        "drop": 4,
+        "publish": 3
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 4
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [
+        {
+          "id": "22175db8de749cc8",
+          "source": "Mountain West Connection",
+          "phrase": "UNLV",
+          "kind": "not-ours"
+        },
+        {
+          "id": "fd47291d12d4d3d1",
+          "source": "Mountain West Connection",
+          "phrase": "Wyoming",
+          "kind": "not-ours"
+        },
+        {
+          "id": "fd47291d12d4d3d1",
+          "source": "Mountain West Connection",
+          "phrase": "Tulane",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 12.62007680023089,
       "tokens": null,
       "tokens_source": null
     }
