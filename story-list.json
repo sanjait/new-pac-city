@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-26T02:02:59.208926+00:00",
+  "generated_at": "2026-12-26T14:03:02.004570+00:00",
   "teams": {
     "conference": [
+      {
+        "title": "Top Mountain West/Pac-12 Plays of the 2026 Season",
+        "link": "https://www.mwcconnection.com/mountain-west-football/91434/mountain-west-pac-12-football-top-plays-2026-season-highlights",
+        "link_kind": "item",
+        "date": "2026-12-25T17:00:00+00:00",
+        "summary": "Merry Christmas and Happy Holidays to all! Our gift to you is a quick trip down memory lane, looking at the top plays of the football season. They are more or less in order all the back from week 0 through now, but there wasn’t really any cutoff for the number of plays we decided [&#8230;]",
+        "author": "Mike Wittmann",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "e229cc66d0356ba3",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Mountaintop View 12-25-26: Rasean Jones, Hawaii Bowl, New Mexico Bowl",
         "link": "https://www.mwcconnection.com/mountain-west-news/97890/mountaintop-view-12-25-26-rasean-jones-hawaii-bowl-new-mexico-bowl",
@@ -154,20 +168,6 @@
         "source": "Press Break",
         "id": "3f5df07d15b75b13",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "AZTECS TAKE ON FORMER MOUNTAIN WEST RIVAL UNLV IN THE SHERATON HAWAI’I BOWL ON CHRISTMAS EVE",
-        "link": "https://www.mwcconnection.com/san-diego-state-football/97819/san-diego-state-aztecs-hawaii-bowl-unlv-rebels-fanduel-odds",
-        "link_kind": "item",
-        "date": "2026-12-23T22:00:00+00:00",
-        "summary": "The Aztecs with a 6-7 record take on UNLV, who made a run to finish 8-4 on the season. Transfers will hurt both teams, but the Aztecs more than the Rebels. Rebels seek their third win all-time versus the Aztecs The Particulars: UNLV Rebels (8-4, 6-2 Mountain West) vs. San Diego State Aztecs (6-7, 5-2 [&#8230;]",
-        "author": "Jeffrey Carter",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "2056b6a0c6ab8c7b",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -1897,21 +1897,6 @@
         "id": "c3c4662475340110",
         "extent": "1h 28m",
         "sport": "football",
-        "medium": "audio"
-      },
-      {
-        "title": "CSU Insider | Ryun Williams Interview & Washington State Preview | November 11, 2026",
-        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/a6e18c3b-191b-4a71-a71b-c0fdcdd706dc.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
-        "link_kind": "enclosure",
-        "date": "2026-11-11T07:00:00+00:00",
-        "summary": "<p>(S10, E14) This week on the Colorado State Insider Podcast, we start on the hardwood as basketball season is underway at Colorado State for both the men's and women's teams. Rams women’s basketball head coach Ryun Williams joins Brian to discuss the start of the season, recap the team’s early performances, and look ahead to what’s next for the Rams.</p><p>Then, we turn our attention to football as Rams Radio analyst Marty Lenz joins the show to recap Colorado State’s game against Boise State and discuss what’s ahead for the Rams over the final stretch of the season. Plus, Chris King, the radio voice of the Washington State Cougars, joins the podcast for an inside look at Washington State and a preview of Saturday night’s matchup in Pullman, Washington.</p><p>See Privacy Policy at <a href=\"https://art19.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy</a> and California Privacy Notice at <a href=\"https://art19.com/privacy#do-not-sell-my-info\" rel=\"noopener noreferrer\" target=\"_blank\">https://art19.com/privacy#do-not-sell-my-info</a>.</p>",
-        "author": "",
-        "duration": 4470,
-        "channel_url": "https://art19.com/shows/the-colorado-state-insider",
-        "source": "The Colorado State Insider",
-        "id": "f92be0b1f8db165d",
-        "extent": "1h 14m",
-        "sport": "all",
         "medium": "audio"
       }
     ],
@@ -4266,20 +4251,6 @@
         "channel_url": "",
         "source": "The Daily Barometer",
         "id": "df6c42a30a77d102",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Beavers rout Idaho State by 30+ as Ferreira makes long-awaited return",
-        "link": "https://www.oregonlive.com/beavers/2026/12/catarina-ferreira-returns-for-oregon-state-in-rout-of-idaho-state.html",
-        "link_kind": "item",
-        "date": "2026-12-19T05:52:28+00:00",
-        "summary": "Ferreira was granted a temporary restraining order earlier this week, according to OSU’s radio broadcast",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "f023b141e447b8e4",
         "sport": "all",
         "medium": "text"
       },
