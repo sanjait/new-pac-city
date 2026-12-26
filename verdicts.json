@@ -42969,6 +42969,65 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-25-1440"
+    },
+    "408b466cd2908c32": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports WSU defensive tackle Kaden Beatty's re-signing and return for the 2027 season, with his role on the team as the subject.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-26-0239"
+    },
+    "4a227a0432392341": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports the same Kaden Beatty WSU re-signing news, with his retention and role on the team as the subject.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-26-0239"
+    },
+    "4ac4cf97340687ed": {
+      "subjects": {
+        "san-diego-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full game recap of San Diego State's Hawai'i Bowl loss, with the Aztecs' offense and defense as the subject throughout.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jeffrey Carter"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-26-0239"
+    },
+    "c149d057bc98e4e1": {
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The body is a links digest of one-line teasers for other articles plus site boilerplate (native-ad slots, community guidelines), so no covered program gets subject-level or substantive treatment here.",
+      "evidence_basis": "title+full-text",
+      "subjects": {},
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-26-0239"
     }
   },
   "runs": {
@@ -50389,6 +50448,29 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 12.62007680023089,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-26-0239": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-26T02:38:35.436299+00:00",
+      "items": 4,
+      "verdict_counts": {
+        "publish": 3,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 9.565614299848676,
       "tokens": null,
       "tokens_source": null
     }
