@@ -43028,6 +43028,22 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-26-0239"
+    },
+    "e229cc66d0356ba3": {
+      "subjects": {
+        "conference": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The title pairs \"Mountain West/Pac-12\" as the joint scope of a season-long top-plays roundup, making the conference a named subject of the piece.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The fetched body is only an intro paragraph plus ad boilerplate, not the actual plays list, so I could not see which specific covered teams appear and relied on the title's explicit conference pairing.",
+      "unrecognized": [],
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-26-1439"
     }
   },
   "runs": {
@@ -50471,6 +50487,26 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 9.565614299848676,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-26-1439": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-26T14:38:35.981938+00:00",
+      "items": 1,
+      "verdict_counts": {
+        "publish": 1
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {},
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 2.7097318996675313,
       "tokens": null,
       "tokens_source": null
     }
