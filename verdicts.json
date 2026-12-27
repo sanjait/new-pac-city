@@ -43164,6 +43164,70 @@
         "James Crepea"
       ],
       "run": "run_2026-12-27-0239"
+    },
+    "6fd2a35775fda728": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "This is a national analysis of the Protect College Sports Act built around San Jose State, Air Force, and Nevada, none of which are among the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "7 min read",
+      "run": "run_2026-12-27-1439"
+    },
+    "806c5fe27b17f975": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary name Fresno State's incoming football hire Benedetto and a booster's reaction to him, squarely about the program.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Scott Bemis"
+      ],
+      "run": "run_2026-12-27-1439"
+    },
+    "ba286b519cb98570": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary describe an interview breaking down Fresno State's hiring of football coach Benedetto.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Scott Bemis"
+      ],
+      "run": "run_2026-12-27-1439"
+    },
+    "fee3f77502e63883": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Nevada Wolf Pack",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece is a stats breakdown of Nevada's season, a school outside the nine; Colorado State appears only once as an opponent's name, not as a program the story treats substantively.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-27-1439"
     }
   },
   "runs": {
@@ -50654,6 +50718,46 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 20.22892800020054,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-27-1439": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-27T14:38:51.942357+00:00",
+      "items": 4,
+      "verdict_counts": {
+        "drop": 2,
+        "publish": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "6fd2a35775fda728",
+          "source": "Mountain West Connection",
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        },
+        {
+          "id": "fee3f77502e63883",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada Wolf Pack",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 8.170409000013024,
       "tokens": null,
       "tokens_source": null
     }
