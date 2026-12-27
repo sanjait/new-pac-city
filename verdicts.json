@@ -43044,6 +43044,126 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-26-1439"
+    },
+    "00f1ab4104d31048": {
+      "subjects": {
+        "san-diego-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The article recounts the Aztecs' 86-49 win over LIU under head coach Brian Dutcher, with quotes from players and the coach.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Andres Piceno"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-27-0239"
+    },
+    "40fdd026c338ea3c": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The article reports Fresno State promoting Benedetto to head football coach and details his tenure as the Bulldogs' defensive coordinator.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-27-0239"
+    },
+    "8384ba62c74bec66": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary identifies a departure from the Beavers' receiving corps following the end of Oregon State's season.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-27-0239"
+    },
+    "ace815f79513e206": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The article reports an Oregon State linebacker entering the transfer portal after not playing this season.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea | The Oregonian/OregonLive"
+      ],
+      "extent": "1 min read",
+      "lock": "free",
+      "run": "run_2026-12-27-0239"
+    },
+    "afe10b3091a2f563": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece is a profile of Gonzaga basketball's longtime broadcaster losing his broadcast role under a new Pac-12 media deal, built throughout on his 25 years calling Zags games.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The named subject is a broadcaster's career rather than team performance, though the program's basketball broadcasts and media deal drive the whole piece.",
+      "unrecognized": [],
+      "byline": [
+        "Justin Reed"
+      ],
+      "extent": "9 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-27-0239"
+    },
+    "d308bd64126538ff": {
+      "subjects": {
+        "washington-state/womens-volleyball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The article reports WSU volleyball signing a new opposite hitter and details her prior career and roster fit.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Conner Orr"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-27-0239"
+    },
+    "d960c1d9300cf6d8": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary states Benedetto, the Bulldogs' defensive coordinator, will become the program's next head football coach.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Scott Bemis"
+      ],
+      "run": "run_2026-12-27-0239"
+    },
+    "f6f218d7d991b077": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary describes a defender's tackle and sack totals and his re-signing with the Beavers.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-27-0239"
     }
   },
   "runs": {
@@ -50507,6 +50627,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 2.7097318996675313,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-27-0239": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-27T02:38:58.677346+00:00",
+      "items": 8,
+      "verdict_counts": {
+        "publish": 8
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        },
+        "The Oregonian": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 20.22892800020054,
       "tokens": null,
       "tokens_source": null
     }
