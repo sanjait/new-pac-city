@@ -43228,6 +43228,85 @@
       ],
       "extent": "2 min read",
       "run": "run_2026-12-27-1439"
+    },
+    "1e7233cf6970e30c": {
+      "subjects": {
+        "conference": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Labeled \"Commentary\" in the title, the piece argues the Pac-12 must resolve conference-wide scheduling and championship-game issues before 2027.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jon Wilner"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-28-0240"
+    },
+    "52201b4dc2ba2d4e": {
+      "unrecognized": [
+        {
+          "phrase": "ACHA hockey – WSU's \"Pac-8\"",
+          "kind": "unlisted-program"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The body is about two WSU club ACHA ice hockey rookies, and ice hockey is not a listed Washington State program.",
+      "evidence_basis": "title+full-text",
+      "subjects": {},
+      "byline": [
+        "SMITH SLYE"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-28-0240"
+    },
+    "9fa53c34949a3739": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary report a Stanford transfer signing with Oregon State and an eligibility ruling, establishing athletics but never naming the sport.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "Headline and summary confirm the school and an athletics transfer but give no sport, so only the department key is supportable rather than a specific team.",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-28-0240"
+    },
+    "bdf05dcf9b97ff7b": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The full text previews Fresno State women's basketball's road game at Bowling Green, naming the team's record, streak and starters.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-28-0240"
+    },
+    "ecd7d86cd9db3626": {
+      "subjects": {
+        "conference": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece analyzes Pac-12-wide decisions on membership, the flex schedule and the championship game, making the conference itself the subject.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jon Wilner"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-28-0240"
     }
   },
   "runs": {
@@ -50758,6 +50837,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 8.170409000013024,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-28-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-28T02:39:04.530826+00:00",
+      "items": 5,
+      "verdict_counts": {
+        "publish": 4,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "The Daily Evergreen": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "52201b4dc2ba2d4e",
+          "source": "The Daily Evergreen",
+          "phrase": "ACHA hockey – WSU's \"Pac-8\"",
+          "kind": "unlisted-program"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 14.126339300069958,
       "tokens": null,
       "tokens_source": null
     }
