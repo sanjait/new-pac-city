@@ -43307,6 +43307,67 @@
       ],
       "extent": "4 min read",
       "run": "run_2026-12-28-0240"
+    },
+    "2d04640926d3af57": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary show a panel discussing Fresno State's Benedetto head-coach hire, naming the program and the football hire plainly enough to judge.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-28-1440"
+    },
+    "90486112e90f966e": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary identify a Fresno State ('Bulldog') men's basketball game and its game-winning shot as the segment's subject, enough to judge without the full text.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "Scott Bemis"
+      ],
+      "run": "run_2026-12-28-1440"
+    },
+    "bd13ad867a364aff": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The story reports Fresno State's football staff moves (Benedetto to head coach, Ferentz and Baxter retained), with the school's program as the clear subject throughout.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Adam Evarts"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-28-1440"
+    },
+    "f62008b8c2d9385a": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece is a general explainer on the Protect College Sports Act whose concrete examples are San Jose State and Air Force, neither a covered program, with none of the nine schools figuring substantively.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Vic Aquino"
+      ],
+      "extent": "7 min read",
+      "run": "run_2026-12-28-1440"
     }
   },
   "runs": {
@@ -50871,6 +50932,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 14.126339300069958,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-28-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-28T14:39:23.262462+00:00",
+      "items": 4,
+      "verdict_counts": {
+        "publish": 3,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 2
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "f62008b8c2d9385a",
+          "source": "Mountain West Connection",
+          "phrase": "San Jose State",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 7.661204199772328,
       "tokens": null,
       "tokens_source": null
     }
