@@ -43490,6 +43490,104 @@
       "extent": "6 min read",
       "lock": "paywall",
       "run": "run_2026-12-29-0240"
+    },
+    "12e94b3100c3e4a6": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full game recap of Washington State men's basketball losing to LSU.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-29-1440"
+    },
+    "13566b5b124a4227": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full game recap of Fresno State women's basketball defeating Bowling Green.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-29-1440"
+    },
+    "3eca689db00ace98": {
+      "subjects": {
+        "utah-state/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "about",
+        "gonzaga/mens-basketball": "about",
+        "oregon-state/mens-basketball": "about",
+        "texas-state/mens-basketball": "about",
+        "boise-state/mens-basketball": "about",
+        "colorado-state/mens-basketball": "about",
+        "fresno-state/mens-basketball": "about",
+        "washington-state/mens-basketball": "about",
+        "conference": "about"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Ranks and gives real individual treatment to all nine schools' men's basketball teams.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "5 min read",
+      "run": "run_2026-12-29-1440"
+    },
+    "40f0a9e0dad95a76": {
+      "subjects": {
+        "boise-state/mens-basketball": "about",
+        "washington-state/mens-basketball": "about",
+        "fresno-state/mens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Gives a full paragraph of individual honor coverage to players from Boise State, Washington State, and Fresno State.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-29-1440"
+    },
+    "653dd44c6af8fb30": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Honors go entirely to old Mountain West players (UNLV, New Mexico, Air Force, San Jose State, Grand Canyon, Wyoming) outside our nine schools.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-29-1440"
+    },
+    "d8135acfeaf038b9": {
+      "subjects": {},
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "Ranks old Mountain West teams outside our nine schools; Oregon State and Boise State appear only as brief opponents inside other teams' write-ups.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-29-1440"
     }
   },
   "runs": {
@@ -51119,6 +51217,29 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 18.559777399990708,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-29-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-29T14:38:39.715164+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "publish": 4,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 12.224001100286841,
       "tokens": null,
       "tokens_source": null
     }
