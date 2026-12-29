@@ -43368,6 +43368,128 @@
       ],
       "extent": "7 min read",
       "run": "run_2026-12-28-1440"
+    },
+    "062abf9e07cb4087": {
+      "subjects": {
+        "fresno-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "Previews Fresno State men's basketball matchup against UC Irvine.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-29-0240"
+    },
+    "1f6e5b56512d7964": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Tracks several former Washington State football players' performances in the NFL, in-scope alumni coverage.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Ibrahim Daniel"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-29-0240"
+    },
+    "40a6603b28c63530": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Reports Washington State football kicker Jack Stevens entering the transfer portal.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-29-0240"
+    },
+    "420977b9746e43e9": {
+      "subjects": {
+        "fresno-state/football": "about",
+        "conference": "about",
+        "boise-state/football": "involves"
+      },
+      "unrecognized": [
+        {
+          "phrase": "Hawaii",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Fresno State's hiring of Nick Benedetto as head football coach is reported, and the piece recaps the Pac-12's bowl season naming Boise State's playoff loss.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Mike Wittmann"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-29-0240"
+    },
+    "499bce7d84d98ea2": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary report Fresno State hiring Nick Benedetto as head football coach.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Angelique Martinez"
+      ],
+      "run": "run_2026-12-29-0240"
+    },
+    "823c195778d42968": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about",
+        "utah-state/mens-basketball": "about",
+        "san-diego-state/mens-basketball": "about",
+        "colorado-state/mens-basketball": "about",
+        "oregon-state/mens-basketball": "about",
+        "boise-state/mens-basketball": "about",
+        "texas-state/mens-basketball": "about",
+        "washington-state/mens-basketball": "about",
+        "fresno-state/mens-basketball": "about",
+        "conference": "about"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Power rankings argue a projected finish for each of the nine Pac-12 basketball teams ahead of conference play.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jon Wilner"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-29-0240"
+    },
+    "e01fdf678c162c86": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Tracks how nine former Gonzaga men's basketball players are performing elsewhere, in-scope alumni coverage.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "6 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-29-0240"
     }
   },
   "runs": {
@@ -50966,6 +51088,37 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 7.661204199772328,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-29-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-29T02:39:37.460441+00:00",
+      "items": 7,
+      "verdict_counts": {
+        "publish": 7
+      },
+      "hidden_per_source": {},
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "420977b9746e43e9",
+          "source": "Mountain West Connection",
+          "phrase": "Hawaii",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 18.559777399990708,
       "tokens": null,
       "tokens_source": null
     }
