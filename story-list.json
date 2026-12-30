@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-29T14:02:50.790855+00:00",
+  "generated_at": "2026-12-30T02:03:32.435697+00:00",
   "teams": {
     "conference": [
+      {
+        "title": "Mountaintop View 12-29-26",
+        "link": "https://www.mwcconnection.com/mountain-west-news/98510/mountain-west-pac-12-football-basketball",
+        "link_kind": "item",
+        "date": "2026-12-29T14:00:00+00:00",
+        "summary": "USU men’s hoops: Aggies target turnovers, rebounding before Pac-12 play Utah State basketball has been fantastic this season, but an unexpected hiccup against George Washington (the basketball program, not the former U.S. president that’s been dead for 227 years) had the Aggies drop out of the Top 25. What needs to be done to improve [&#8230;]",
+        "author": "JeremyRodrigues",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "8706d2b904eef899",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "2026-27 Mountain West Basketball Power Rankings: Dec. 28",
         "link": "https://www.mwcconnection.com/mountain-west-basketball/98486/2026-27-mountain-west-basketball-power-rankings-dec-28",
@@ -125,20 +139,6 @@
         "channel_url": "",
         "source": "Mountain West Connection",
         "id": "6fd2a35775fda728",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Top Mountain West/Pac-12 Plays of the 2026 Season",
-        "link": "https://www.mwcconnection.com/mountain-west-football/91434/mountain-west-pac-12-football-top-plays-2026-season-highlights",
-        "link_kind": "item",
-        "date": "2026-12-25T17:00:00+00:00",
-        "summary": "Merry Christmas and Happy Holidays to all! Our gift to you is a quick trip down memory lane, looking at the top plays of the football season. They are more or less in order all the back from week 0 through now, but there wasn’t really any cutoff for the number of plays we decided [&#8230;]",
-        "author": "Mike Wittmann",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "e229cc66d0356ba3",
         "sport": "all",
         "medium": "text"
       },
@@ -1299,6 +1299,34 @@
     ],
     "Colorado State": [
       {
+        "title": "Rams, Badgers Battle in Madison",
+        "link": "https://csurams.com/news/2026/12/29/mens-basketball-rams-badgers-battle-in-madison",
+        "link_kind": "item",
+        "date": "2026-12-29T22:12:00+00:00",
+        "summary": "<img alt=\"Justin Menard\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/DSC09719.jpg\" /><br /><br />CSU takes on Big Ten opponent Wednesday",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Colorado State Athletics",
+        "id": "0c3dee116c0a4417",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Team Set to Close out Non-Conference Slate",
+        "link": "https://csurams.com/news/2026/12/29/womens-basketball-team-set-to-close-out-non-conference-slate",
+        "link_kind": "item",
+        "date": "2026-12-29T21:52:00+00:00",
+        "summary": "<img alt=\"Camryn Runner\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/DSC01645.jpg\" /><br /><br />Rams host South Dakota Mines in Wednesday matinee",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Colorado State Athletics",
+        "id": "a0b055fca67d6546",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
         "title": "Continuity Marks Vigen’s CSU Staff",
         "link": "https://csurams.com/news/2026/12/28/football-continuity-marks-vigens-csu-staff",
         "link_kind": "item",
@@ -1682,20 +1710,6 @@
         "medium": "text"
       },
       {
-        "title": "Rams Return Home to Host Queens",
-        "link": "https://csurams.com/news/2026/12/7/mens-basketball-rams-return-home-to-host-queens",
-        "link_kind": "item",
-        "date": "2026-12-07T22:50:00+00:00",
-        "summary": "<img alt=\"Rashaan Mbemba\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/7/DSC03786.jpg\" /><br /><br />Men's basketball welcomes 2026 NCAA Tournament team to Moby",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Colorado State Athletics",
-        "id": "88e1d698b046df68",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Rams Sign 18 During Early Signing Period",
         "link": "https://csurams.com/news/2026/12/7/football-rams-sign-18-during-early-signing-period",
         "link_kind": "item",
@@ -1797,20 +1811,6 @@
         "medium": "audio"
       },
       {
-        "title": "Murphy Named Pac-12 Offensive Player of the Week",
-        "link": "https://csurams.com/news/2026/11/30/womens-basketball-murphy-named-pac-12-offensive-player-of-the-week",
-        "link_kind": "item",
-        "date": "2026-11-30T22:00:00+00:00",
-        "summary": "<img alt=\"McKenna Murphy\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/11/30/2N8A0055.jpg\" /><br /><br />Paradise Jam MVP picks up honor",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Colorado State Athletics",
-        "id": "d4c6a17e77e03d8e",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "CSU Basketball Show 11-30-26",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/7a13cd42-e984-4796-85f5-3ea12cfb3660.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
         "link_kind": "enclosure",
@@ -1886,6 +1886,49 @@
       }
     ],
     "Fresno State": [
+      {
+        "title": "Fresno State Head Coaching Hire Breakdown",
+        "link": "https://redwavereport.podbean.com/e/fresno-state-head-coaching-hire-breakdown/",
+        "link_kind": "item",
+        "date": "2026-12-30T00:15:16+00:00",
+        "summary": "<p>Lucio Ourique and Jackson Moore bring you one last episode to end the year by breaking down the Fresno State Head Coaching Hire. Thank you for listening and enjoy the show. </p>",
+        "author": "",
+        "duration": 2870,
+        "channel_url": "",
+        "source": "The Red Wave Report",
+        "id": "98b92dbd97664ee5",
+        "extent": "48 min",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
+        "title": "2026 Bulldogs in the NFL: Week 16",
+        "link": "https://gobulldogs.com/news/2026/12/29/football-2026-bulldogs-in-the-nfl-week-16",
+        "link_kind": "item",
+        "date": "2026-12-29T22:10:00+00:00",
+        "summary": "<img alt=\"NFL: Houston Texans at Philadelphia Eagles\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/img_tag_reuters.com_2026_newsml_MT1USATODAY30659943_836788114_XSwVh.jpg\" /><br /><br />",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "437fe08676ebc153",
+        "sport": "football",
+        "medium": "text"
+      },
+      {
+        "title": "Bulldogs close non-conference play at Ball State",
+        "link": "https://gobulldogs.com/news/2026/12/29/bulldogs-close-non-conference-play-at-ball-state",
+        "link_kind": "item",
+        "date": "2026-12-29T21:38:00+00:00",
+        "summary": "<img alt=\"Ivy Brown \" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/2026-22-12-NC-WBB-vs-UH-27-2.jpg\" /><br /><br />GAME 15: Fresno State (13-1, 0-0 Pac-12) at Ball State (4-8, 0-0 MAC)",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Fresno State Athletics",
+        "id": "4cfd59f2d009a808",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Bulldogs drain late 3-pointers, ring in a dozen to secure victory over Bowling Green",
         "link": "https://fscollegian.com/2026/12/bulldogs-drain-late-3-pointers-ring-in-a-dozen-to-secure-victory-over-bowling-green/",
@@ -2596,20 +2639,6 @@
         "medium": "text"
       },
       {
-        "title": "Gray’s six 3-pointers power Bulldogs past Southern Miss",
-        "link": "https://gobulldogs.com/news/2026/12/11/womens-basketball-grays-six-3-pointers-power-bulldogs-past-southern-miss",
-        "link_kind": "item",
-        "date": "2026-12-12T06:21:00+00:00",
-        "summary": "<img alt=\"hype wbb \" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/11/2026-11-12-NC-WBB-vs-Southern-Miss-3-2__1_.jpg\" /><br /><br />FRESNO, Calif. – Rubi Gray scored a game-high 20 points and knocked down six 3-pointers as Fresno State rallied from a 12-point deficit to defeat Southern Miss, 66-63, on Friday at the Save Mart Center. The 'Dogs earned their eighth consecutive win, improving to 9-1 overall and 5-0 at home.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "07eef960b820f3a3",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Bulldogs look to extend home winning streak against Dons",
         "link": "https://gobulldogs.com/news/2026/12/11/mens-basketball-bulldogs-look-to-extend-home-winning-streak-against-dons",
         "link_kind": "item",
@@ -2736,20 +2765,6 @@
         "medium": "text"
       },
       {
-        "title": "Entz adds 25 in early signing period, signs largest December group",
-        "link": "https://gobulldogs.com/news/2026/12/2/football-entz-adds-25-in-early-signing-period-signs-largest-december-group",
-        "link_kind": "item",
-        "date": "2026-12-02T21:30:00+00:00",
-        "summary": "<img alt=\"Matt Entz\" src=\"https://gobulldogs.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/2/260904Athletics144.JPG\" /><br /><br />The class is made of 22 first-year players and three junior college additions.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Fresno State Athletics",
-        "id": "10e2d5cd9780bfd0",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Fresno State Pre Signing Day Coverage",
         "link": "https://redwavereport.podbean.com/e/fresno-state-pre-signing-day-coverage/",
         "link_kind": "item",
@@ -2763,20 +2778,6 @@
         "extent": "1h 22m",
         "sport": "all",
         "medium": "audio"
-      },
-      {
-        "title": "Fresno State parts ways with Offensive Coordinator Josh Davis",
-        "link": "https://www.yourcentralvalley.com/bulldog-sports/reports-fresno-state-fires-offensive-coordinator-josh-davis/",
-        "link_kind": "item",
-        "date": "2026-11-30T21:56:55+00:00",
-        "summary": "FRESNO, Calif. (KSEE/KGPE)- Fresno State is parting ways with offensive coordinator Josh Davis. The Athletic Department confirmed that Davis' contract will not be renewed. Davis served as the Bulldogs' offensive coordinator for the last two seasons under head coach Matt Entz. Davis joined Fresno State's staff after serving as the offensive coordinator at the University of [...]",
-        "author": "Angelique Martinez",
-        "duration": null,
-        "channel_url": "",
-        "source": "YourCentralValley",
-        "id": "5e337ad1ec6298bd",
-        "sport": "all",
-        "medium": "text"
       },
       {
         "title": "Fresno State Flexes Against Oregon State",
@@ -2811,6 +2812,34 @@
     ],
     "Gonzaga": [
       {
+        "title": "WBB Returns Home to Host South Dakota State on Wednesday",
+        "link": "https://gozags.com/news/2026/12/29/womens-basketball-wbb-returns-home-to-host-south-dakota-state",
+        "link_kind": "item",
+        "date": "2026-12-29T18:10:00+00:00",
+        "summary": "<img alt=\"wbb \" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/78_1F2A6612__1_.jpg\" /><br /><br />SOUTH DAKOTA STATE (9-5) at GONZAGA (7-5)",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Gonzaga Athletics",
+        "id": "d7070fcd7c54d5fd",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Gonzaga women focus on process over results amid unsteady play during nonconference schedule",
+        "link": "http://www.spokesman.com/stories/2026/dec/29/gonzaga-women-focus-on-process-over-results-amid-u/",
+        "link_kind": "item",
+        "date": "2026-12-29T00:00:00+00:00",
+        "summary": "<p>The start to the 2026-27 women’s basketball season is the worst in Lisa Fortier’s 13-year career as the Gonzaga head coach.</p><p>And it’s the worst beginning by a Gonzaga team in more than two decades.</p><p>There’s concern but no panic.</p><p>This likely wasn’t stated by the Zags – considering the teamwide mantra so far has been process over result – but they have to believe that using the two final nonconference games as a tune up for conference play is critical. It may not have been on their wish list for Christmas, but it must be at the forefront of their minds.</p><p>Gonzaga went into Christmas at 7-6. A year ago, the Zags were 8-5 going into Christmas.</p><p>The worst start by a Gonzaga team this millennia was in 2006-07 (7-8). They were 7-5 at this point in 2007-08.</p><p>What makes the start this season confounding, though, is Gonzaga brought back its entire starting lineup from last year along with five other letterwinners. To say the Bulldogs should have had a better record at this point is probably a bit unfair considering this year’s nonconference schedule is arguably more challenging than last season.</p><p>Some might argue that is splitting hairs. But Gonzaga has played four Power 4 teams this year to three last season.</p><p>“We have lost more games than we usually do,” Fortier said after the Zags fell 80-68 to Michigan State in a neutral-court game in their last matchup before Christmas. “It starts to be challenging. We’re just trying to focus on the next play all the time. I thought that they did that for the most part (against Michigan State).”</p><p>The good news is Gonzaga has been competitive in three of the four losses to Power 4 teams.</p><h3>Finishing up</h3><p>The Zags got an 11-day break after the loss to Michigan State. Gonzaga’s final two nonconference games, both at McCarthey Athletic Center, are against Summit League teams – beginning with a familiar opponent, South Dakota State (9-5), on Wednesday and concluding with St. Thomas (7-6) of St. Paul, Minnesota, on Saturday.</p><p>South Dakota State will give the Zags all they can handle and more. The Jackrabbits, who are projected to be in the NCAA Tournament come March, won the Summit League Tournament last year, advancing to the NCAA Tournament for a fourth consecutive year.</p><p>The Jackrabbits topped Gonzaga 72-63 in a neutral-site game in Sioux Falls, South Dakota, last year.</p><p>SDSU was picked to finish second in the Summit League behind North Dakota State, which Gonzaga defeated 62-56 Nov. 2 at McCarthey in a season opener.</p><p>The Summit League preseason forecast was done before SDSU learned its best player, graduate 6-foot-2 forward Brooklyn Meyer, was granted a temporary restraining order allowing for a fifth year of eligibility.</p><p>Meyer is one of 11 returners for SDSU. She was the 2025-26 Becky Hammon Mid-Major Player of the Year and the Summit League Tournament most valuable player. In 2023-24, she was named the Summit League POY and Defensive POY.</p><p>The Jackrabbits have been on a similarly long break. They’re coming off their best win of the season, a 69-61 decision over then No. 21-ranked Ole Miss (11-2) in West Palm Beach, Florida. Meyer led the Jackrabbits with 20 points on 8-of-9 shooting and four rebounds.</p><p>Ole Miss beat Gonzaga 81-66 in an NCAA Tournament opener in March.</p><p>SDSU has a signature win; Gonzaga hasn’t had one through its up-and-down start.</p><p>There won’t be any easing back into game form this week for Gonzaga.</p><p>Fortier is hopeful for what’s to come. Gonzaga begins Pac-12 Conference play next week.</p><p>“I think we’re growing,” she said. “We just need to grow in some more areas. We’re definitely not there yet. It’s a long season. We’re tested every game. We don’t have any off games. My challenge is to see where we can keep growing. The schedule is so tough.”</p><p>Fortier has much evidence for optimism.</p><p>“I don’t think I’m wrong on our team having the potential to have great success, but we just have to keep working because we’re not quite there yet,” she said.</p><p>Now fans will see if the holiday break has provided some answers.</p><p>“If we were (13-0) right now we’d be saying the same thing. We would be saying we need to get better, we need to play as a team … we would have just found a way to win the games versus the ones that we haven’t,” Fortier said. “If the outcome isn’t in our favor we just have to learn from it and try to get better next time.”</p><h3>A look at the statistics</h3><p>Usually by this time in the schedule Gonzaga has had multiple player of the week honors.</p><p>That has yet to happen. Maybe it’s because the pool of candidates in the Pac-12 are better than the pool of candidates in the former conference.</p><p>It’s most likely because the Zags haven’t strung back-to-back solid games together.</p><p>Lauren Whittaker, the Zags’ 6-3 junior forward, played at a Player-of-the-Year level last year. But this season, she’s averaging a team-leading 15.8 points  down from 19.2 a season ago. Her rebounding averages the last two seasons are an identical 10.2.</p><p>Her offensive production is likely down because her overall shooting percentage is down 6.1%; She made 53.6% from the field last year and is at 47.5% this season.</p><p>Junior guard Allie Turner is averaging 14.2 points (14.8 last year) while shooting 42.9% from the field (44.8% last year) and 41.6% from 3-point range (47.1% last year). She leads the team at the free-throw line (97.1%, 33 of 34).</p><p>Fortier would like at least a third player scoring consistently in double figures. Graduate guard Ines Bettencourt (8.7 ppg), junior guard Teryn Gardner (7.7), senior guard Zeryhia Aokuso (7.5) and senior forward Taylor Smith (6.0) are capable.</p>",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Spokesman-Review",
+        "id": "5e9425afb1e04efe",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
         "title": "How nine Gonzaga transfers have fared at other schools during the 2026-27 season",
         "link": "http://www.spokesman.com/stories/2026/dec/28/how-nine-gonzaga-transfers-have-fared-at-other-sch/",
         "link_kind": "item",
@@ -2829,7 +2858,7 @@
         "link": "http://www.spokesman.com/stories/2026/dec/28/gonzaga-utah-state-and-sdsu-the-clear-favorites-as/",
         "link_kind": "item",
         "date": "2026-12-28T00:00:00+00:00",
-        "summary": "<p>The Pac-12 begins league play Sunday with Washington State visiting Fresno State. It gets better from there.</p><p>The Cougars and Bulldogs are the lowest-rated teams in a rebuilt conference that could send one-third of its membership to the NCAA Tournament. Utah State, Gonzaga and San Diego State aren&#8217;t quite locks for March Madness, but they are tracking for at-large bids.</p><p>Meanwhile, the middle tier has performed better than expected thus far, particularly Texas State and Oregon State, which have a combined record of 27-4.</p><p>The bottom is soft, with Fresno State and Washington State racking up losses to third-rate opponents.</p><p>Here&#8217;s how we see a conference race in which each team plays a 16-game, round-robin schedule leading into the conference tournament in Las Vegas from March 9-13.</p><p><em>(NET rankings through Sunday)</em></p><h3>1. Gonzaga</h3><p><strong>NET ranking:</strong> 30</p><p><strong>Comment:</strong> The loss total (five) is alarming, but three were to Top 25 teams (LSU, UCLA and Michigan State) and all were by eight points or less. Flip a few plays here or there and everything about the season to date would feel different. Our projection, which contradicts the NET rankings, is based on Gonzaga&#8217;s stout defense; the presumption that Mark Few&#8217;s team will fare better on the road than its fellow contenders; and the playmaking tandem of wing Davis Fogle and forward Braden Huff. If the Zags learn to close out games by March, a deep run in the NCAAs is possible.</p><h3>2. Utah State</h3><p><strong>NET ranking:</strong> 13</p><p><strong>Comment:</strong> No team in the conference has been more impressive than the Aggies, both in their consistency and dominance. (They thumped SMU and won at BYU by double digits.) Guard Mason Falslev is the frontrunner for Pac-12 Player of the Year, and the offense operates at a higher efficiency level than most. And yet, Utah State&#8217;s gaudy record is largely based on creampuff competition: It features seven Quadrant I victories, compared to just two for Gonzaga. We&#8217;ll ride with the Zags, but it&#8217;s a close call.</p><h3>3. San Diego State</h3><p><strong>NET ranking:</strong> 28</p><p><strong>Comment:</strong> We have seen little to suggest the Aztecs are capable of winning the Pac-12 or are in jeopardy of finishing below the top tier. They have the look, feel and results-to-date of a third-place finisher, which should allow them to generate the resume needed for an NCAA Tournament bid. The defense is stingy, as usual. But the offense, despite the stellar play of guard Latrell Davis, isn&#8217;t quite consistent enough to overtake Gonzaga or Utah State.</p><h3>4. Colorado State</h3><p><strong>NET ranking:</strong> 108</p><p><strong>Comment:</strong> Our deviation from most Pac-12 projections begins with the Rams, who have not been as successful (wins) or as efficient (metrics) as the three teams listed immediately below them. But here&#8217;s the difference: CSU has faced a vastly more difficult schedule, which skews the complexion of the conference race. We suspect a group of teams will finish with conference records in the 9-7 to 7-9 range. But per policy, the Hotline does not pick ties.</p><h3>5. Oregon State</h3><p><strong>NET ranking:</strong> 73</p><p><strong>Comment:</strong> Much like their football counterpart, the Beavers have a new coach, reason for optimism and plenty of ways to score. The defense? Well, that&#8217;s another matter. We have no doubt that Oregon State will thrive at home and perhaps topple one of the Pac-12 heavyweights. But unless Justin Joyner can work some first-year defensive magic, the Beavers could struggle on the road in league play.</p><h3>6. Boise State</h3><p><strong>NET ranking:</strong> 92</p><p><strong>Comment:</strong> Of the Broncos&#8217; five non-conference losses, at least three can be attributed to the level of competition. But the lack of quality wins gives us pause when assessing Boise State&#8217;s prospects against the Pac-12 contenders. Dovydas Butka and Spencer Ahrens form one of the most potent forward tandems in the conference. If the supporting cast supports consistently, the Broncos could finish as high as fourth.</p><h3>7. Texas State</h3><p><strong>NET ranking:</strong> 66</p><p><strong>Comment:</strong> Admittedly, we aren&#8217;t sure what to make of the Bobcats as they jump from the Sun Belt to a higher-quality conference. Their record (14-2) is impressive; the quality of competition thus far is not: Texas State has faced one of the softest non-conference schedules in the country. Is the offense as good as it looks? How will the Bobcats fare on the road? Consider us skeptical in most regards.</p><h3>8. Washington State</h3><p><strong>NET ranking:</strong> 182</p><p><strong>Comment:</strong> This is David Riley&#8217;s third season in charge, and the Cougars seemingly are getting worse. Yes, it&#8217;s an exceedingly difficult job&nbsp;– Riley doesn&#8217;t have the resources to compete for a conference title. But they should not be losing to North Dakota State (at home) and Seattle (by 30). We don&#8217;t expect the Cougars to lose every conference game, but they might not win more than one or two.</p><h3>9. Fresno State</h3><p><strong>NET ranking:</strong> 198</p><p><strong>Comment:</strong> If the basement is the floor, what&#8217;s the ceiling for the Bulldogs? Probably eighth place. They are not good enough defensively to muster any consistency. But in our view, the difference in NET rankings between Fresno State and Washington State overstates the gap in personnel. It should be a highly competitive race to the bottom.</p><p><em>Send suggestions, comments and tips (confidentiality guaranteed) to wilnerhotline@bayareanewsgroup.com or call 408-920-5716.</em></p>",
+        "summary": "<p>The Pac-12 begins league play Sunday with Washington State visiting Fresno State. It gets better from there.</p><p>The Cougars and Bulldogs are the lowest-rated teams in a rebuilt conference that could send one-third of its membership to the NCAA Tournament. Utah State, Gonzaga and San Diego State aren’t quite locks for March Madness, but they are tracking for at-large bids.</p><p>Meanwhile, the middle tier has performed better than expected thus far, particularly Texas State and Oregon State, which have a combined record of 27-4.</p><p>The bottom is soft, with Fresno State and Washington State racking up losses to third-rate opponents.</p><p>Here’s how we see a conference race in which each team plays a 16-game, round-robin schedule leading into the conference tournament in Las Vegas from March 9-13.</p><p><em>(NET rankings through Sunday)</em></p><h3>1. Gonzaga</h3><p><strong>NET ranking:</strong> 30</p><p><strong>Comment:</strong> The loss total (five) is alarming, but three were to Top 25 teams (LSU, UCLA and Michigan State) and all were by eight points or less. Flip a few plays here or there and everything about the season to date would feel different. Our projection, which contradicts the NET rankings, is based on Gonzaga’s stout defense; the presumption that Mark Few’s team will fare better on the road than its fellow contenders; and the playmaking tandem of wing Davis Fogle and forward Braden Huff. If the Zags learn to close out games by March, a deep run in the NCAAs is possible.</p><h3>2. Utah State</h3><p><strong>NET ranking:</strong> 13</p><p><strong>Comment:</strong> No team in the conference has been more impressive than the Aggies, both in their consistency and dominance. (They thumped SMU and won at BYU by double digits.) Guard Mason Falslev is the frontrunner for Pac-12 Player of the Year, and the offense operates at a higher efficiency level than most. And yet, Utah State’s gaudy record is largely based on creampuff competition: It features seven Quadrant I victories, compared to just two for Gonzaga. We’ll ride with the Zags, but it’s a close call.</p><h3>3. San Diego State</h3><p><strong>NET ranking:</strong> 28</p><p><strong>Comment:</strong> We have seen little to suggest the Aztecs are capable of winning the Pac-12 or are in jeopardy of finishing below the top tier. They have the look, feel and results-to-date of a third-place finisher, which should allow them to generate the resume needed for an NCAA Tournament bid. The defense is stingy, as usual. But the offense, despite the stellar play of guard Latrell Davis, isn’t quite consistent enough to overtake Gonzaga or Utah State.</p><h3>4. Colorado State</h3><p><strong>NET ranking:</strong> 108</p><p><strong>Comment:</strong> Our deviation from most Pac-12 projections begins with the Rams, who have not been as successful (wins) or as efficient (metrics) as the three teams listed immediately below them. But here’s the difference: CSU has faced a vastly more difficult schedule, which skews the complexion of the conference race. We suspect a group of teams will finish with conference records in the 9-7 to 7-9 range. But per policy, the Hotline does not pick ties.</p><h3>5. Oregon State</h3><p><strong>NET ranking:</strong> 73</p><p><strong>Comment:</strong> Much like their football counterpart, the Beavers have a new coach, reason for optimism and plenty of ways to score. The defense? Well, that’s another matter. We have no doubt that Oregon State will thrive at home and perhaps topple one of the Pac-12 heavyweights. But unless Justin Joyner can work some first-year defensive magic, the Beavers could struggle on the road in league play.</p><h3>6. Boise State</h3><p><strong>NET ranking:</strong> 92</p><p><strong>Comment:</strong> Of the Broncos’ five non-conference losses, at least three can be attributed to the level of competition. But the lack of quality wins gives us pause when assessing Boise State’s prospects against the Pac-12 contenders. Dovydas Butka and Spencer Ahrens form one of the most potent forward tandems in the conference. If the supporting cast supports consistently, the Broncos could finish as high as fourth.</p><h3>7. Texas State</h3><p><strong>NET ranking:</strong> 66</p><p><strong>Comment:</strong> Admittedly, we aren’t sure what to make of the Bobcats as they jump from the Sun Belt to a higher-quality conference. Their record (14-2) is impressive; the quality of competition thus far is not: Texas State has faced one of the softest non-conference schedules in the country. Is the offense as good as it looks? How will the Bobcats fare on the road? Consider us skeptical in most regards.</p><h3>8. Washington State</h3><p><strong>NET ranking:</strong> 182</p><p><strong>Comment:</strong> This is David Riley’s third season in charge, and the Cougars seemingly are getting worse. Yes, it’s an exceedingly difficult job – Riley doesn’t have the resources to compete for a conference title. But they should not be losing to North Dakota State (at home) and Seattle (by 30). We don’t expect the Cougars to lose every conference game, but they might not win more than one or two.</p><h3>9. Fresno State</h3><p><strong>NET ranking:</strong> 198</p><p><strong>Comment:</strong> If the basement is the floor, what’s the ceiling for the Bulldogs? Probably eighth place. They are not good enough defensively to muster any consistency. But in our view, the difference in NET rankings between Fresno State and Washington State overstates the gap in personnel. It should be a highly competitive race to the bottom.</p><p><em>Send suggestions, comments and tips (confidentiality guaranteed) to wilnerhotline@bayareanewsgroup.com or call 408-920-5716.</em></p>",
         "author": "",
         "duration": null,
         "channel_url": "",
@@ -3497,20 +3526,6 @@
         "medium": "text"
       },
       {
-        "title": "WBB Returns Home to Host Yale",
-        "link": "https://gozags.com/news/2026/12/3/womens-basketball-wbb-returns-home-to-host-yale",
-        "link_kind": "item",
-        "date": "2026-12-03T20:09:00+00:00",
-        "summary": "<img alt=\"zee wbb \" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/3/_MG_5690.jpg\" /><br /><br />YALE (7-2) at GONZAGA (5-4)",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Gonzaga Athletics",
-        "id": "315660e884fb7182",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Almansa Scores 23 in Rout Win over EOU, 113-70",
         "link": "https://gozags.com/news/2026/12/2/mens-basketball-almansa-scores-23-in-rout-win-over-eou-113-70",
         "link_kind": "item",
@@ -3635,23 +3650,37 @@
         "id": "aa632d3080a5c7b7",
         "sport": "wbb",
         "medium": "text"
-      },
-      {
-        "title": "Gonzaga women just miss upset as Stanford rallies for 67-65 win",
-        "link": "http://www.spokesman.com/stories/2026/nov/15/gonzaga-women-just-miss-upset-as-stanford-rallies-/",
-        "link_kind": "item",
-        "date": "2026-11-15T00:00:00+00:00",
-        "summary": "<p><img src=\"https://thumb.spokesman.com/ZmOrQtT8VaEKALfuR7s2itT2rZc=/300x0/smart/media.spokesman.com/photos/2026/11/15/6afa597d438bf.preview.jpg\" /></p><p>Considering the debacle two days earlier, the fact the Gonzaga women’s basketball team had the final shot to tie or win Sunday was a measurable stride in the right direction.</p><p>With no time but to catch and shoot, junior forward Lauren Whittaker’s attempt from 9 feet on the baseline, while being crowded by a 6-foot-4 defender, had no chance as the Stanford Cardinal rallied for a 67-65 win at Maples Pavilion in Palo Alto, California.</p><p>Whittaker made a 3-pointer with :06.3 remaining to pull Gonzaga within 66-65.</p><p>Stanford’s Hailee Swain made one of two foul shots with 5 seconds to go. As Gonzaga advanced the ball, Stanford (4-1) had a foul to give and the Cardinal fouled Allie Turner before she could set herself for a shot, leaving eight-tenths of a second on the clock.</p><p>With no timeouts, Gonzaga (2-3) got the ball to Whittaker, but she didn’t have a good look as time expired.</p><p>Gonzaga committed six of its 16 turnovers in the fourth quarter. Perhaps the deadliest miscue came with 1:56 remaining when Swain, on the ensuing possession, hit a 3-pointer to break a 62-62 tie.</p><p>“When we were patient our offense was pretty good,” GU coach Lisa Fortier said. “We got a little inpatient from time to time and that cost us, especially late.”</p><p>The loss overshadowed a nice bounce-back performance for three quarters following the Zags’ 82-62 loss at Grand Canyon on Friday.</p><p>Gonzaga trailed 13-12 early before piecing together a solid offensive stretch that saw the Zags finish the first quarter on an 11-2 surge for a 23-15 lead.</p><p>A basket from Ines Bettencourt gave the Zags their biggest lead, 25-15, early in the second.</p><p>Stanford fought back, pulling within 32-31 with 2:52 to go before halftime. But baskets from Whittaker and Taylor Smith gave Gonzaga a 36-32 lead at the break.</p><p>Back-to-back turnovers to open the second half opened the door for Stanford to pull even at 36-36. But five different players scored, capped by a basket from McKynnlie Dalan, as Gonzaga pushed ahead 46-41.</p><p>A 3-pointer from Teryn Gardner and a jumper from Zeryhia Aokuso extended Gonzaga’s lead to 54-45. Moments later, Whittaker took a good feed from Smith to put the Zags ahead 56-47.</p><p>But Stanford got a 3-pointer at the buzzer to go into the fourth quarter down 56-50.</p><p>Stanford, which has no seniors after getting hit hard in the transfer portal, took its first lead since the first quarter at 57-56.</p><p>The game would remain tight the rest of the way.</p><p>Whittaker had two big 3-pointers in the final 3:28.</p><p>Stanford had a seven-point advantage in points off turnovers.</p><p>The Zags played measurably better following the 82-62 loss at Grand Canyon on Friday.</p><p>“We did a much better job of competing,” Fortier said. “We had a nice game for most of it. We were playing together, we were playing hard on defense, we were making stuff happen.”</p><p>Gonzaga returns home Wednesday against Montana. Tipoff is at 6 p.m.</p><p>“There are tons of positives from the road trip,” Fortier said. “We’ve learned what we don’t want to be like and a little bit of what we do want to be like and what we are capable of. Hopefully that’s something we can continue to build and grow. Playing good teams on the road there’s always tons to learn. It teaches you about yourself and that’s why our schedule is how it is. So there’s lots of positives even though there weren’t wins in the win column.”</p><p>Turner led Gonzaga with 17 points and five assists. Whittaker had 16 points and six rebounds and Gardner added 10 points and four rebounds.</p><p>Stanford had four players in double figures led by Swain’s 20.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "bf419dc448872ce5",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Oregon State": [
+      {
+        "title": "Shephard's new contract brings raise, retention bonuses",
+        "link": "https://www.oregonlive.com/beavers/2026/12/details-of-jamarcus-shephards-contract-extension-at-oregon-state.html",
+        "link_kind": "item",
+        "date": "2026-12-29T21:20:06+00:00",
+        "summary": "JaMarcus Shephard is receiving a raise of over $300,000.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "874a3609807cf6f3",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Beavers Set to Host Western Oregon Wednesday",
+        "link": "https://osubeavers.com/news/2026/12/29/mens-basketball-beavers-set-to-host-western-oregon-wednesday",
+        "link_kind": "item",
+        "date": "2026-12-29T18:43:00+00:00",
+        "summary": "<img alt=\"Lake \" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/27MBB_vsSouthern_Miss_LakeIIJosiah_02356.jpg\" /><br /><br />THE GAME: Oregon State will take on Western Oregon Wednesday in their nonconference finale.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "8b76abbe5d51a749",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Okpara Joins Beavers",
         "link": "https://osubeavers.com/news/2026/12/28/mens-basketball-okpara-joins-beavers",
@@ -4007,20 +4036,6 @@
         "medium": "text"
       },
       {
-        "title": "The punishing Stanford running back Oregon State must slow down in the Poinsettia Bowl",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-toughest-poinsettia-bowl-test-yet-could-come-from-stanfords-powerful-running-back.html",
-        "link_kind": "item",
-        "date": "2026-12-23T00:26:39+00:00",
-        "summary": "Stanford RB Micah Ford enters the bowl game with 1,142 rushing yards and 14 touchdowns. OSU defensive coordinator Mike MacIntyre says tackling low is the key.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "ceac9efa981b3694",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
         "title": "Pre-Poinsettia Bowl Press Conference: JaMarcus Shephard (Dec. 22, 2026)",
         "link": "https://osubeavers.com/news/2026/12/22/football-pre-poinsettia-bowl-press-conference-jamarcus-shephard-dec-22-2026",
         "link_kind": "item",
@@ -4035,52 +4050,18 @@
         "medium": "text"
       },
       {
-        "title": "Poinsettia Bowl preview: Oregon State Beavers vs. Stanford Cardinal",
-        "link": "https://www.oregonlive.com/beavers/2026/12/poinsettia-bowl-preview-old-conference-foes-oregon-state-stanford-face-off-for-eighth-win.html",
+        "title": "Jesse Legree Named Winner Of The Shaun Alexander Freshman Of The Year Award",
+        "link": "https://osubeavers.com/news/2026/12/22/football-jesse-legree-named-winner-of-the-shaun-alexander-freshman-of-the-year-award",
         "link_kind": "item",
-        "date": "2026-12-22T20:00:00+00:00",
-        "summary": "Previewing the Poinsettia Bowl between Oregon State and Stanford.",
-        "author": "James Crepea",
+        "date": "2026-12-22T18:01:00+00:00",
+        "summary": "<img alt=\"Jesse Legree\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/22/11142026_FB_Boise_State_LegreeJesse_07293.jpg\" /><br /><br />SAN DIEGO, Calif. – Oregon State wide receiver Jesse Legree has been named the winner of the 2026 Shaun Alexander Freshman of the Year Award, the Maxwell Football Club announced Tuesday. The award goes to the top freshman in college football. Legree was one of five finalists.",
+        "author": "",
         "duration": null,
         "channel_url": "",
-        "source": "The Oregonian",
-        "id": "851e6cfb7fe0595d",
-        "sport": "all",
-        "medium": "text",
-        "also": [
-          "Dam Podcast"
-        ]
-      },
-      {
-        "title": "What JaMarcus Shephard, Tavita Pritchard said before Poinsettia Bowl",
-        "link": "https://www.oregonlive.com/beavers/2026/12/live-updates-jamarcus-shephard-tavita-pritchard-preview-poinsettia-bowl.html",
-        "link_kind": "item",
-        "date": "2026-12-22T18:59:28+00:00",
-        "summary": "Follow live updates from the Poinsettia Bowl press conference",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "ff16425ff0fb2ab6",
-        "sport": "all",
+        "source": "Oregon State Athletics",
+        "id": "ddb0dea65cab95e4",
+        "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "OSU’s Jesse Legree named Shaun Alexander freshman of the year",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-jesse-legree-named-shaun-alexander-freshman-of-the-year.html",
-        "link_kind": "item",
-        "date": "2026-12-22T18:19:14+00:00",
-        "summary": "The Oregon State consensus All-American receiver earned his latest honor on Monday.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "12fc25da7d6ed8f1",
-        "sport": "all",
-        "medium": "text",
-        "also": [
-          "Oregon State Athletics"
-        ]
       },
       {
         "title": "Beavers Set to Take on Santa Clara",
@@ -4350,6 +4331,21 @@
         "medium": "text"
       },
       {
+        "title": "Oregon State Beavers Poinsettia Bowl Preview | Dam Podcast",
+        "link": "https://cms.megaphone.fm/channel/CAD1283298451",
+        "link_kind": "item",
+        "date": "2026-12-16T19:25:21+00:00",
+        "summary": "Angie Machado, Brenden Slaughter and Ryan Harlan are back to discuss a busy week within Oregon State Athletics. From Men's Soccer winning the National Championship to big wins from Men's and Women's Basketball to previewing next weeks Poinsettia Bowl against Stanford, we've got you covered. #OregonState #OSU #BeaverBlitz #On3 #CollegeFootball\n\nHosted by Simplecast, an AdsWizz company. See https://pcm.adswizz.com\nfor information about our collection and use of personal data for\nadvertising.",
+        "author": "Angie Machado, Brenden Slaughter, Ryan Harlan",
+        "duration": 3620,
+        "channel_url": "https://cms.megaphone.fm/channel/CAD1283298451",
+        "source": "Dam Podcast",
+        "id": "006c0ee1a7c20841",
+        "extent": "1h",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
         "title": "Legree Honored By The Sporting News",
         "link": "https://osubeavers.com/news/2026/12/16/football-legree-honored-by-the-sporting-news",
         "link_kind": "item",
@@ -4431,20 +4427,6 @@
         "source": "Oregon State Athletics",
         "id": "1c41d0ef57b1ab52",
         "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "Beavers to Host Sun Devils in Monday Tilt",
-        "link": "https://osubeavers.com/news/2026/12/12/mens-basketball-beavers-to-host-sun-devils-in-monday-tilt",
-        "link_kind": "item",
-        "date": "2026-12-12T23:09:00+00:00",
-        "summary": "<img alt=\"Josiah Lake II\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/12/DSC_6715.jpeg\" /><br /><br />THE GAME: Oregon State will take on Arizona State Monday at Gill Coliseum",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "ae95fcf0fa4f1043",
-        "sport": "mbb",
         "medium": "text"
       },
       {
@@ -6016,23 +5998,23 @@
         "id": "284753722c5e5d8d",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "Football v Utah State",
-        "link": "https://goaztecs.com/news/2026/11/14/football-v-utah-state111426",
-        "link_kind": "item",
-        "date": "2026-11-15T00:48:54+00:00",
-        "summary": "14 November 2026: San Diego State football honored their seniors prior to beating Utah State 30-13 Saturday night at Snapdragon Stadium.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "b10025eabb4a16e5",
-        "sport": "football",
-        "medium": "text"
       }
     ],
     "Texas State": [
+      {
+        "title": "Texas State Hosts Brown in Penultimate Non-Conference Matchup",
+        "link": "https://txst.com/news/2026/12/29/womens-basketball-texas-state-hosts-brown-in-penultimate-non-conference-matchup.aspx",
+        "link_kind": "item",
+        "date": "2026-12-29T22:23:00+00:00",
+        "summary": "<img alt=\"Saniya Burks\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/29/261216_wBB_vsUTSA_ingame_AL-03798__1_.jpg\" /><br /><br />",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Texas State Athletics",
+        "id": "3890fa434695fe4a",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Head coach G.J. Kinne signs new contract to stay with Texas State",
         "link": "https://universitystar.com/37413/sports/head-coach-g-j-kinne-signs-new-contract-to-stay-with-texas-state/",
@@ -6510,20 +6492,6 @@
         "source": "Texas State Athletics",
         "id": "4bc07caff7648aee",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Texas State Earns 10th Straight Win With 67-62 Victory Against Nevada",
-        "link": "https://txst.com/news/2026/12/6/womens-basketball-texas-state-earns-10th-straight-win-with-67-62-victory-over-nevada.aspx",
-        "link_kind": "item",
-        "date": "2026-12-07T02:10:00+00:00",
-        "summary": "<img alt=\"Kyra Anderson in the Paint Against Nevada\" src=\"https://txst.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/20261206_WBB_NEVADA_MP-4.jpg\" /><br /><br />SAN MARCOS, Texas – Texas State Women's Basketball earned its 10th straight win on Sunday at Strahan Arena with a 67-62 victory over Nevada.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Texas State Athletics",
-        "id": "0a33d15f580314c4",
-        "sport": "wbb",
         "medium": "text"
       },
       {
@@ -7177,6 +7145,49 @@
     ],
     "Washington State": [
       {
+        "title": "Pac-8 check-in: WSU’s offense stands alone",
+        "link": "https://dailyevergreen.com/202626/sports/pac-8-check-in-wsus-offense-stands-alone/",
+        "link_kind": "item",
+        "date": "2026-12-30T02:00:37+00:00",
+        "summary": "Offensive team of the semester  WSU   As the most improved team this year, WSU&#8217;s offense has been the main culprit. The Cougs have scored a league-leading 154 goals, with the help of some of the best point scorers in the Pac. Orynn Freedman (55 points), Carson Low (53), Nic Potshumus (46) and Cole Carlson (44)...",
+        "author": "SMITH SLYE, Sports Editor",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Daily Evergreen",
+        "id": "9f29dd65f4db989d",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Cougar Athletics Posts Record-Setting Academic Semester",
+        "link": "https://wsucougars.com/news/2026/12/29/cougar-athletics-posts-record-setting-academic-semester",
+        "link_kind": "item",
+        "date": "2026-12-29T19:00:00+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "04ac27579d758a79",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Cougar Basketball Replay (WSU vs. LSU) 12-28-26",
+        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bb3665d0-20f4-4b71-9682-574e3e160d47.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
+        "link_kind": "enclosure",
+        "date": "2026-12-29T16:00:00+00:00",
+        "summary": "<p>Full game broadcast from WSU’s 86-63 loss against LSU on 12-28-26. </p>",
+        "author": "",
+        "duration": 10984,
+        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
+        "source": "Washington State Cougars Podcast",
+        "id": "c529205abff51096",
+        "extent": "3h 3m",
+        "sport": "all",
+        "medium": "audio"
+      },
+      {
         "title": "Cougars Lose Rebounding Battle, Fall To No. 4 LSU",
         "link": "https://wsucougars.com/news/2026/12/28/cougars-lose-rebounding-battle-fall-to-no-4-lsu",
         "link_kind": "item",
@@ -7377,20 +7388,6 @@
         "source": "Washington State Athletics",
         "id": "d57fbfb85bcade22",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "WSU holds off late EWU rally to win third straight 509 Classic",
-        "link": "https://dailyevergreen.com/202581/sports/wsu-holds-off-late-ewu-rally-to-win-third-straight-509-classic/",
-        "link_kind": "item",
-        "date": "2026-12-23T20:57:10+00:00",
-        "summary": "Washington State held off a late Eastern Washington rally for a 65-59 win in the 509 Classic, its third in three years, improving head coach David Riley to 3-0 against his former team. Guard Jamari Phillips led the Cougs with 16 points, four rebounds and three steals. While he shot just 5-15, he got things...",
-        "author": "Ibrahim Daniel, Evergreen reporter",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Daily Evergreen",
-        "id": "5292e59eeeabfa44",
-        "sport": "all",
         "medium": "text"
       },
       {
@@ -10638,35 +10635,6 @@
         "source": "The Seattle Times",
         "id": "96f62016e599322a",
         "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Cougar Basketball Replay (WSU vs. Northwest University) 11-14-26",
-        "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/6c71d7b2-886f-4f2a-8e8b-3b73e8fef03c.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
-        "link_kind": "enclosure",
-        "date": "2026-11-15T00:00:00+00:00",
-        "summary": "<p>Full game broadcast from WSU's 123-87 win vs Northwest University on 11-14-26.</p>",
-        "author": "",
-        "duration": 10917,
-        "channel_url": "https://art19.com/shows/wsu-coors-light-cougar-podcast",
-        "source": "Washington State Cougars Podcast",
-        "id": "d70c4830a1340fc8",
-        "extent": "3h 2m",
-        "sport": "all",
-        "medium": "audio"
-      },
-      {
-        "title": "Cougs Get Their First Win In a Track Meet At Beasley",
-        "link": "https://wsucougars.com/news/2026/11/14/cougs-get-their-first-win-in-a-track-meet-at-beasley",
-        "link_kind": "item",
-        "date": "2026-11-14T21:29:17+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "ced48f4e6ca03c0e",
-        "sport": "mbb",
         "medium": "text"
       }
     ]
