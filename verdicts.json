@@ -43588,6 +43588,70 @@
       ],
       "extent": "4 min read",
       "run": "run_2026-12-29-1440"
+    },
+    "5e9425afb1e04efe": {
+      "subjects": {
+        "gonzaga/womens-basketball": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The entire piece analyzes Gonzaga women's basketball's season start, stats, and upcoming nonconference games.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Lee"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-30-0240"
+    },
+    "8706d2b904eef899": {
+      "subjects": {
+        "utah-state/mens-basketball": "about",
+        "colorado-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The digest gives real treatment to Utah State men's basketball's recent slide and to Colorado State football's coaching situation.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-30-0240"
+    },
+    "874a3609807cf6f3": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "hold",
+      "reason": "The headline and summary name only a person, 'Shephard', and a contract raise, with no sport, team, or athletics context given to establish which covered program this concerns.",
+      "evidence_basis": "title+summary",
+      "ambiguous": "feed_team names Oregon State and the subject is plainly a contract/compensation story, but the feed assignment isn't evidence and the text itself gives no athletics context to key on.",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-30-0240"
+    },
+    "9f29dd65f4db989d": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "WSU's Pac-8 offense (goals, point scorers, lines)",
+          "kind": "unlisted-program"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "The scoring terms (goals, point scorers, lines) point to a club sport such as ice hockey, which is not among Washington State's listed programs.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The sport is never named outright; the terminology strongly suggests club hockey rather than a covered varsity program, but that's an inference from vocabulary, not a stated fact.",
+      "byline": [
+        "SMITH SLYE"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-30-0240"
     }
   },
   "runs": {
@@ -51240,6 +51304,42 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 12.224001100286841,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-30-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-30T02:39:15.642288+00:00",
+      "items": 4,
+      "verdict_counts": {
+        "publish": 2,
+        "hold": 1,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "The Oregonian": 1,
+        "The Daily Evergreen": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "9f29dd65f4db989d",
+          "source": "The Daily Evergreen",
+          "phrase": "WSU's Pac-8 offense (goals, point scorers, lines)",
+          "kind": "unlisted-program"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 10.822591099888086,
       "tokens": null,
       "tokens_source": null
     }
