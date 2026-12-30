@@ -43652,6 +43652,103 @@
       ],
       "extent": "2 min read",
       "run": "run_2026-12-30-0240"
+    },
+    "13c8941ede512b8b": {
+      "subjects": {
+        "fresno-state/football": "involves",
+        "texas-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The episode notes lead with Fresno State promoting Nick Benedetto to head coach and Texas State re-signing GJ Kinne, both specific, substantive items.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-30-1440"
+    },
+    "3adaa6937636fb67": {
+      "subjects": {
+        "texas-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "oregon-state/football": "involves"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Texas State, San Diego State and Oregon State each get a full paragraph recapping their bowl-week games in this roundup.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "4 min read",
+      "run": "run_2026-12-30-1440"
+    },
+    "5fce738e1596956b": {
+      "subjects": {
+        "oregon-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full game recap of Oregon State women's basketball's loss to Columbia, with coach quotes and box-score detail.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "James Crepea | The Oregonian/OregonLive"
+      ],
+      "extent": "2 min read",
+      "lock": "free",
+      "run": "run_2026-12-30-1440"
+    },
+    "a60ccead362881a8": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "New Mexico Lobos football",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "column",
+      "verdict": "drop",
+      "reason": "The piece is entirely about New Mexico Lobos football; the lone mention of Utah State is incidental context for a 2024 coaching departure, not substantive coverage of any covered program.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Roger A Holien"
+      ],
+      "extent": "7 min read",
+      "run": "run_2026-12-30-1440"
+    },
+    "f230eee1a991605c": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish Fresno State football's new head-coach hire of Benedetto, with a former player's reaction quoted.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "Scott Bemis"
+      ],
+      "run": "run_2026-12-30-1440"
+    },
+    "f30249a4e01f0f87": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The entire piece breaks down statistics explaining Gonzaga men's basketball's season so far, squarely about that program.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "7 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-30-1440"
     }
   },
   "runs": {
@@ -51340,6 +51437,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 10.822591099888086,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-30-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-30T14:39:26.640348+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "publish": 5,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "YourCentralValley": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "a60ccead362881a8",
+          "source": "Mountain West Connection",
+          "phrase": "New Mexico Lobos football",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 13.953061199747026,
       "tokens": null,
       "tokens_source": null
     }
