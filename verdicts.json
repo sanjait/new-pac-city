@@ -43883,6 +43883,195 @@
       ],
       "extent": "1 min read",
       "run": "run_2026-12-31-0240"
+    },
+    "148ad57ce3a4c3cf": {
+      "subjects": {
+        "utah-state/mens-basketball": "involves",
+        "gonzaga/mens-basketball": "involves",
+        "san-diego-state/mens-basketball": "involves",
+        "oregon-state/mens-basketball": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The bracketology roundup gives real NET/KenPom/Lunardi analysis to four of the nine schools' men's basketball teams.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Matt Hanifan"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-31-1441"
+    },
+    "234bea485af8bf86": {
+      "subjects": {
+        "washington-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The feature profiles Washington State men's basketball newcomer Lazerek Houston's move from Division II.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Ibrahim Daniel"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-31-1441"
+    },
+    "256b5cae92b455c2": {
+      "subjects": {
+        "gonzaga/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The recap covers Gonzaga women's basketball's comeback win over South Dakota State on a last-second floater.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Lee"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-31-1441"
+    },
+    "5013989e154d5b02": {
+      "subjects": {
+        "texas-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The recap covers Texas State women's basketball's win over Brown that preserved its undefeated season.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Luke Landa"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-31-1441"
+    },
+    "59dbd01dbb0b9d3d": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline names an OSU player leaving with eligibility remaining and the summary's kickoff detail confirms the football program.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-31-1441"
+    },
+    "68242d110f962425": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "Every defense ranked (New Mexico, NDSU, Air Force, Wyoming, Hawaii, Nevada, UNLV, San Jose State, Northern Illinois, UTEP) belongs to a Mountain West program outside the nine schools.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dan Allison"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-31-1441"
+    },
+    "a26aca19a403e325": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The recap covers Fresno State women's basketball's loss to Ball State that ended its 12-game winning streak.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Paloma Schuller"
+      ],
+      "extent": "3 min read",
+      "run": "run_2026-12-31-1441"
+    },
+    "b1be18a6b45bd378": {
+      "subjects": {
+        "oregon-state/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The recap covers Oregon State men's basketball's blowout win over Western Oregon to close nonconference play.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "James Crepea | The Oregonian/OregonLive"
+      ],
+      "extent": "3 min read",
+      "lock": "free",
+      "run": "run_2026-12-31-1441"
+    },
+    "b3beaf2d32112af5": {
+      "subjects": {
+        "washington-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The recap covers Washington State women's basketball's win over Division II Cal State L.A. to close nonconference play.",
+      "evidence_basis": "title+full-text",
+      "extent": "1 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-31-1441"
+    },
+    "b4600c4361b27db0": {
+      "subjects": {
+        "boise-state/football": "involves",
+        "colorado-state/football": "involves",
+        "fresno-state/football": "involves",
+        "oregon-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "texas-state/football": "involves",
+        "utah-state/football": "involves",
+        "washington-state/football": "involves",
+        "conference": "involves"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The roundup gives a real, player-specific paragraph to a transfer departure from eight of the nine schools' football programs.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jack Thompson"
+      ],
+      "extent": "6 min read",
+      "run": "run_2026-12-31-1441"
+    },
+    "c419448811545503": {
+      "subjects": {
+        "fresno-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "The piece argues pros and cons of Fresno State football's promotion of Nick Benedetto to head coach.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Adam Evarts"
+      ],
+      "extent": "2 min read",
+      "run": "run_2026-12-31-1441"
+    },
+    "f423cd1e6ca7d903": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The report covers two Washington State football players, Trey Ridley and Kayo Patu, re-signing to return for 2027.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-31-1441"
     }
   },
   "runs": {
@@ -51639,6 +51828,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 20.21815779991448,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-31-1441": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-31T14:39:29.832824+00:00",
+      "items": 12,
+      "verdict_counts": {
+        "publish": 11,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 1
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 27.8909267000854,
       "tokens": null,
       "tokens_source": null
     }
