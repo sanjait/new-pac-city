@@ -43749,6 +43749,140 @@
       "extent": "7 min read",
       "lock": "paywall",
       "run": "run_2026-12-30-1440"
+    },
+    "0bc5e4cb2eac4f3e": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary identify an Oregon State offensive lineman entering the transfer portal, a football personnel move.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-31-0240"
+    },
+    "105f8641ab829168": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece previews Thursday's game by analyzing Gonzaga's perimeter defense against Cornell's top 3-point shooter.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-31-0240"
+    },
+    "1f89a50e14d4067f": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary identify an Oregon State receiver leaving via the transfer portal, a football personnel move.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-31-0240"
+    },
+    "39be6b95ef74d456": {
+      "subjects": {
+        "utah-state/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece recaps Utah State men's basketball defeating Pacific 81-53.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Elise Bliss"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-31-0240"
+    },
+    "49759d9a49dd2010": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary identify an Oregon State safety entering the transfer portal, a football personnel move.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-31-0240"
+    },
+    "6e9a946208e78a32": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The headline and summary identify an Oregon State linebacker entering the transfer portal, a football personnel move.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2026-12-31-0240"
+    },
+    "b7c6b06c207d5ea0": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "preview",
+      "verdict": "publish",
+      "reason": "The piece examines Gonzaga's consistency problems and roster status heading into Thursday's Cornell matchup.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "4 min read",
+      "lock": "paywall",
+      "run": "run_2026-12-31-0240"
+    },
+    "dd898f97f551d92b": {
+      "subjects": {},
+      "unrecognized": [
+        {
+          "phrase": "Nevada Wolfpack men's basketball",
+          "kind": "not-ours"
+        }
+      ],
+      "kind": "recap",
+      "verdict": "drop",
+      "reason": "The piece is a recap of a Nevada win streak; Nevada is not one of the nine schools and no covered program figures.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Dominic Gutierrez"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-31-0240"
+    },
+    "e3aef8a57863a99b": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The digest covers the Protect College Sports Act, Mountain West basketball scores, and a UNM assistant hire, naming no team from the nine schools as subject or substantial figure.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Adam Evarts"
+      ],
+      "extent": "1 min read",
+      "run": "run_2026-12-31-0240"
     }
   },
   "runs": {
@@ -51471,6 +51605,40 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 13.953061199747026,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2026-12-31-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2026-12-31T02:39:16.530626+00:00",
+      "items": 9,
+      "verdict_counts": {
+        "publish": 7,
+        "drop": 2
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 2
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 4
+        }
+      },
+      "unrecognized": [
+        {
+          "id": "dd898f97f551d92b",
+          "source": "Mountain West Connection",
+          "phrase": "Nevada Wolfpack men's basketball",
+          "kind": "not-ours"
+        }
+      ],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 20.21815779991448,
       "tokens": null,
       "tokens_source": null
     }
