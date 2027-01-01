@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-31T14:03:32.699754+00:00",
+  "generated_at": "2027-01-01T02:03:19.876994+00:00",
   "teams": {
     "conference": [
+      {
+        "title": "Mountaintop View 12-31-26",
+        "link": "https://www.mwcconnection.com/mountain-west-news/98596/mountain-west-pac-12-football-basketball-legree",
+        "link_kind": "item",
+        "date": "2026-12-31T14:00:00+00:00",
+        "summary": "Oregon State receiver Jesse Legree plans to enter transfer portal, agency says The big news from yesterday. Now former Oregon State wide receiver Jesse Legree enters the transfer portal despite supposedly signing a contract midseason. College football is broken. Scott Slant: Reading the Broncos wide receivers room KTVB’s Scott Slant assesses the Boise State wide [&#8230;]",
+        "author": "JeremyRodrigues",
+        "duration": null,
+        "channel_url": "",
+        "source": "Mountain West Connection",
+        "id": "5ddfa9331f6b0f77",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "PAC-12 Top Transfer Portal Entries: Week One",
         "link": "https://www.mwcconnection.com/mountain-west-transfer-portal/98564/pac-12-top-transfer-portal-entries-2026-hejny-atkinson-boise-state-colorado-fresno-san-diego-oregon-utah-texas-washington",
@@ -139,20 +153,6 @@
         "channel_url": "",
         "source": "Mountain West Connection",
         "id": "13c8941ede512b8b",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Mountaintop View 12-29-26",
-        "link": "https://www.mwcconnection.com/mountain-west-news/98510/mountain-west-pac-12-football-basketball",
-        "link_kind": "item",
-        "date": "2026-12-29T14:00:00+00:00",
-        "summary": "USU men’s hoops: Aggies target turnovers, rebounding before Pac-12 play Utah State basketball has been fantastic this season, but an unexpected hiccup against George Washington (the basketball program, not the former U.S. president that’s been dead for 227 years) had the Aggies drop out of the Top 25. What needs to be done to improve [&#8230;]",
-        "author": "JeremyRodrigues",
-        "duration": null,
-        "channel_url": "",
-        "source": "Mountain West Connection",
-        "id": "8706d2b904eef899",
         "sport": "all",
         "medium": "text"
       },
@@ -564,6 +564,20 @@
       }
     ],
     "Boise State": [
+      {
+        "title": "Broncos Down Coyotes",
+        "link": "https://broncosports.com/news/2026/12/31/womens-basketball-broncos-down-coyotes",
+        "link_kind": "item",
+        "date": "2027-01-01T00:17:00+00:00",
+        "summary": "<img alt=\"CJ Latta dribbling\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/bsuvsd-9404.jpg\" /><br /><br />Boise State defeated South Dakota 76-67 Thursday afternoon to close out its nonconference schedule.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Boise State Athletics",
+        "id": "440d6518f71b1540",
+        "sport": "wbb",
+        "medium": "text"
+      },
       {
         "title": "Moment No. 1: ESPN's College GameDay Visits Boise State",
         "link": "https://broncosports.com/news/2026/12/31/moment-no-1-espn",
@@ -1041,20 +1055,6 @@
         "medium": "text"
       },
       {
-        "title": "Boise State Drops in Buzzer Beater",
-        "link": "https://broncosports.com/news/2026/12/6/womens-basketball-boise-state-drops-in-buzzer-beater",
-        "link_kind": "item",
-        "date": "2026-12-07T00:40:00+00:00",
-        "summary": "<img alt=\"Boise State team huddle\" src=\"https://broncosports.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/6/A6302528.JPG\" /><br /><br />Boise State fell 65-64 to Pepperdine on Sunday afternoon, dropping its third-straight game.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Boise State Athletics",
-        "id": "d32476f90f3188bf",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Boise State to Play Texas in College Football Playoff",
         "link": "https://firstkickwasgood.com/2026/12/06/boise-state-to-play-texas-in-college-football-playoff/",
         "link_kind": "item",
@@ -1298,6 +1298,20 @@
       }
     ],
     "Colorado State": [
+      {
+        "title": "Rams Ring in New Year against Thunderwolves",
+        "link": "https://csurams.com/news/2026/12/31/mens-basketball-rams-ring-in-new-year-against-thunderwolves",
+        "link_kind": "item",
+        "date": "2026-12-31T21:10:00+00:00",
+        "summary": "<img alt=\"Jevin Muniz\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/DSC01697.jpg\" /><br /><br />Colorado State men's basketball preps for final non-conference game",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Colorado State Athletics",
+        "id": "7dfe23ed23ab813f",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Rams Resilient in Loss",
         "link": "https://csurams.com/news/2026/12/30/mens-basketball-rams-resilient-in-loss",
@@ -1668,20 +1682,6 @@
         "medium": "audio"
       },
       {
-        "title": "Border War Set for Friday in Moby",
-        "link": "https://csurams.com/news/2026/12/10/mens-basketball-border-war-set-for-friday-in-moby",
-        "link_kind": "item",
-        "date": "2026-12-10T20:29:00+00:00",
-        "summary": "<img alt=\"Jase Butler\" src=\"https://csurams.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/10/DSC07238.jpg\" /><br /><br />Colorado State and Wyoming renew rivalry on the hardwood",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Colorado State Athletics",
-        "id": "71da2bfb9924b68a",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
         "title": "Rams Push Through to Extend Streak",
         "link": "https://csurams.com/news/2026/12/9/womens-basketball-rams-push-through-to-extend-streak",
         "link_kind": "item",
@@ -1866,21 +1866,6 @@
         "source": "The Colorado State Insider",
         "id": "4643982cec264d02",
         "extent": "1h",
-        "sport": "football",
-        "medium": "audio"
-      },
-      {
-        "title": "73-7 is rock bottom for CSU football, and more questions than answers from Jim Mora",
-        "link": "https://bleav.com/shows/ramnation-radio/episodes/73-7-is-rock-bottom-for-csu-football-and-more-questions-than-answers-from-jim-mora/",
-        "link_kind": "item",
-        "date": "2026-11-17T00:05:00+00:00",
-        "summary": "<p>Just when you thought CSU football couldn't sink any lower, the Rams delivered one of the most humiliating performances in program history, a 73-7 demolition at the hands of a 1-8 Washington State team. Joel and Mike don't hold back as they examine a historically inept defense, an offense that's suddenly gone missing, and a program that appears to be moving backward under Jim Mora.</p>\n<p>The guys take a hard look at Mora's increasingly puzzling public comments, including his claim that CSU doesn't know how to win, his repeated criticism of the previous defensive staff, and a series of contradictory statements throughout the season. Plus, a miserable weekend for Rams basketball and some well-deserved recognition for CSU volleyball's historic Pac-12 championship. A passionate, candid conversation from two diehard supporters who love CSU but believe it's long past time to demand better.</p>\n<p>This RamNation Radio episode is brought to you by <a href=\"https://bit.ly/38QRcaN\">Pedersen Toyota</a>, your Local Toyota Dealer Serving Fort Collins, Loveland, Windsor and Timnath for more than 50 years. It is also made possible by <a href=\"https://bit.ly/3kBuSnX\">Ginger and Baker</a> — our favorite restaurant(s) in all of Fort Collins, and <a href=\"https://bit.ly/3syDFAy\">Ram Zone (powered by the CSU Bookstore)</a> — the best place to get all your Ram gear.</p><br/> <p>Hosted by Simplecast, an AdsWizz company. See <a href=\"https://pcm.adswizz.com\">pcm.adswizz.com</a> for information about our collection and use of personal data for advertising.</p>",
-        "author": "info@milehighsports.com (Mile High Sports)",
-        "duration": 5270,
-        "channel_url": "",
-        "source": "RamNation Radio",
-        "id": "c3c4662475340110",
-        "extent": "1h 28m",
         "sport": "football",
         "medium": "audio"
       }
@@ -2815,6 +2800,20 @@
     ],
     "Gonzaga": [
       {
+        "title": "WBB Hosts St. Thomas to Close Out the Non-Conference Schedule on Saturday",
+        "link": "https://gozags.com/news/2026/12/31/womens-basketball-wbb-hosts-st-thomas-to-close-out-the-non-conference-schedule-on-saturday",
+        "link_kind": "item",
+        "date": "2026-12-31T23:31:00+00:00",
+        "summary": "<img alt=\"jaiden haile \" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/1F2A9602.jpg\" /><br /><br />ST. THOMAS at GONZAGA (8-6)",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Gonzaga Athletics",
+        "id": "eea352f132dde0cf",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
         "title": "Allie Turner’s Late Bucket Lifts Gonzaga Past South Dakota State, 69-68",
         "link": "https://gozags.com/news/2026/12/30/womens-basketball-allie-turners-late-bucket-lifts-gonzaga-past-south-dakota-state-69-68",
         "link_kind": "item",
@@ -3515,20 +3514,6 @@
         "medium": "text"
       },
       {
-        "title": "WBB Travels to Arizona State on Sunday",
-        "link": "https://gozags.com/news/2026/12/5/womens-basketball-wbb-travels-to-arizona-state-on-sunday",
-        "link_kind": "item",
-        "date": "2026-12-05T21:14:00+00:00",
-        "summary": "<img alt=\"teryn gardner \" src=\"https://gozags.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/5/IMG_2274.jpg\" /><br /><br />GONZAGA (6-4) at ARIZONA STATE (9-0)",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Gonzaga Athletics",
-        "id": "8342483ef26018b1",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "Gonzaga women turn in impressive second half to roll past Yale 87-45",
         "link": "http://www.spokesman.com/stories/2026/dec/04/gonzaga-women-turn-in-impressive-second-half-to-ro/",
         "link_kind": "item",
@@ -3653,23 +3638,65 @@
         "id": "e7b0f99e9537ebd4",
         "sport": "wbb",
         "medium": "text"
-      },
-      {
-        "title": "Taylor Smith upping her aggressiveness in second season with Gonzaga: 'I'm growing in a lot of ways'",
-        "link": "http://www.spokesman.com/stories/2026/nov/17/taylor-smith-upping-her-aggressiveness-in-second-s/",
-        "link_kind": "item",
-        "date": "2026-11-17T00:00:00+00:00",
-        "summary": "<p>It’s a shot that Taylor Smith would have deferred a year ago.</p><p>It came in an entertaining back-and-forth game at Stanford on Sunday.</p><p>The Gonzaga senior forward made a 4-foot shot, banked behind her head, giving the Zags a 36-31 lead just before halftime.</p><p>As it turned out, it was Smith’s worst shooting percentage through five games. But here’s the deal : She’s shooting more this season.</p><p>Smith takes high-percentage shots. She doesn’t take bad shots.</p><p>The truth is she could take more shots. But she plays within herself and the offense.</p><p>Smith knew her second year at Gonzaga would be better than her first. She barely left her handprints on the first season.</p><p>Still, the 6-foot-2 Smith started every game in her first season after transferring from Weber State. She ended up averaging 5.6 points, 3.7 rebounds and 2.7 assists.</p><p>This came after a sophomore season when she led Weber State in scoring and was named to the All-Big Sky Conference First Team – the first time the school had a player named to the all-conference team since 2017-18.</p><p>Smith, who grew up in nearby Pocatello, Idaho, decided it was time to move on. She wanted more development as a player, entered the transfer portal and contacted a handful of schools.</p><p>She had an in at Gonzaga where Bulldogs assistant Jordan Green was familiar with her game. She contacted Gonzaga and arranged a visit.</p><p>“I came on my visit and I loved it,” Smith said. “I decided to commit on the visit.”</p><p>She is grateful for her time at Weber State.</p><p>“I got to play right away – which I was very grateful for my freshman year,” she said.</p><p>Smith wanted to be challenged, though. She has found that at Gonzaga.</p><p>Admittedly, though, she was tentative last year.</p><p>“It was definitely a lot different than what I was used to. It was just more intense,” Smith said. “The pace was definitely something different. I had a lot to learn. I was just kind of figuring out my role and seeing where I fit in and seeing what I could do for my teammates and my team. Being aggressive kind of came later.”</p><p>The good news is it has come. Through Gonzaga’s first three games, her attempted shots doubled from a year ago. She averaged 11.3 points, 4.7 rebounds and 2.7 assists in the opening stretch.</p><p>“We all knew that she had the potential to be like that,” junior forward Lauren Whittaker said. “She’s got a year under her belt. You see that confidence blooming now, seeing the reps I see in practice in the game has been really beneficial not only for our post players but our team in general.”</p><p>With many teams playing more four-guard lineups, Smith often has to step out and defend smaller, quicker players.</p><p>Last year she made game-altering blocked shots in two games. She finished with 20 blocks after tallying 61 in two years at Weber.</p><p>She also made 24 3-point attempts her first two seasons, but made just 1 of 17 last year and has yet to shoot one this season.</p><p>Her game, though, flourishes in the midrange. When Smith is at the top of the key in high-low sets, she’s first looking to pass to Whittaker inside. She knows she needs to look to shoot as an option, too.</p><p>Her teammates welcome her to shoot.</p><p>“She’s got a deadly midrange game,” Whittaker said. “And she can finish under the hoop. I’m just excited to see how she goes for the rest of the season.”</p><p>GU coach Lisa Fortier is thrilled with the uptick in statistical contributions from Smith.</p><p>“She’s been really aggressive, which is what we’ve pushed her to be,” Fortier said. “We’ve been lucky enough to recruit really good midrange jump shooters and she’s amongst that group. She’s got a really nice touch around the basket as well.”</p><p>Fortier has challenged Smith to be a more active rebounder.</p><p>“The area that she’s continuing to grow is as a rebounder,” Fortier said. “I don’t think it’s her favorite thing to do. But she knows that it matters. The best thing I like about her now is she can guard. It’s really nice to have a player like Taylor who can defend the perimeter.”</p><p>The new 5-in-5 eligibility rule means Smith has a graduate season she can use. She plans to do so.</p><p>Smith says fans will continue to see a better version of herself as the season progresses.</p><p>“Now that I know more of my role, I’m just trying to be more aggressive,” she said. “I have the offense down better – where we want to get the shots and where we want to run our offense. I’ve just been trying to hone in on the details. Knowing my teammates’ strengths and weaknesses and they know mine, it’s really nice. It takes a lot of weight off. It’s one less thing I have to think about running up and down the court.”</p><p>She’s becoming the player her coaches envisioned. And she’s getting outside of her box.</p><p>“I’m very comfortable inside my box, but the coaches are always telling me to get out of my box,” Smith said. “So I’m growing in a lot of ways in a lot of different areas. The coaches are really helping me with that.”</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "aa632d3080a5c7b7",
-        "sport": "wbb",
-        "medium": "text"
       }
     ],
     "Oregon State": [
+      {
+        "title": "Beavers Close East Coast Trip at Princeton",
+        "link": "https://osubeavers.com/news/2026/12/31/womens-basketball-beavers-close-east-coast-trip-at-princeton",
+        "link_kind": "item",
+        "date": "2026-12-31T23:39:00+00:00",
+        "summary": "<img alt=\"Oregon State WBB Team stands arm in arm for the National Anthem\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/31/261229_vsColumbia_Anthem.jpg\" /><br /><br /> PRINCETON, N.J. – Oregon State women's basketball looks to bounce back from Tuesday's loss at Columbia when it closes its East Coast trip against Princeton on Friday at 10 a.m. PT at Jadwin Gymnasium.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Oregon State Athletics",
+        "id": "56476a1edaf76c57",
+        "sport": "wbb",
+        "medium": "text"
+      },
+      {
+        "title": "Oregon State receiver Eddie Freauff to enter transfer portal",
+        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-reserve-receiver-to-enter-transfer-portal.html",
+        "link_kind": "item",
+        "date": "2026-12-31T21:59:07+00:00",
+        "summary": "Eddie Freauff, limited to two catches this season due to injury, is entering the transfer portal with two years of eligibility remaining.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "e8621a9f3c80922f",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Oregon State LB Aiden Sullivan accepts all-star game invite",
+        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-linebacker-aiden-sullivan-accepts-all-star-game-invite.html",
+        "link_kind": "item",
+        "date": "2026-12-31T18:13:34+00:00",
+        "summary": "Oregon State linebacker Aiden Sullivan will play in the Hula Bowl on Jan. 9, becoming the 55th Beaver to appear in the game.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "de271d427f2bd696",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
+        "title": "Oregon State running back Cornell Hatcher Jr. to enter transfer portal",
+        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-states-no-2-running-back-to-enter-transfer-portal.html",
+        "link_kind": "item",
+        "date": "2026-12-31T18:08:55+00:00",
+        "summary": "Cornell Hatcher Jr., OSU's backup running back for two seasons, is entering the transfer portal with two years of eligibility remaining.",
+        "author": "James Crepea",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Oregonian",
+        "id": "378d11fc2a0d5c79",
+        "sport": "all",
+        "medium": "text"
+      },
       {
         "title": "Xavion Staton, Oregon State basketball close nonconference play with rout of Western Oregon",
         "link": "https://www.oregonlive.com/beavers/2026/12/xavion-staton-sets-career-high-as-oregon-state-routs-western-oregon.html",
@@ -3909,37 +3936,6 @@
         "medium": "text"
       },
       {
-        "title": "Oregon State locks up starting right tackle for 2027",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-gets-starting-right-tackle-teko-shoats-back-for-2027.html",
-        "link_kind": "item",
-        "date": "2026-12-24T23:01:01+00:00",
-        "summary": "Oregon State will have at least one starting offensive lineman back in 2027.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "6712b3dfbedf5651",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "10 takeaways from Oregon State’s brutal 50-35 Poinsettia Bowl loss to Stanford",
-        "link": "https://www.oregonlive.com/beavers/2026/12/10-takeaways-from-oregon-states-brutal-50-35-poinsettia-bowl-loss-to-stanford.html",
-        "link_kind": "item",
-        "date": "2026-12-24T22:54:33+00:00",
-        "summary": "Oregon State's defense was repeatedly exploited by Stanford, allowing 50 points in a bowl loss that exposed season-long vulnerabilities.",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "7f5c542eaa8bb344",
-        "sport": "all",
-        "medium": "text",
-        "also": [
-          "The Daily Barometer"
-        ]
-      },
-      {
         "title": "Beaver football’s triumphant 2026 ends with bowl loss vs. Stanford",
         "link": "https://dailybaro.orangemedianetwork.com/34106/daily-barometer-sports/daily-barometer-sports-football/beaver-footballs-triumphant-2026-ends-with-bowl-loss-vs-stanford/",
         "link_kind": "item",
@@ -3954,30 +3950,16 @@
         "medium": "text"
       },
       {
-        "title": "Beavers fall to Santa Clara for 2nd straight loss",
-        "link": "https://www.oregonlive.com/beavers/2026/12/oregon-state-allows-100-points-in-loss-to-santa-clara-on-wednesday.html",
+        "title": "Oregon State falls 50-35 to Stanford in Poinsettia Bowl",
+        "link": "https://dailybaro.orangemedianetwork.com/34104/daily-barometer-sports/daily-barometer-sports-football/oregon-state-falls-50-35-to-stanford-in-poinsettia-bowl/",
         "link_kind": "item",
-        "date": "2026-12-24T15:51:48+00:00",
-        "summary": "Despite a strong first-half surge, the Beavers fell 100-85 as Santa Clara dominated the boards and free throw line after halftime.",
-        "author": "James Crepea",
+        "date": "2026-12-24T05:01:33+00:00",
+        "summary": "Oregon State would be defeated 50-35 by Stanford in the SDCCU Poinsettia Bowl Wednesday night to end the Beavers’ 2026 football season.  Stanford punted just once and managed 463 total offensive yards as the Oregon State defense struggled to contain Cardinal running back Micah Ford, who logged 136 total yards and three touchdowns at Snapdragon...",
+        "author": "Ryland Bickley, Sports Writer",
         "duration": null,
         "channel_url": "",
-        "source": "The Oregonian",
-        "id": "b042eaf9c349fa2c",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "What JaMarcus Shephard said after Oregon State lost to Stanford in the Poinsettia Bowl",
-        "link": "https://www.oregonlive.com/beavers/2026/12/what-jamarcus-shephard-said-after-oregon-state-lost-to-stanford-in-the-poinsettia-bowl.html",
-        "link_kind": "item",
-        "date": "2026-12-24T14:04:33+00:00",
-        "summary": "See what Shephard said after the Beavers finished the 2026 season",
-        "author": "James Crepea",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Oregonian",
-        "id": "badbd3eafcb00c79",
+        "source": "The Daily Barometer",
+        "id": "ed0d5fdbf8f20dce",
         "sport": "all",
         "medium": "text"
       },
@@ -4448,20 +4430,6 @@
         "medium": "audio"
       },
       {
-        "title": "Beavers Host Oregon in Orange Out Sunday",
-        "link": "https://osubeavers.com/news/2026/12/9/womens-basketball-beavers-host-oregon-in-orange-out-sunday",
-        "link_kind": "item",
-        "date": "2026-12-09T21:36:00+00:00",
-        "summary": "<img alt=\"Young, Taylor\" src=\"https://osubeavers.com/common/controls/image_handler.aspx?thumb_prefix=rp_primary&image_path=/images/2026/12/9/27WBB_vsBYU_YoungTaylor_00448.jpg\" /><br /><br />The first 500 fans through the doors will receive exclusive &quot;Everyone Watches the Beavs&quot; shirts.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Oregon State Athletics",
-        "id": "6c6cba7d24ce6187",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
         "title": "What Bowl Will Oregon State Play In After 7 Wins In The Regular Season?",
         "link": "https://traffic.megaphone.fm/TDSPT8383787025.mp3",
         "link_kind": "enclosure",
@@ -4508,6 +4476,34 @@
       }
     ],
     "San Diego State": [
+      {
+        "title": "Men’s Hoops Come Up One Point Shy of 100 against Life Pacific",
+        "link": "https://goaztecs.com/news/2026/12/31/mens-hoops-come-up-one-point-shy-of-100-against-life-pacific",
+        "link_kind": "item",
+        "date": "2027-01-01T01:18:02+00:00",
+        "summary": "San Diego State defeated Life Pacific 99-67 to wrap up its non-conference schedule.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "669cf37ebecd01ed",
+        "sport": "mbb",
+        "medium": "text"
+      },
+      {
+        "title": "Men's Basketball vs Life Pacific",
+        "link": "https://goaztecs.com/news/2026/12/31/mens-basketball-vs-life-pacific",
+        "link_kind": "item",
+        "date": "2027-01-01T00:57:05+00:00",
+        "summary": "31 December 2026: San Diego State men’s basketball beat Life Pacific 99-67 Thursday afternoon at Viejas Arena.",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "San Diego State Athletics",
+        "id": "b15e557d65003900",
+        "sport": "mbb",
+        "medium": "text"
+      },
       {
         "title": "Dionne Madjo Named Pac-12 Freshman of the Week",
         "link": "https://goaztecs.com/news/2026/12/30/dionne-madjo-named-pac-12-freshman-of-the-week",
@@ -5875,48 +5871,6 @@
         "extent": "1h 8m",
         "sport": "football",
         "medium": "audio"
-      },
-      {
-        "title": "Monday, Nov. 16 Press Conference",
-        "link": "https://goaztecs.com/news/2026/11/16/monday-nov-16-press-conference",
-        "link_kind": "item",
-        "date": "2026-11-16T22:49:50+00:00",
-        "summary": "Head coach Sean Lewis was joined by Sione Hala and Javion Kinnard to look ahead to this weekend's showdown with No. 15 Boise State.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "868d6cc09305be66",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
-        "title": "Men’s Hoops Ink Two for the 2027-28 Season",
-        "link": "https://goaztecs.com/news/2026/11/16/mens-hoops-inks-two-for-the-2027-28-season",
-        "link_kind": "item",
-        "date": "2026-11-16T22:07:34+00:00",
-        "summary": "Mahamadou Diop, a four-star forward, and Davey Harris, a three-star guard, are the newest members of the San Diego State men’s basketball program.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "5855979c6a4594d6",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "San Diego State Heads to No. 15/15 Boise State Looking for Berth in Pac-12 Championship Game",
-        "link": "https://goaztecs.com/news/2026/11/16/san-diego-state-heads-to-no-1515-boise-state-looking-for-berth-in-pac-12-championship-game",
-        "link_kind": "item",
-        "date": "2026-11-16T21:10:18+00:00",
-        "summary": "The Aztecs (5-5, 4-2 Pac-12) meet the Broncos (9-1, 6-0 Pac-12) at 7:30 p.m. MT (6:30 p.m. PT) Saturday.",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "San Diego State Athletics",
-        "id": "2cc46303c7ab2fe1",
-        "sport": "football",
-        "medium": "text"
       }
     ],
     "Texas State": [
@@ -6472,6 +6426,20 @@
     ],
     "Utah State": [
       {
+        "title": "Top 10 Most-Read Statesman Articles of 2026",
+        "link": "https://usustatesman.com/top-10-of-2026/",
+        "link_kind": "item",
+        "date": "2026-12-31T21:17:49+00:00",
+        "summary": "<p>As 2026 hits the rearview, take a minute to review the top 10 most-read articles from The Utah Statesman this&#8230;</p>\n<p>The post <a href=\"https://usustatesman.com/top-10-of-2026/\">Top 10 Most-Read Statesman Articles of 2026</a> appeared first on <a href=\"https://usustatesman.com\">The Utah Statesman</a>.</p>",
+        "author": "The Utah Statesman",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Utah Statesman",
+        "id": "513e092a759e0779",
+        "sport": "all",
+        "medium": "text"
+      },
+      {
         "title": "Falslev Named Pac-12 Defensive Player of the Week",
         "link": "https://utahstateaggies.com/news/2026/12/30/mens-basketball-falslev-named-pac-12-defensive-player-of-the-week.aspx",
         "link_kind": "item",
@@ -6992,20 +6960,6 @@
         "medium": "text"
       },
       {
-        "title": "Utah State Football wraps up 2026 season",
-        "link": "https://usustatesman.com/utah-state-football-wraps-up-2026-season/",
-        "link_kind": "item",
-        "date": "2026-12-07T13:36:09+00:00",
-        "summary": "<p>Utah State Football brought its 2026 season to a close on Nov. 28 with a 37-31 win over Texas State&#8230;</p>\n<p>The post <a href=\"https://usustatesman.com/utah-state-football-wraps-up-2026-season/\">Utah State Football wraps up 2026 season</a> appeared first on <a href=\"https://usustatesman.com\">The Utah Statesman</a>.</p>",
-        "author": "Mark Greenwood",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Utah Statesman",
-        "id": "f9bbec587ee98f33",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Utah State Football Adds Nine Signees on First Day of Early Signing Period",
         "link": "https://utahstateaggies.com/news/2026/12/2/utah-state-football-adds-nine-signees-on-first-day-of-early-signing-period.aspx",
         "link_kind": "item",
@@ -7063,6 +7017,37 @@
       }
     ],
     "Washington State": [
+      {
+        "title": "WSU football hires Tyler Osborne as QBs coach, Jim Michalczik as senior consultant",
+        "link": "https://www.seattletimes.com/sports/wsu-cougar-football/wsu-football-hires-tyler-osborne-as-qbs-coach-jim-michalczik-as-senior-consultant/?utm_source=RSS&utm_medium=Referral&utm_campaign=RSS_wsu-cougar-football",
+        "link_kind": "item",
+        "date": "2027-01-01T00:52:56+00:00",
+        "summary": "<img src=\"https://images.seattletimes.com/wp-content/uploads/2026/12/12312026_tzr_tzr_165054.jpg?d=1200x630\"><br/>More staff changes are coming to Washington State as the Cougars are hiring a quarterbacks coach and a senior consultant.",
+        "author": "Greg Woods",
+        "duration": null,
+        "channel_url": "",
+        "source": "The Seattle Times",
+        "id": "24631cdbfdc2d525",
+        "sport": "football",
+        "medium": "text",
+        "also": [
+          "The Spokesman-Review"
+        ]
+      },
+      {
+        "title": "Cougar Football Announces Staff Additions, Osborne, Michalczik Join Staff",
+        "link": "https://wsucougars.com/news/2026/12/31/cougar-football-announces-staff-additions-osborne-michalczik-join-staff",
+        "link_kind": "item",
+        "date": "2026-12-31T23:00:00+00:00",
+        "summary": "",
+        "author": "",
+        "duration": null,
+        "channel_url": "",
+        "source": "Washington State Athletics",
+        "id": "89d82611632a3680",
+        "sport": "football",
+        "medium": "text"
+      },
       {
         "title": "From Division II to the Palouse",
         "link": "https://dailyevergreen.com/202526/sports/from-division-ii-to-the-palouse/",
@@ -9543,20 +9528,6 @@
         "medium": "text"
       },
       {
-        "title": "Final thoughts from WSU's season-ending win over San Diego State | Rewind",
-        "link": "http://www.spokesman.com/stories/2026/nov/29/3-thoughts-from-wsus-season-ending-20-14-win-over-/",
-        "link_kind": "item",
-        "date": "2026-11-29T00:00:00+00:00",
-        "summary": "<p>PULLMAN – After a long stretch of nearly three months, the finish line has arrived for Washington State, which wrapped up its season on Saturday night.</p><p>Things ended mostly well for the Cougars, who concluded coach Kirby Moore’s debut season with a 20-14 win over visiting San Diego State, good for a 3-9 final record. WSU lost starting quarterback Owen Eshelman to an apparent knee injury after just three plays from scrimmage, and the severity of the injury remains unclear.</p><p>What does that mean for the future of the Cougs’ program? We will explore that in the coming days. For now, a series of three thoughts from WSU’s final game of the season.</p><p><strong>1. A sweet ending for tight end Hudson Cedarland</strong></p><p>If you aren’t familiar with the story of tight end Hudson Cedarland, you should be. A quick refresher: A native of Gig Harbor in the class of 2022 (which means he was recruited by none other than Nick Rolovich), Cedarland came to the Cougars’ program as a linebacker. He redshirted his freshman season, played sparingly as a sophomore then sustained an injury in 2024, costing him the majority of that year.</p><p>Toward the end of the calendar year, he was just about to walk away from the program because of his nagging injury history. H<a href=\"https://www.spokesman.com/stories/2025/apr/05/why-wsus-hudson-cedarland-moments-away-from-walkin\" target=\"_blank\">e opted to switch positions to tight end</a>, a move that former coach Jimmy Rogers and staff supported, keeping him in the fold for the 2025 season. But midway through that year, he sustained a leg injury, which kept him out for the most of the rest of the year.</p><p> During fall camp of this year, Cedarland went down again with a serious injury, which threatened to sideline him for the entirety of his final season. He was told by team medical staff that there was a possibility he wouldn’t play again this fall.</p><p>“So I just said, well, let’s freaking buckle up,” Cedarland said, “and do the best that we can and try and put the pads on one more time.”</p><p>Cedarland accomplished that goal, grinding through rehab in time to suit up for Saturday’s game, playing a total of seven snaps. That included the final few of the game, when the Cougs kneeled out the clock. Afterward, it was clear how much it meant to the fifth-year senior.</p><p>“When they told me on Friday in the team meeting that I was gonna be able to put the C on my jersey and be a captain for the game,” Cedarland said, “I mean, almost in tears, just like what this place means to me. Being able to wear this, I don’t take that lightly at all. Representing the Cougs out there as a captain, not very many people can say that, and being able to have that happen is just an absolute blessing.”</p><p><strong>2. Kirby Vorhees stars, but in a different way</strong></p><p>At the beginning of the game, when Eshelman went down with his injury, coaches were quick to pivot to Julian Dugger at quarterback. That meant shaking up their game plan in a way they didn’t see coming, and <a href=\"https://www.spokesman.com/stories/2026/nov/28/in-win-over-san-diego-state-to-end-year-wsu-coache\" target=\"_blank\">they deserve credit for doing so successfully</a>. A key tenet of that plan: slotting running back Kirby Vorhees in a different role.</p><p>Vorhees played the part of lead blocker for much of the night, helping clear space for the run-first Dugger, who piled up 29 carries for 185 yards and one touchdown. That helped WSU total 338 rushing yards, the team’s second-most of the season, behind the 535 they posted in a historic win over a historically bad Colorado State defense earlier this month.</p><p>Vorhees didn’t play as much in the second half, a curious development, but he totaled 40 snaps. He earned a Pro Football Focus run-blocking grade of 66.5, second on the team behind only receiver Branden Ganashamoorthy, who should also get a round of applause for his efforts. He posted a run-blocking grade of 67.4.</p><p>On the year, Vorhees has not graded out well as a run-blocker, checking in at No. 25 on the team with a grade of 53.8. That’s not a great grade, but it does highlight the fact that for one night, he stepped up in a key way and did something he isn’t always asked to.</p><p>“Kirby’s super unselfish, being a great teammate tonight,” Moore said. “Obviously, there’s been games where he’s had big games. There’s been games where he’s been disappointed in terms of the number of rush yards. And for him to just do his job, obviously, if he’s getting the ball or if he’s blocking for his teammates. On offense, we gotta get our best guys on the field. So there’s been a number of games where we’ve had multiple running back sets, to get Leo (Pulalasi), get Max (Woods), get Kirby, all those guys out there.”</p><p><strong>3. A fitting end to the season for WSU’s defense</strong></p><p>The Cougars’ defense was hardly perfect this season – they finish the year with just 11 sacks, second-to-last in the country, and with only 10 turnovers forced, which is No. 122 of 138 FBS teams – but for much of the season, that group kept WSU afloat.</p><p>So in poetic fashion, it was up to defensive coordinator Trent Bray’s group to secure one final stop to win the game. The Cougars obliged, getting a key deep pass breakup from safety Jaylen Thomas, who also ends the year with five interceptions. That’s tied for second nationally and first in the Pac-12.</p><p>For much of the season, the Cougars’ defense was sharp, but that group flew under the radar because of how badly their offense was struggling. But on Saturday, WSU defenders played some of their best ball. Linebacker Keith Brown piled up 12 tackles, clearing the 100-tackle mark on the season, and the Cougs registered four tackles for loss.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "1fa47221b1fa8056",
-        "sport": "football",
-        "medium": "text"
-      },
-      {
         "title": "Cougar Basketball Replay (WSU vs. Idaho) 11-27-26",
         "link": "https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/1dc7fd62-cd15-438e-8046-6852e8dfcfc9.mp3?rss_browser=BAhJIhJOZXdQQUNDaXR5Qm90BjoGRVQ%3D--d280f382010a12f858916bff5e4d48b2cb3792a7",
         "link_kind": "enclosure",
@@ -10479,63 +10450,6 @@
         "id": "f4d998bb64f3c9b9",
         "sport": "football",
         "medium": "text"
-      },
-      {
-        "title": "Cougars to Host 107th Meeting with Huskies Tuesday Night",
-        "link": "https://wsucougars.com/news/2026/11/16/cougars-to-host-107th-meeting-with-huskies-tuesday-night",
-        "link_kind": "item",
-        "date": "2026-11-17T00:04:07+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "6b581818f7747b73",
-        "sport": "wbb",
-        "medium": "text"
-      },
-      {
-        "title": "No. 16 Washington women outmatch Washington State 82-54",
-        "link": "http://www.spokesman.com/stories/2026/nov/17/no-16-washington-women-outmatch-washington-state-8/",
-        "link_kind": "item",
-        "date": "2026-11-17T00:00:00+00:00",
-        "summary": "<p>Washington State stayed close for a quarter Tuesday before 16th-ranked Washington got hot and stayed hot shootingTuesday.</p><p>The visiting Huskies made 57.7% from 3-point range and ran away from the Cougars 82-54.</p><p>The Cougars trailed 18-10 after the first quarter, but it was all UW over the final three quarters. The Huskies (4-0) outscored WSU (2-3) 52-26 in the middle periods.</p><p>The Huskies led 44-26 at halftime.</p><p>UW made 15 of 28 behind the 3-point arc. Southern Cal transfer Avery Howell led with 22 points, including 5 of 6 3-pointers, and Sayvia Sellers added 20 and seven assists.</p><p>Eleonora Villa led WSU with 17 points, 14 coming in the first half. No other player reached double figures.</p>",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "The Spokesman-Review",
-        "id": "a674fc8cf6292ff7",
-        "sport": "all",
-        "medium": "text"
-      },
-      {
-        "title": "Cougs In Pro Basketball | November 16, 2026",
-        "link": "https://wsucougars.com/news/2026/11/16/cougs-in-pro-basketball-or-november-16-2026",
-        "link_kind": "item",
-        "date": "2026-11-16T19:56:27+00:00",
-        "summary": "",
-        "author": "",
-        "duration": null,
-        "channel_url": "",
-        "source": "Washington State Athletics",
-        "id": "013f143ae9ec55f8",
-        "sport": "mbb",
-        "medium": "text"
-      },
-      {
-        "title": "538 RUSHING YARDS?! Washington State Makes a STATEMENT Against Colorado State!",
-        "link": "https://podcasters.spotify.com/pod/show/palouseplaybook/episodes/538-RUSHING-YARDS---Washington-State-Makes-a-STATEMENT-Against-Colorado-State-e3sggor",
-        "link_kind": "item",
-        "date": "2026-11-16T18:19:49+00:00",
-        "summary": "<p>Washington State football finally delivered the kind of performance we&#39;ve been waiting for! Kirby Moore picked up his first FBS and Pac-12 victory, and the Cougs absolutely exploded against Colorado State.On this episode of **The Palouse Playbook**, we&#39;re celebrating the win, breaking down the historic offensive performance, and discussing why this could be a turning point for the future of WSU football.Here&#39;s what we&#39;re talking about:🏈 <strong>*538 RUSHING YARDS?!*</strong> The Cougs put together an incredible performance on the ground, with Kirby Vorhees leading the way with 197 rushing yards and Maxwell Woods adding 108.🏈 <strong>*Owen Eshelman Delivers:*</strong> Efficient quarterback play, 135 passing yards, and a touchdown as the offense found its rhythm.🏈 <strong>*A Defensive Statement:*</strong> The fourth-down stop inside the red zone set the tone. We break down the physicality, energy, and attitude that finally showed up.🏈 <strong>*Kirby Moore&#39;s First Big Win:*</strong> What does this performance tell us about the direction of Washington State football?🏈 <strong>*Recruiting &amp; The Future:*</strong> With recruits visiting Pullman and the program continuing to build, are we starting to see the vision come together?🏈 <strong>*Cougar Nation:*</strong> Why supporting the program, the Cougar Collective, and the players matters now more than ever.We also discuss the Colorado State matchup, Jim Mora, the team&#39;s chemistry, and why this group could be laying the foundation for something special.This is the type of Washington State football we&#39;ve been waiting to see. The energy, the physicality, the running game, and the belief.<strong>*NO NEGATIVITY. BELIEVE IN THE COUGS.*</strong>What was your biggest takeaway from the win? Is this the beginning of something special under Kirby Moore?Drop your thoughts in the comments!🔴 LIKE &amp; SUBSCRIBE for more Washington State Cougars football coverage!🎙️ The Palouse Playbook Podcast | Up West Sports<a href=\"https://www.youtube.com/hashtag/wsufootball\">#WSUFootball</a> <a href=\"https://www.youtube.com/hashtag/gocougs\">#GoCougs</a> <a href=\"https://www.youtube.com/hashtag/washingtonstate\">#WashingtonState</a> <a href=\"https://www.youtube.com/hashtag/kirbymoore\">#KirbyMoore</a> <a href=\"https://www.youtube.com/hashtag/cougarfootball\">#CougarFootball</a> <a href=\"https://www.youtube.com/hashtag/pac12\">#Pac12</a> <a href=\"https://www.youtube.com/hashtag/collegefootball\">#CollegeFootball</a> <a href=\"https://www.youtube.com/hashtag/palouseplaybook\">#PalousePlaybook</a></p>",
-        "author": "Up West Sports",
-        "duration": 2327,
-        "channel_url": "",
-        "source": "Palouse Playbook",
-        "id": "419d3b4a73ef86de",
-        "extent": "39 min",
-        "sport": "all",
-        "medium": "audio"
       }
     ]
   }
