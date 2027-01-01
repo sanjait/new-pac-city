@@ -44072,6 +44072,108 @@
       "extent": "2 min read",
       "lock": "paywall",
       "run": "run_2026-12-31-1441"
+    },
+    "24631cdbfdc2d525": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The full text reports Washington State football hiring Tyler Osborne as QBs coach and Jim Michalczik as senior consultant.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "4 min read",
+      "run": "run_2027-01-01-0240"
+    },
+    "378d11fc2a0d5c79": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary names Oregon State running back Cornell Hatcher Jr. entering the transfer portal.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2027-01-01-0240"
+    },
+    "513e092a759e0779": {
+      "subjects": {},
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "The piece is a listicle of the student paper's ten most-read stories of the year, nine of them non-athletics, and the one sports headline (a Utah State soccer title) is an unelaborated bullet, not the subject of this story.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "One of the ten listed headlines is a genuine Utah State womens-soccer conference championship, but it appears only as a bare bulleted headline inside a non-sports listicle with no further coverage.",
+      "unrecognized": [],
+      "byline": [
+        "The Utah Statesman"
+      ],
+      "extent": "14 min read",
+      "run": "run_2027-01-01-0240"
+    },
+    "5ddfa9331f6b0f77": {
+      "subjects": {
+        "oregon-state/football": "about",
+        "boise-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The roundup's lead item is Oregon State WR Jesse Legree's transfer portal entry, and a full paragraph separately assesses Boise State's 2027 wide receiver room.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "JeremyRodrigues"
+      ],
+      "extent": "1 min read",
+      "run": "run_2027-01-01-0240"
+    },
+    "de271d427f2bd696": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary names Oregon State linebacker Aiden Sullivan accepting a Hula Bowl invite.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2027-01-01-0240"
+    },
+    "e8621a9f3c80922f": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The summary names Oregon State receiver Eddie Freauff and states he is entering the transfer portal.",
+      "evidence_basis": "title+summary",
+      "unrecognized": [],
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2027-01-01-0240"
+    },
+    "ed0d5fdbf8f20dce": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The full text recaps Oregon State's 50-35 football loss to Stanford in the Poinsettia Bowl.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Ryland Bickley"
+      ],
+      "extent": "1 min read",
+      "run": "run_2027-01-01-0240"
     }
   },
   "runs": {
@@ -51855,6 +51957,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 27.8909267000854,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2027-01-01-0240": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2027-01-01T02:39:05.320779+00:00",
+      "items": 7,
+      "verdict_counts": {
+        "publish": 6,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "The Utah Statesman": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 3
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 17.072083799168468,
       "tokens": null,
       "tokens_source": null
     }
