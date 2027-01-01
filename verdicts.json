@@ -44174,6 +44174,105 @@
       ],
       "extent": "1 min read",
       "run": "run_2027-01-01-0240"
+    },
+    "03315360781736fd": {
+      "subjects": {
+        "conference": "about",
+        "utah-state/football": "involves",
+        "fresno-state/football": "involves",
+        "oregon-state/football": "involves",
+        "washington-state/football": "involves",
+        "boise-state/football": "involves",
+        "san-diego-state/football": "involves",
+        "texas-state/football": "involves",
+        "colorado-state/football": "involves"
+      },
+      "kind": "column",
+      "verdict": "publish",
+      "reason": "Ranks the defenses of all eight Pac-12 football programs with team-specific 2026 stats for each.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Dan Allison"
+      ],
+      "extent": "3 min read",
+      "run": "run_2027-01-01-1440"
+    },
+    "2cc254f87043067b": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Full recap of Gonzaga's 112-66 win over Cornell with box-score detail and coach Mark Few's quotes.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "3 min read",
+      "run": "run_2027-01-01-1440"
+    },
+    "6782ebc074b5a41e": {
+      "subjects": {
+        "conference": "about"
+      },
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Podcast episode discusses the Pac-12's bowl season results and men's basketball standing across the conference generally.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "The text names no specific covered team, only the conference's bowl results and basketball in general, so the subject call rests on two brief clauses rather than detail.",
+      "unrecognized": [],
+      "byline": [
+        "Derek Raridon"
+      ],
+      "extent": "1 min read",
+      "run": "run_2027-01-01-1440"
+    },
+    "6c40b0d1129bbd3a": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Three takeaways looking back at Gonzaga's win over Cornell, with statistical breakdowns of the game.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "2 min read",
+      "lock": "paywall",
+      "run": "run_2027-01-01-1440"
+    },
+    "902b524c5b271f18": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Centers on Gonzaga guard Javon Bennett's performance in his return during the Cornell game.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Jim Meehan"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2027-01-01-1440"
+    },
+    "b1b2ac38cfbfd42e": {
+      "subjects": {},
+      "kind": "preview",
+      "verdict": "drop",
+      "reason": "Previews a Mountain West bowl game between North Dakota State and Ohio; neither team is one of the nine covered schools.",
+      "evidence_basis": "title+full-text",
+      "unrecognized": [],
+      "byline": [
+        "Derek Raridon"
+      ],
+      "extent": "2 min read",
+      "run": "run_2027-01-01-1440"
     }
   },
   "runs": {
@@ -51984,6 +52083,29 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 17.072083799168468,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2027-01-01-1440": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2027-01-01T14:39:05.046307+00:00",
+      "items": 6,
+      "verdict_counts": {
+        "publish": 5,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {},
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 11.03559060022235,
       "tokens": null,
       "tokens_source": null
     }
