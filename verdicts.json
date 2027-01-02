@@ -44273,6 +44273,139 @@
       ],
       "extent": "2 min read",
       "run": "run_2027-01-01-1440"
+    },
+    "30f638ef54c30307": {
+      "subjects": {
+        "gonzaga/mens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "The piece looks back at Gonzaga men's basketball's year and breaks down Braden Huff's and the team's performance in Thursday's win over Cornell.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Theo Lawson"
+      ],
+      "extent": "5 min read",
+      "lock": "paywall",
+      "run": "run_2027-01-02-0241"
+    },
+    "572cce27d416981c": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece reports four Washington State running backs re-signing for the 2027 season and what it means for the roster.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "run": "run_2027-01-02-0241"
+    },
+    "7e0e24a26908efa7": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish Oregon State's top interior defensive lineman is entering the transfer portal, which is football news about the program.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2027-01-02-0241"
+    },
+    "ac0ad7e0a36d0b77": {
+      "subjects": {},
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "drop",
+      "reason": "This is a link-digest post whose own text is a list of one-line headline teasers plus ad/boilerplate chrome, and every covered program gets only a single clipped fragment (e.g. \"Washington State has their new quarterbacks coach\") rather than developed coverage.",
+      "evidence_basis": "title+full-text",
+      "ambiguous": "Several of our nine schools are each named with a real, if minimal, fact, and the CEO has ruled out dropping roundups merely for their format, so this sits close to the line between a genuine multi-school slate and a bare table of links.",
+      "byline": [
+        "Zach Ballard"
+      ],
+      "extent": "1 min read",
+      "run": "run_2027-01-02-0241"
+    },
+    "b1c2d697c604b3b4": {
+      "subjects": {
+        "washington-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece reports Washington State defensive end Matyus McLain turning down a seven-figure offer to re-sign, with the other returning defensive ends around him.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Greg Woods"
+      ],
+      "extent": "3 min read",
+      "lock": "paywall",
+      "run": "run_2027-01-02-0241"
+    },
+    "c20be8d19baf7aa4": {
+      "subjects": {
+        "fresno-state/womens-basketball": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The whole piece reports Fresno State forward Ashlyn Rean's Pac-12 Defensive Player of the Week honor and the game performance behind it.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Jacob Velasco"
+      ],
+      "extent": "2 min read",
+      "run": "run_2027-01-02-0241"
+    },
+    "c243bcf35d27a327": {
+      "subjects": {
+        "oregon-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "Headline and summary establish that an Oregon State wide receiver is entering the transfer portal, which is football news about the program.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2027-01-02-0241"
+    },
+    "c82eb09e1b96902d": {
+      "subjects": {
+        "oregon-state": "about"
+      },
+      "unrecognized": [],
+      "kind": "recap",
+      "verdict": "publish",
+      "reason": "Headline and summary describe the Beavers' shooting and defensive struggles in a loss at Princeton, clearly a basketball game recap, though the text never says which Oregon State team.",
+      "evidence_basis": "title+summary",
+      "byline": [
+        "James Crepea"
+      ],
+      "run": "run_2027-01-02-0241"
+    },
+    "ecb310a944bac58d": {
+      "subjects": {
+        "texas-state/football": "about"
+      },
+      "unrecognized": [],
+      "kind": "news",
+      "verdict": "publish",
+      "reason": "The piece reports Texas State quarterback Brad Jackson entering the transfer portal and surveys the other offensive and line losses around him.",
+      "evidence_basis": "title+full-text",
+      "byline": [
+        "Zachary Wojs"
+      ],
+      "extent": "1 min read",
+      "run": "run_2027-01-02-0241"
     }
   },
   "runs": {
@@ -52106,6 +52239,33 @@
       "rows_with_warnings": 0,
       "warnings": [],
       "wall_clock_prep_s": 11.03559060022235,
+      "tokens": null,
+      "tokens_source": null
+    },
+    "run_2027-01-02-0241": {
+      "schema": "v4",
+      "prompt": "v4",
+      "model": "claude-sonnet-5",
+      "started": "2027-01-02T02:39:25.257345+00:00",
+      "items": 9,
+      "verdict_counts": {
+        "publish": 8,
+        "drop": 1
+      },
+      "hidden_per_source": {
+        "Mountain West Connection": 1
+      },
+      "unreadable_per_source": {
+        "The Oregonian": {
+          "403 — HTTP 403": 3
+        }
+      },
+      "unrecognized": [],
+      "bad_rows_excluded": 0,
+      "rows_already_verdicted": 0,
+      "rows_with_warnings": 0,
+      "warnings": [],
+      "wall_clock_prep_s": 21.289087200537324,
       "tokens": null,
       "tokens_source": null
     }
